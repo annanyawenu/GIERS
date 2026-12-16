@@ -1,0 +1,11 @@
+Recommendation_ID,Recommendation_Domain,Analytical_Basis,Recommended_Action,Potential_Implementing_Stakeholder
+REC01,Environmental Risk Prioritization,Prioritize robust environmental monitoring requirements.,Conduct prioritized field verification for Tier 1 patches.,Environmental monitoring and field assessment teams
+REC02,Information Uncertainty,Potential priority patches require additional information.,Collect missing environmental information and reassess risk.,Environmental assessment and geospatial teams
+REC03,River Protection,Detected disturbance patches are associated with monitored rivers.,Prioritize river assessments and appropriate water quality testing.,Water resource and environmental monitoring institutions
+REC04,Community Protection,Some disturbance patches occur within one kilometre of settlements.,Conduct community environmental exposure assessments.,District authorities and environmental health teams
+REC05,Regulatory Verification,Numerous patches lack a recorded mining licence or have prospecting-only status.,Verify mining authorizations against official regulatory records.,Mining regulatory institutions
+REC06,Spatial Coordination,Disturbance and environmental concerns are geographically concentrated.,Coordinate monitoring activities within identified spatial priority areas.,District authorities and field monitoring teams
+REC07,Administrative Verification,Some disturbance patches lack identified districts.,Verify administrative locations before district-based resource allocation.,Geospatial and administrative data teams
+REC08,Resource Allocation,Allocation strategies produce different monitoring outcomes under identical budgets.,"Select allocation strategies according to risk, area or geographical objectives.",Programme planners and resource allocation teams
+REC09,Programme Budgeting,Monitoring coverage is sensitive to assessment costs and fixed expenditure.,Develop adjustable budgets using verified operational cost information.,Programme managers and financial planning teams
+REC10,Predictive Analytics Governance,Experimental forecasts are not approved for operational deployment.,Retain forecasts for research and model development purposes only.,Research and analytical development teams

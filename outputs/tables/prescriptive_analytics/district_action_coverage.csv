@@ -1,0 +1,1126 @@
+district,Total_Patches,Required_Patches,Unassessed_Patches,Required_Area_ha,Intervention_Code,Known_Negative_Patches,Required_Patch_Share_Pct,Information_Coverage_Pct,Intervention_Group,Recommended_Action
+Abuakwa North,4,0,0,0.0,INT01,4,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Abuakwa South,170,0,0,0.0,INT01,170,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Abura-asebu-kwamankese,5,0,0,0.0,INT01,5,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Achiase,8,0,0,0.0,INT01,8,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Adansi Akrofuom,139,37,0,82.44,INT01,102,26.618705035971225,100.0,River Protection,River Protection and Water Quality Assessment
+Adansi Asokwa,41,1,0,1.53,INT01,40,2.4390243902439024,100.0,River Protection,River Protection and Water Quality Assessment
+Adansi North,55,0,0,0.0,INT01,55,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Adansi South,25,15,0,30.42,INT01,10,60.0,100.0,River Protection,River Protection and Water Quality Assessment
+Afigya Kwabre North,3,0,0,0.0,INT01,3,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Afigya Kwabre South,14,0,0,0.0,INT01,14,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Agona East,3,0,0,0.0,INT01,3,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Agona West Municipal,1,0,0,0.0,INT01,1,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Ahafo Ano North,11,0,0,0.0,INT01,11,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Ahafo Ano South East,177,14,0,53.82,INT01,163,7.909604519774012,100.0,River Protection,River Protection and Water Quality Assessment
+Ahafo Ano South West,42,0,0,0.0,INT01,42,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Ahanta West Municipal,70,0,0,0.0,INT01,70,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Ajumako-enyan-essiam,27,0,0,0.0,INT01,27,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Akwapem North,1,0,0,0.0,INT01,1,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Akwapem South,18,0,0,0.0,INT01,18,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Akyem Mansa,30,13,0,21.78,INT01,17,43.333333333333336,100.0,River Protection,River Protection and Water Quality Assessment
+Amansie Central,294,32,0,68.58,INT01,262,10.884353741496598,100.0,River Protection,River Protection and Water Quality Assessment
+Amansie South,248,78,0,247.95,INT01,170,31.451612903225808,100.0,River Protection,River Protection and Water Quality Assessment
+Amansie West,192,0,0,0.0,INT01,192,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Aowin,429,0,0,0.0,INT01,429,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Asante Akim Central Municipal,80,0,0,0.0,INT01,80,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Asante Akim North,32,0,0,0.0,INT01,32,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Asante Akim South,78,2,0,6.119999999999999,INT01,76,2.564102564102564,100.0,River Protection,River Protection and Water Quality Assessment
+Asene Akroso Manso,30,3,0,37.44,INT01,27,10.0,100.0,River Protection,River Protection and Water Quality Assessment
+Asikuma-odoben-brakwa,6,0,0,0.0,INT01,6,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Asokwa  Municipal,2,0,0,0.0,INT01,2,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Assin Fosu,1,0,0,0.0,INT01,1,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Assin North,22,20,0,37.17,INT01,2,90.9090909090909,100.0,River Protection,River Protection and Water Quality Assessment
+Assin South,4,0,0,0.0,INT01,4,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Asunafo North Municipal,10,0,0,0.0,INT01,10,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Asunafo South,10,0,0,0.0,INT01,10,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Asutifi North,28,0,0,0.0,INT01,28,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Asutifi South,20,0,0,0.0,INT01,20,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Atiwa East,136,9,0,46.08,INT01,127,6.61764705882353,100.0,River Protection,River Protection and Water Quality Assessment
+Atiwa West,374,82,0,270.18,INT01,292,21.92513368983957,100.0,River Protection,River Protection and Water Quality Assessment
+Atwima Kwanwoma,15,0,0,0.0,INT01,15,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Atwima Mponua,273,113,0,371.79,INT01,160,41.39194139194139,100.0,River Protection,River Protection and Water Quality Assessment
+Atwima Nwabiagya North,7,1,0,1.89,INT01,6,14.285714285714285,100.0,River Protection,River Protection and Water Quality Assessment
+Atwima Nwabiagya South,56,14,0,77.67,INT01,42,25.0,100.0,River Protection,River Protection and Water Quality Assessment
+Ayensuano,40,0,0,0.0,INT01,40,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Bekwai Municipal,155,0,0,0.0,INT01,155,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Bia East,3,0,0,0.0,INT01,3,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Bia West,3,0,0,0.0,INT01,3,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Bibiani-anhwiaso-bekwai Municipal,143,11,0,33.839999999999996,INT01,132,7.6923076923076925,100.0,River Protection,River Protection and Water Quality Assessment
+Birim Central Municipal,19,13,0,36.09,INT01,6,68.42105263157895,100.0,River Protection,River Protection and Water Quality Assessment
+Birim North,89,2,0,2.52,INT01,87,2.247191011235955,100.0,River Protection,River Protection and Water Quality Assessment
+Birim South,8,7,0,18.18,INT01,1,87.5,100.0,River Protection,River Protection and Water Quality Assessment
+Bodi,39,0,0,0.0,INT01,39,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Bosome Freho,75,7,0,13.5,INT01,68,9.333333333333334,100.0,River Protection,River Protection and Water Quality Assessment
+Bosomtwe,45,0,0,0.0,INT01,45,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Cape Coast Metropolitan,1,0,0,0.0,INT01,1,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Denkyembour,92,22,0,102.51,INT01,70,23.91304347826087,100.0,River Protection,River Protection and Water Quality Assessment
+Dormaa Municipal,11,0,0,0.0,INT01,11,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Dormaa West,1,0,0,0.0,INT01,1,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Effia Kwesimintsim Municipal,2,0,0,0.0,INT01,2,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Ejisu Municipal,60,0,0,0.0,INT01,60,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Ejura-sekyedumase,1,0,0,0.0,INT01,1,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Ellembelle,48,0,0,0.0,INT01,48,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Fanteakwa North,34,0,0,0.0,INT01,34,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Fanteakwa South,86,0,0,0.0,INT01,86,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Ga Central Municipal,1,0,0,0.0,INT01,1,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Ga East,2,0,0,0.0,INT01,2,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Ga North Municipal,5,0,0,0.0,INT01,5,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Ga South Municipal,4,0,0,0.0,INT01,4,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Ga West Municipal,1,1,0,1.62,INT01,0,100.0,100.0,River Protection,River Protection and Water Quality Assessment
+Gomoa Central,3,0,0,0.0,INT01,3,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Gomoa East,18,1,0,1.98,INT01,17,5.555555555555555,100.0,River Protection,River Protection and Water Quality Assessment
+Gomoa West,15,0,0,0.0,INT01,15,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Jomoro,31,0,0,0.0,INT01,31,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Juaben Municipal,15,0,0,0.0,INT01,15,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Juaboso,49,0,0,0.0,INT01,49,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Komenda-edina-eguafo-abirem Municipal,56,0,0,0.0,INT01,56,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Kumasi Metropolitan,1,0,0,0.0,INT01,1,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Kwabre East,11,0,0,0.0,INT01,11,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Kwadaso Municipal,2,0,0,0.0,INT01,2,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Kwaebibirem,183,31,0,109.98,INT01,152,16.939890710382514,100.0,River Protection,River Protection and Water Quality Assessment
+Kwahu Afram Plains South,11,0,0,0.0,INT01,11,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Kwahu East,102,0,0,0.0,INT01,102,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Kwahu South,42,0,0,0.0,INT01,42,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Kwahu West,49,0,0,0.0,INT01,49,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Mampong Municipal,3,0,0,0.0,INT01,3,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Mfantseman Municipal,1,0,0,0.0,INT01,1,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Mpohor,53,0,0,0.0,INT01,53,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+New Juaben North Municipal,2,0,0,0.0,INT01,2,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Nsawam Adoagyiri,16,3,0,11.61,INT01,13,18.75,100.0,River Protection,River Protection and Water Quality Assessment
+Nzema East,89,43,0,100.89,INT01,46,48.31460674157304,100.0,River Protection,River Protection and Water Quality Assessment
+Obuasi East,20,0,0,0.0,INT01,20,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Obuasi Municipal,47,0,0,0.0,INT01,47,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Offinso Municipal,18,0,0,0.0,INT01,18,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Offinso North,1,0,0,0.0,INT01,1,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Oforikrom Municipal,2,0,0,0.0,INT01,2,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Okere,3,0,0,0.0,INT01,3,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Prestea/huni Valley,282,31,0,67.86,INT01,251,10.99290780141844,100.0,River Protection,River Protection and Water Quality Assessment
+Sefwi Akontombra,28,0,0,0.0,INT01,28,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Sefwi-wiawso,24,0,0,0.0,INT01,24,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Sekondi Takoradi Metropolis,7,0,0,0.0,INT01,7,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Sekyere Afram Plains North,6,0,0,0.0,INT01,6,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Sekyere Central,19,0,0,0.0,INT01,19,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Sekyere East,9,0,0,0.0,INT01,9,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Sekyere Kumawu,23,0,0,0.0,INT01,23,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Sekyere South,29,0,0,0.0,INT01,29,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Shama,24,1,0,1.08,INT01,23,4.166666666666666,100.0,River Protection,River Protection and Water Quality Assessment
+Suaman,21,0,0,0.0,INT01,21,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Suhum Municipal,7,1,0,1.8,INT01,6,14.285714285714285,100.0,River Protection,River Protection and Water Quality Assessment
+Sunyani Municipal,7,0,0,0.0,INT01,7,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Tano North Municipal,14,0,0,0.0,INT01,14,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Tano South Municipal,15,0,0,0.0,INT01,15,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Tarkwa Nsuaem,196,0,0,0.0,INT01,196,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Twifo Atti-morkwa,22,17,0,44.19,INT01,5,77.27272727272727,100.0,River Protection,River Protection and Water Quality Assessment
+Twifo Hemang Lower Denkyira,4,1,0,1.26,INT01,3,25.0,100.0,River Protection,River Protection and Water Quality Assessment
+Upper Denkyira East Municipal,71,23,0,45.72,INT01,48,32.3943661971831,100.0,River Protection,River Protection and Water Quality Assessment
+Upper Denkyira West,270,66,0,173.7,INT01,204,24.444444444444443,100.0,River Protection,River Protection and Water Quality Assessment
+Upper Manya,1,0,0,0.0,INT01,1,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Upper West Akim,14,1,0,1.53,INT01,13,7.142857142857142,100.0,River Protection,River Protection and Water Quality Assessment
+Wassa Amenfi Central,438,102,0,265.5,INT01,336,23.28767123287671,100.0,River Protection,River Protection and Water Quality Assessment
+Wassa Amenfi East,763,68,0,168.12,INT01,695,8.91218872870249,100.0,River Protection,River Protection and Water Quality Assessment
+Wassa Amenfi West,308,0,0,0.0,INT01,308,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Wassa East,72,18,0,45.0,INT01,54,25.0,100.0,River Protection,River Protection and Water Quality Assessment
+West Akim,57,0,0,0.0,INT01,57,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Yilo Krobo,2,0,0,0.0,INT01,2,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+,68,0,0,0.0,INT01,68,0.0,100.0,River Protection,River Protection and Water Quality Assessment
+Abuakwa North,4,0,0,0.0,INT02,4,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Abuakwa South,170,1,0,2.7,INT02,169,0.5882352941176471,100.0,Community Protection,Community Environmental Exposure Assessment
+Abura-asebu-kwamankese,5,0,0,0.0,INT02,5,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Achiase,8,0,0,0.0,INT02,8,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Adansi Akrofuom,139,3,0,11.16,INT02,136,2.158273381294964,100.0,Community Protection,Community Environmental Exposure Assessment
+Adansi Asokwa,41,3,0,9.09,INT02,38,7.317073170731707,100.0,Community Protection,Community Environmental Exposure Assessment
+Adansi North,55,1,0,1.17,INT02,54,1.8181818181818181,100.0,Community Protection,Community Environmental Exposure Assessment
+Adansi South,25,4,0,7.38,INT02,21,16.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Afigya Kwabre North,3,0,0,0.0,INT02,3,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Afigya Kwabre South,14,0,0,0.0,INT02,14,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Agona East,3,0,0,0.0,INT02,3,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Agona West Municipal,1,0,0,0.0,INT02,1,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Ahafo Ano North,11,0,0,0.0,INT02,11,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Ahafo Ano South East,177,1,0,1.44,INT02,176,0.5649717514124294,100.0,Community Protection,Community Environmental Exposure Assessment
+Ahafo Ano South West,42,7,0,9.9,INT02,35,16.666666666666664,100.0,Community Protection,Community Environmental Exposure Assessment
+Ahanta West Municipal,70,2,0,4.77,INT02,68,2.857142857142857,100.0,Community Protection,Community Environmental Exposure Assessment
+Ajumako-enyan-essiam,27,2,0,9.27,INT02,25,7.4074074074074066,100.0,Community Protection,Community Environmental Exposure Assessment
+Akwapem North,1,0,0,0.0,INT02,1,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Akwapem South,18,0,0,0.0,INT02,18,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Akyem Mansa,30,8,0,20.16,INT02,22,26.666666666666668,100.0,Community Protection,Community Environmental Exposure Assessment
+Amansie Central,294,1,0,1.44,INT02,293,0.3401360544217687,100.0,Community Protection,Community Environmental Exposure Assessment
+Amansie South,248,5,0,14.129999999999999,INT02,243,2.0161290322580645,100.0,Community Protection,Community Environmental Exposure Assessment
+Amansie West,192,2,0,3.42,INT02,190,1.0416666666666665,100.0,Community Protection,Community Environmental Exposure Assessment
+Aowin,429,23,0,51.66,INT02,406,5.361305361305361,100.0,Community Protection,Community Environmental Exposure Assessment
+Asante Akim Central Municipal,80,4,0,7.56,INT02,76,5.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Asante Akim North,32,0,2,0.0,INT02,30,0.0,93.75,Community Protection,Community Environmental Exposure Assessment
+Asante Akim South,78,3,0,8.28,INT02,75,3.8461538461538463,100.0,Community Protection,Community Environmental Exposure Assessment
+Asene Akroso Manso,30,0,0,0.0,INT02,30,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Asikuma-odoben-brakwa,6,0,0,0.0,INT02,6,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Asokwa  Municipal,2,0,0,0.0,INT02,2,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Assin Fosu,1,0,0,0.0,INT02,1,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Assin North,22,2,0,2.52,INT02,20,9.090909090909092,100.0,Community Protection,Community Environmental Exposure Assessment
+Assin South,4,0,0,0.0,INT02,4,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Asunafo North Municipal,10,0,0,0.0,INT02,10,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Asunafo South,10,1,0,1.08,INT02,9,10.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Asutifi North,28,2,0,5.58,INT02,26,7.142857142857142,100.0,Community Protection,Community Environmental Exposure Assessment
+Asutifi South,20,0,0,0.0,INT02,20,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Atiwa East,136,3,0,6.93,INT02,133,2.2058823529411766,100.0,Community Protection,Community Environmental Exposure Assessment
+Atiwa West,374,4,0,8.91,INT02,370,1.06951871657754,100.0,Community Protection,Community Environmental Exposure Assessment
+Atwima Kwanwoma,15,0,0,0.0,INT02,15,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Atwima Mponua,273,11,0,27.27,INT02,262,4.029304029304029,100.0,Community Protection,Community Environmental Exposure Assessment
+Atwima Nwabiagya North,7,0,0,0.0,INT02,7,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Atwima Nwabiagya South,56,0,0,0.0,INT02,56,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Ayensuano,40,2,0,4.32,INT02,38,5.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Bekwai Municipal,155,0,0,0.0,INT02,155,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Bia East,3,0,0,0.0,INT02,3,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Bia West,3,0,0,0.0,INT02,3,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Bibiani-anhwiaso-bekwai Municipal,143,2,0,2.88,INT02,141,1.3986013986013985,100.0,Community Protection,Community Environmental Exposure Assessment
+Birim Central Municipal,19,0,0,0.0,INT02,19,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Birim North,89,6,0,14.4,INT02,83,6.741573033707865,100.0,Community Protection,Community Environmental Exposure Assessment
+Birim South,8,0,0,0.0,INT02,8,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Bodi,39,1,0,1.35,INT02,38,2.564102564102564,100.0,Community Protection,Community Environmental Exposure Assessment
+Bosome Freho,75,2,0,3.15,INT02,73,2.666666666666667,100.0,Community Protection,Community Environmental Exposure Assessment
+Bosomtwe,45,0,0,0.0,INT02,45,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Cape Coast Metropolitan,1,0,0,0.0,INT02,1,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Denkyembour,92,0,0,0.0,INT02,92,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Dormaa Municipal,11,0,0,0.0,INT02,11,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Dormaa West,1,0,0,0.0,INT02,1,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Effia Kwesimintsim Municipal,2,0,0,0.0,INT02,2,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Ejisu Municipal,60,0,0,0.0,INT02,60,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Ejura-sekyedumase,1,0,0,0.0,INT02,1,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Ellembelle,48,1,0,1.53,INT02,47,2.083333333333333,100.0,Community Protection,Community Environmental Exposure Assessment
+Fanteakwa North,34,1,0,2.52,INT02,33,2.941176470588235,100.0,Community Protection,Community Environmental Exposure Assessment
+Fanteakwa South,86,0,0,0.0,INT02,86,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Ga Central Municipal,1,0,0,0.0,INT02,1,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Ga East,2,0,0,0.0,INT02,2,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Ga North Municipal,5,1,0,1.17,INT02,4,20.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Ga South Municipal,4,0,0,0.0,INT02,4,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Ga West Municipal,1,0,0,0.0,INT02,1,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Gomoa Central,3,0,0,0.0,INT02,3,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Gomoa East,18,0,0,0.0,INT02,18,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Gomoa West,15,0,0,0.0,INT02,15,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Jomoro,31,1,0,1.35,INT02,30,3.225806451612903,100.0,Community Protection,Community Environmental Exposure Assessment
+Juaben Municipal,15,0,0,0.0,INT02,15,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Juaboso,49,1,0,1.44,INT02,48,2.0408163265306123,100.0,Community Protection,Community Environmental Exposure Assessment
+Komenda-edina-eguafo-abirem Municipal,56,0,0,0.0,INT02,56,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Kumasi Metropolitan,1,0,0,0.0,INT02,1,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Kwabre East,11,0,0,0.0,INT02,11,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Kwadaso Municipal,2,0,0,0.0,INT02,2,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Kwaebibirem,183,7,0,28.53,INT02,176,3.825136612021858,100.0,Community Protection,Community Environmental Exposure Assessment
+Kwahu Afram Plains South,11,0,0,0.0,INT02,11,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Kwahu East,102,9,0,48.42,INT02,93,8.823529411764707,100.0,Community Protection,Community Environmental Exposure Assessment
+Kwahu South,42,1,0,1.89,INT02,41,2.380952380952381,100.0,Community Protection,Community Environmental Exposure Assessment
+Kwahu West,49,0,0,0.0,INT02,49,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Mampong Municipal,3,1,0,1.08,INT02,2,33.33333333333333,100.0,Community Protection,Community Environmental Exposure Assessment
+Mfantseman Municipal,1,0,0,0.0,INT02,1,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Mpohor,53,1,0,1.26,INT02,52,1.8867924528301887,100.0,Community Protection,Community Environmental Exposure Assessment
+New Juaben North Municipal,2,0,0,0.0,INT02,2,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Nsawam Adoagyiri,16,0,0,0.0,INT02,16,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Nzema East,89,1,0,1.62,INT02,88,1.1235955056179776,100.0,Community Protection,Community Environmental Exposure Assessment
+Obuasi East,20,2,0,4.59,INT02,18,10.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Obuasi Municipal,47,1,0,1.08,INT02,46,2.127659574468085,100.0,Community Protection,Community Environmental Exposure Assessment
+Offinso Municipal,18,2,0,2.6100000000000003,INT02,16,11.11111111111111,100.0,Community Protection,Community Environmental Exposure Assessment
+Offinso North,1,0,0,0.0,INT02,1,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Oforikrom Municipal,2,0,0,0.0,INT02,2,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Okere,3,0,0,0.0,INT02,3,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Prestea/huni Valley,282,3,0,5.04,INT02,279,1.0638297872340425,100.0,Community Protection,Community Environmental Exposure Assessment
+Sefwi Akontombra,28,3,2,3.96,INT02,23,10.714285714285714,92.85714285714286,Community Protection,Community Environmental Exposure Assessment
+Sefwi-wiawso,24,0,0,0.0,INT02,24,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Sekondi Takoradi Metropolis,7,0,0,0.0,INT02,7,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Sekyere Afram Plains North,6,0,1,0.0,INT02,5,0.0,83.33333333333334,Community Protection,Community Environmental Exposure Assessment
+Sekyere Central,19,1,0,2.25,INT02,18,5.263157894736842,100.0,Community Protection,Community Environmental Exposure Assessment
+Sekyere East,9,0,0,0.0,INT02,9,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Sekyere Kumawu,23,0,0,0.0,INT02,23,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Sekyere South,29,0,0,0.0,INT02,29,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Shama,24,0,0,0.0,INT02,24,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Suaman,21,0,0,0.0,INT02,21,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Suhum Municipal,7,0,0,0.0,INT02,7,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Sunyani Municipal,7,1,0,1.35,INT02,6,14.285714285714285,100.0,Community Protection,Community Environmental Exposure Assessment
+Tano North Municipal,14,0,0,0.0,INT02,14,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Tano South Municipal,15,1,0,1.53,INT02,14,6.666666666666667,100.0,Community Protection,Community Environmental Exposure Assessment
+Tarkwa Nsuaem,196,10,0,18.99,INT02,186,5.1020408163265305,100.0,Community Protection,Community Environmental Exposure Assessment
+Twifo Atti-morkwa,22,0,0,0.0,INT02,22,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Twifo Hemang Lower Denkyira,4,0,0,0.0,INT02,4,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Upper Denkyira East Municipal,71,3,0,5.58,INT02,68,4.225352112676056,100.0,Community Protection,Community Environmental Exposure Assessment
+Upper Denkyira West,270,10,0,18.09,INT02,260,3.7037037037037033,100.0,Community Protection,Community Environmental Exposure Assessment
+Upper Manya,1,0,0,0.0,INT02,1,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Upper West Akim,14,0,0,0.0,INT02,14,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Wassa Amenfi Central,438,5,20,28.26,INT02,413,1.141552511415525,95.4337899543379,Community Protection,Community Environmental Exposure Assessment
+Wassa Amenfi East,763,14,0,35.19,INT02,749,1.834862385321101,100.0,Community Protection,Community Environmental Exposure Assessment
+Wassa Amenfi West,308,9,0,20.52,INT02,299,2.922077922077922,100.0,Community Protection,Community Environmental Exposure Assessment
+Wassa East,72,0,1,0.0,INT02,71,0.0,98.61111111111111,Community Protection,Community Environmental Exposure Assessment
+West Akim,57,0,0,0.0,INT02,57,0.0,100.0,Community Protection,Community Environmental Exposure Assessment
+Yilo Krobo,2,1,0,1.26,INT02,1,50.0,100.0,Community Protection,Community Environmental Exposure Assessment
+,68,0,38,0.0,INT02,30,0.0,44.11764705882353,Community Protection,Community Environmental Exposure Assessment
+Abuakwa North,4,2,0,5.22,INT03,2,50.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Abuakwa South,170,131,11,444.33,INT03,28,77.05882352941177,93.52941176470588,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Abura-asebu-kwamankese,5,0,0,0.0,INT03,5,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Achiase,8,1,0,2.16,INT03,7,12.5,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Adansi Akrofuom,139,113,4,254.61,INT03,22,81.29496402877699,97.12230215827337,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Adansi Asokwa,41,31,0,63.27,INT03,10,75.60975609756098,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Adansi North,55,44,0,138.42,INT03,11,80.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Adansi South,25,22,0,53.82,INT03,3,88.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Afigya Kwabre North,3,0,0,0.0,INT03,3,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Afigya Kwabre South,14,3,0,6.029999999999999,INT03,11,21.428571428571427,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Agona East,3,0,0,0.0,INT03,3,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Agona West Municipal,1,0,0,0.0,INT03,1,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Ahafo Ano North,11,1,3,1.62,INT03,7,9.090909090909092,72.72727272727273,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Ahafo Ano South East,177,162,5,733.59,INT03,10,91.52542372881356,97.17514124293785,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Ahafo Ano South West,42,26,2,64.89,INT03,14,61.904761904761905,95.23809523809523,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Ahanta West Municipal,70,43,2,114.84,INT03,25,61.42857142857143,97.14285714285714,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Ajumako-enyan-essiam,27,1,1,2.16,INT03,25,3.7037037037037033,96.29629629629629,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Akwapem North,1,0,0,0.0,INT03,1,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Akwapem South,18,0,0,0.0,INT03,18,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Akyem Mansa,30,12,2,20.16,INT03,16,40.0,93.33333333333333,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Amansie Central,294,194,64,426.33,INT03,36,65.98639455782312,78.2312925170068,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Amansie South,248,163,48,456.3,INT03,37,65.7258064516129,80.64516129032258,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Amansie West,192,125,36,302.31,INT03,31,65.10416666666666,81.25,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Aowin,429,350,26,924.21,INT03,53,81.58508158508158,93.93939393939394,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Asante Akim Central Municipal,80,38,24,99.0,INT03,18,47.5,70.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Asante Akim North,32,2,0,5.49,INT03,30,6.25,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Asante Akim South,78,32,5,80.19,INT03,41,41.02564102564102,93.58974358974359,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Asene Akroso Manso,30,9,0,70.38,INT03,21,30.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Asikuma-odoben-brakwa,6,1,0,2.61,INT03,5,16.666666666666664,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Asokwa  Municipal,2,0,0,0.0,INT03,2,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Assin Fosu,1,0,0,0.0,INT03,1,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Assin North,22,17,1,33.21,INT03,4,77.27272727272727,95.45454545454545,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Assin South,4,0,1,0.0,INT03,3,0.0,75.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Asunafo North Municipal,10,3,0,4.32,INT03,7,30.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Asunafo South,10,3,0,4.23,INT03,7,30.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Asutifi North,28,1,10,4.32,INT03,17,3.571428571428571,64.28571428571429,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Asutifi South,20,7,5,18.0,INT03,8,35.0,75.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Atiwa East,136,102,26,387.27,INT03,8,75.0,80.88235294117648,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Atiwa West,374,263,61,776.61,INT03,50,70.32085561497327,83.68983957219251,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Atwima Kwanwoma,15,2,0,2.52,INT03,13,13.333333333333334,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Atwima Mponua,273,193,23,572.49,INT03,57,70.6959706959707,91.57509157509158,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Atwima Nwabiagya North,7,1,0,1.89,INT03,6,14.285714285714285,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Atwima Nwabiagya South,56,34,5,126.63,INT03,17,60.71428571428571,91.07142857142857,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Ayensuano,40,19,9,90.72,INT03,12,47.5,77.5,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Bekwai Municipal,155,113,0,283.68,INT03,42,72.90322580645162,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Bia East,3,0,0,0.0,INT03,3,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Bia West,3,0,0,0.0,INT03,3,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Bibiani-anhwiaso-bekwai Municipal,143,81,39,217.62,INT03,23,56.64335664335665,72.72727272727273,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Birim Central Municipal,19,14,0,37.26,INT03,5,73.68421052631578,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Birim North,89,58,21,225.9,INT03,10,65.1685393258427,76.40449438202246,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Birim South,8,7,0,18.18,INT03,1,87.5,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Bodi,39,26,2,74.52,INT03,11,66.66666666666666,94.87179487179486,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Bosome Freho,75,65,2,159.48,INT03,8,86.66666666666667,97.33333333333334,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Bosomtwe,45,10,0,23.31,INT03,35,22.22222222222222,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Cape Coast Metropolitan,1,0,0,0.0,INT03,1,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Denkyembour,92,64,11,242.28,INT03,17,69.56521739130434,88.04347826086956,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Dormaa Municipal,11,0,8,0.0,INT03,3,0.0,27.27272727272727,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Dormaa West,1,0,0,0.0,INT03,1,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Effia Kwesimintsim Municipal,2,0,0,0.0,INT03,2,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Ejisu Municipal,60,24,2,60.48,INT03,34,40.0,96.66666666666667,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Ejura-sekyedumase,1,0,0,0.0,INT03,1,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Ellembelle,48,11,15,17.91,INT03,22,22.916666666666664,68.75,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Fanteakwa North,34,0,1,0.0,INT03,33,0.0,97.05882352941177,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Fanteakwa South,86,33,41,139.85999999999999,INT03,12,38.372093023255815,52.32558139534884,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Ga Central Municipal,1,0,0,0.0,INT03,1,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Ga East,2,0,0,0.0,INT03,2,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Ga North Municipal,5,0,0,0.0,INT03,5,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Ga South Municipal,4,0,0,0.0,INT03,4,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Ga West Municipal,1,0,0,0.0,INT03,1,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Gomoa Central,3,0,0,0.0,INT03,3,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Gomoa East,18,1,1,2.34,INT03,16,5.555555555555555,94.44444444444444,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Gomoa West,15,1,0,2.97,INT03,14,6.666666666666667,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Jomoro,31,3,0,6.21,INT03,28,9.67741935483871,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Juaben Municipal,15,3,0,34.83,INT03,12,20.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Juaboso,49,39,1,94.41,INT03,9,79.59183673469387,97.95918367346938,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Komenda-edina-eguafo-abirem Municipal,56,7,0,28.26,INT03,49,12.5,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Kumasi Metropolitan,1,0,0,0.0,INT03,1,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Kwabre East,11,0,0,0.0,INT03,11,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Kwadaso Municipal,2,0,0,0.0,INT03,2,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Kwaebibirem,183,121,47,393.84,INT03,15,66.12021857923497,74.31693989071039,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Kwahu Afram Plains South,11,0,0,0.0,INT03,11,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Kwahu East,102,10,6,19.89,INT03,86,9.803921568627452,94.11764705882352,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Kwahu South,42,1,0,1.44,INT03,41,2.380952380952381,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Kwahu West,49,20,26,76.05,INT03,3,40.816326530612244,46.93877551020408,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Mampong Municipal,3,0,0,0.0,INT03,3,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Mfantseman Municipal,1,1,0,4.5,INT03,0,100.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Mpohor,53,22,14,41.85,INT03,17,41.509433962264154,73.58490566037736,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+New Juaben North Municipal,2,0,1,0.0,INT03,1,0.0,50.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Nsawam Adoagyiri,16,2,0,2.79,INT03,14,12.5,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Nzema East,89,69,15,159.93,INT03,5,77.52808988764045,83.14606741573034,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Obuasi East,20,18,0,42.300000000000004,INT03,2,90.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Obuasi Municipal,47,19,15,53.19,INT03,13,40.42553191489361,68.08510638297872,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Offinso Municipal,18,2,0,4.949999999999999,INT03,16,11.11111111111111,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Offinso North,1,1,0,1.17,INT03,0,100.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Oforikrom Municipal,2,0,0,0.0,INT03,2,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Okere,3,0,0,0.0,INT03,3,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Prestea/huni Valley,282,170,87,372.69,INT03,25,60.28368794326241,69.14893617021278,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Sefwi Akontombra,28,19,2,46.62,INT03,7,67.85714285714286,92.85714285714286,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Sefwi-wiawso,24,13,2,48.96,INT03,9,54.166666666666664,91.66666666666666,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Sekondi Takoradi Metropolis,7,2,0,5.13,INT03,5,28.57142857142857,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Sekyere Afram Plains North,6,0,0,0.0,INT03,6,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Sekyere Central,19,0,0,0.0,INT03,19,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Sekyere East,9,1,0,2.88,INT03,8,11.11111111111111,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Sekyere Kumawu,23,3,0,10.08,INT03,20,13.043478260869565,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Sekyere South,29,4,1,4.77,INT03,24,13.793103448275861,96.55172413793103,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Shama,24,3,0,73.25999999999999,INT03,21,12.5,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Suaman,21,14,4,34.74,INT03,3,66.66666666666666,80.95238095238095,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Suhum Municipal,7,1,0,2.88,INT03,6,14.285714285714285,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Sunyani Municipal,7,4,0,26.55,INT03,3,57.14285714285714,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Tano North Municipal,14,0,3,0.0,INT03,11,0.0,78.57142857142857,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Tano South Municipal,15,3,0,8.28,INT03,12,20.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Tarkwa Nsuaem,196,83,105,184.05,INT03,8,42.3469387755102,46.42857142857143,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Twifo Atti-morkwa,22,14,0,35.37,INT03,8,63.63636363636363,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Twifo Hemang Lower Denkyira,4,2,0,2.7,INT03,2,50.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Upper Denkyira East Municipal,71,63,3,133.56,INT03,5,88.73239436619718,95.77464788732394,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Upper Denkyira West,270,209,17,488.61,INT03,44,77.4074074074074,93.7037037037037,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Upper Manya,1,0,0,0.0,INT03,1,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Upper West Akim,14,3,3,15.57,INT03,8,21.428571428571427,78.57142857142857,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Wassa Amenfi Central,438,326,58,791.82,INT03,54,74.42922374429224,86.7579908675799,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Wassa Amenfi East,763,568,107,1552.23,INT03,88,74.4429882044561,85.97640891218873,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Wassa Amenfi West,308,206,65,586.71,INT03,37,66.88311688311688,78.8961038961039,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Wassa East,72,40,5,106.38,INT03,27,55.55555555555556,93.05555555555556,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+West Akim,57,38,2,113.22,INT03,17,66.66666666666666,96.49122807017544,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Yilo Krobo,2,0,0,0.0,INT03,2,0.0,100.0,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+,68,52,2,121.67999999999999,INT03,14,76.47058823529412,97.05882352941177,Surface Water Assessment,Surface Water and Potential Excavation Assessment
+Abuakwa North,4,4,0,10.44,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Abuakwa South,170,160,0,520.29,INT04,10,94.11764705882352,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Abura-asebu-kwamankese,5,5,0,6.57,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Achiase,8,8,0,40.230000000000004,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Adansi Akrofuom,139,134,0,293.31,INT04,5,96.40287769784173,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Adansi Asokwa,41,41,0,93.96,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Adansi North,55,55,0,173.52,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Adansi South,25,25,0,60.75,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Afigya Kwabre North,3,3,0,6.300000000000001,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Afigya Kwabre South,14,14,0,26.82,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Agona East,3,3,0,19.71,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Agona West Municipal,1,1,0,1.26,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Ahafo Ano North,11,8,0,20.34,INT04,3,72.72727272727273,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Ahafo Ano South East,177,174,0,760.77,INT04,3,98.30508474576271,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Ahafo Ano South West,42,42,0,116.46000000000001,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Ahanta West Municipal,70,68,0,180.54,INT04,2,97.14285714285714,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Ajumako-enyan-essiam,27,27,0,83.25,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Akwapem North,1,1,0,1.17,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Akwapem South,18,18,0,31.95,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Akyem Mansa,30,30,0,104.58,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Amansie Central,294,230,0,492.03000000000003,INT04,64,78.2312925170068,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Amansie South,248,201,0,539.64,INT04,47,81.04838709677419,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Amansie West,192,156,0,357.57,INT04,36,81.25,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Aowin,429,408,0,1053.63,INT04,21,95.1048951048951,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Asante Akim Central Municipal,80,56,0,151.29,INT04,24,70.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Asante Akim North,32,32,0,83.52,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Asante Akim South,78,77,0,199.53,INT04,1,98.71794871794873,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Asene Akroso Manso,30,30,0,211.59,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Asikuma-odoben-brakwa,6,6,0,20.97,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Asokwa  Municipal,2,2,0,3.87,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Assin Fosu,1,1,0,1.26,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Assin North,22,22,0,39.69,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Assin South,4,3,0,6.21,INT04,1,75.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Asunafo North Municipal,10,10,0,18.99,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Asunafo South,10,10,0,15.93,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Asutifi North,28,18,0,84.96,INT04,10,64.28571428571429,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Asutifi South,20,15,0,33.3,INT04,5,75.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Atiwa East,136,110,0,408.15,INT04,26,80.88235294117648,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Atiwa West,374,317,0,897.48,INT04,57,84.75935828877004,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Atwima Kwanwoma,15,15,0,23.04,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Atwima Mponua,273,250,0,716.04,INT04,23,91.57509157509158,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Atwima Nwabiagya North,7,7,0,13.41,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Atwima Nwabiagya South,56,51,0,157.5,INT04,5,91.07142857142857,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Ayensuano,40,33,0,132.12,INT04,7,82.5,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Bekwai Municipal,155,155,0,375.93,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Bia East,3,3,0,4.050000000000001,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Bia West,3,3,0,4.5,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Bibiani-anhwiaso-bekwai Municipal,143,104,0,310.32,INT04,39,72.72727272727273,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Birim Central Municipal,19,19,0,62.730000000000004,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Birim North,89,67,0,273.24,INT04,22,75.28089887640449,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Birim South,8,8,0,19.44,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Bodi,39,37,0,93.06,INT04,2,94.87179487179486,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Bosome Freho,75,75,0,177.39000000000001,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Bosomtwe,45,45,0,125.55,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Cape Coast Metropolitan,1,1,0,2.61,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Denkyembour,92,81,0,287.19,INT04,11,88.04347826086956,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Dormaa Municipal,11,3,0,4.5,INT04,8,27.27272727272727,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Dormaa West,1,1,0,1.08,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Effia Kwesimintsim Municipal,2,2,0,2.25,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Ejisu Municipal,60,59,0,154.71,INT04,1,98.33333333333333,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Ejura-sekyedumase,1,1,0,1.62,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Ellembelle,48,34,0,80.28,INT04,14,70.83333333333334,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Fanteakwa North,34,34,0,229.77,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Fanteakwa South,86,44,0,169.74,INT04,42,51.162790697674424,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Ga Central Municipal,1,1,0,2.43,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Ga East,2,2,0,2.52,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Ga North Municipal,5,5,0,7.2,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Ga South Municipal,4,4,0,7.2,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Ga West Municipal,1,1,0,1.62,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Gomoa Central,3,3,0,35.730000000000004,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Gomoa East,18,18,0,28.98,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Gomoa West,15,15,0,39.69,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Jomoro,31,31,0,51.03,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Juaben Municipal,15,15,0,80.28,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Juaboso,49,49,0,114.57,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Komenda-edina-eguafo-abirem Municipal,56,56,0,152.73,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Kumasi Metropolitan,1,1,0,1.17,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Kwabre East,11,10,0,21.96,INT04,1,90.9090909090909,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Kwadaso Municipal,2,2,0,3.33,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Kwaebibirem,183,135,0,427.59,INT04,48,73.77049180327869,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Kwahu Afram Plains South,11,11,0,30.96,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Kwahu East,102,97,0,350.64,INT04,5,95.09803921568627,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Kwahu South,42,42,0,105.66,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Kwahu West,49,24,0,72.9,INT04,25,48.97959183673469,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Mampong Municipal,3,3,0,4.86,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Mfantseman Municipal,1,1,0,4.5,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Mpohor,53,39,0,82.17,INT04,14,73.58490566037736,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+New Juaben North Municipal,2,2,0,3.7800000000000002,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Nsawam Adoagyiri,16,16,0,52.83,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Nzema East,89,74,0,166.05,INT04,15,83.14606741573034,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Obuasi East,20,20,0,44.910000000000004,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Obuasi Municipal,47,32,0,83.88,INT04,15,68.08510638297872,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Offinso Municipal,18,18,0,36.45,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Offinso North,1,1,0,1.17,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Oforikrom Municipal,2,2,0,2.34,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Okere,3,3,0,4.5,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Prestea/huni Valley,282,194,0,424.53000000000003,INT04,88,68.79432624113475,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Sefwi Akontombra,28,26,0,59.85,INT04,2,92.85714285714286,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Sefwi-wiawso,24,22,0,66.06,INT04,2,91.66666666666666,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Sekondi Takoradi Metropolis,7,7,0,13.860000000000001,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Sekyere Afram Plains North,6,6,0,23.490000000000002,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Sekyere Central,19,19,0,94.05,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Sekyere East,9,9,0,19.98,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Sekyere Kumawu,23,23,0,55.53,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Sekyere South,29,27,0,90.45,INT04,2,93.10344827586206,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Shama,24,24,0,131.31,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Suaman,21,17,0,45.36,INT04,4,80.95238095238095,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Suhum Municipal,7,7,0,14.94,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Sunyani Municipal,7,7,0,32.13,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Tano North Municipal,14,11,0,33.75,INT04,3,78.57142857142857,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Tano South Municipal,15,15,0,40.32,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Tarkwa Nsuaem,196,92,0,197.46,INT04,104,46.93877551020408,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Twifo Atti-morkwa,22,22,0,56.07,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Twifo Hemang Lower Denkyira,4,4,0,4.95,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Upper Denkyira East Municipal,71,69,0,144.27,INT04,2,97.1830985915493,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Upper Denkyira West,270,254,0,584.64,INT04,16,94.07407407407408,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Upper Manya,1,1,0,1.17,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Upper West Akim,14,14,0,54.0,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Wassa Amenfi Central,438,383,0,915.48,INT04,55,87.44292237442922,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Wassa Amenfi East,763,657,0,1758.33,INT04,106,86.10747051114024,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Wassa Amenfi West,308,243,0,658.26,INT04,65,78.8961038961039,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Wassa East,72,71,0,191.16,INT04,1,98.61111111111111,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+West Akim,57,55,0,185.76,INT04,2,96.49122807017544,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Yilo Krobo,2,2,0,2.7,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+,68,68,0,146.16,INT04,0,100.0,100.0,Regulatory Verification,Mining Licence and Authorization Verification
+Abuakwa North,4,0,0,0.0,INT05,4,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Abuakwa South,170,28,0,82.62,INT05,142,16.470588235294116,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Abura-asebu-kwamankese,5,0,0,0.0,INT05,5,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Achiase,8,0,0,0.0,INT05,8,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Adansi Akrofuom,139,18,0,37.17,INT05,121,12.949640287769784,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Adansi Asokwa,41,6,0,14.129999999999999,INT05,35,14.634146341463413,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Adansi North,55,0,0,0.0,INT05,55,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Adansi South,25,0,0,0.0,INT05,25,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Afigya Kwabre North,3,0,0,0.0,INT05,3,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Afigya Kwabre South,14,0,0,0.0,INT05,14,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Agona East,3,0,0,0.0,INT05,3,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Agona West Municipal,1,0,0,0.0,INT05,1,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Ahafo Ano North,11,0,0,0.0,INT05,11,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Ahafo Ano South East,177,44,0,267.39,INT05,133,24.858757062146893,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Ahafo Ano South West,42,0,0,0.0,INT05,42,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Ahanta West Municipal,70,0,0,0.0,INT05,70,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Ajumako-enyan-essiam,27,0,0,0.0,INT05,27,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Akwapem North,1,0,0,0.0,INT05,1,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Akwapem South,18,0,0,0.0,INT05,18,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Akyem Mansa,30,0,0,0.0,INT05,30,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Amansie Central,294,41,0,94.68,INT05,253,13.945578231292515,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Amansie South,248,115,0,375.03,INT05,133,46.37096774193548,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Amansie West,192,0,0,0.0,INT05,192,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Aowin,429,55,0,140.94,INT05,374,12.82051282051282,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Asante Akim Central Municipal,80,0,0,0.0,INT05,80,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Asante Akim North,32,5,0,12.69,INT05,27,15.625,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Asante Akim South,78,2,0,6.39,INT05,76,2.564102564102564,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Asene Akroso Manso,30,8,0,52.56,INT05,22,26.666666666666668,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Asikuma-odoben-brakwa,6,0,0,0.0,INT05,6,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Asokwa  Municipal,2,0,0,0.0,INT05,2,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Assin Fosu,1,0,0,0.0,INT05,1,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Assin North,22,0,0,0.0,INT05,22,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Assin South,4,0,0,0.0,INT05,4,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Asunafo North Municipal,10,0,0,0.0,INT05,10,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Asunafo South,10,0,0,0.0,INT05,10,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Asutifi North,28,0,0,0.0,INT05,28,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Asutifi South,20,0,0,0.0,INT05,20,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Atiwa East,136,50,0,213.66,INT05,86,36.76470588235294,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Atiwa West,374,177,0,618.93,INT05,197,47.32620320855615,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Atwima Kwanwoma,15,0,0,0.0,INT05,15,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Atwima Mponua,273,87,0,333.54,INT05,186,31.868131868131865,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Atwima Nwabiagya North,7,0,0,0.0,INT05,7,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Atwima Nwabiagya South,56,22,0,132.12,INT05,34,39.285714285714285,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Ayensuano,40,0,0,0.0,INT05,40,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Bekwai Municipal,155,0,0,0.0,INT05,155,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Bia East,3,0,0,0.0,INT05,3,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Bia West,3,0,0,0.0,INT05,3,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Bibiani-anhwiaso-bekwai Municipal,143,12,0,72.45,INT05,131,8.391608391608392,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Birim Central Municipal,19,3,0,3.7800000000000002,INT05,16,15.789473684210526,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Birim North,89,14,0,87.11999999999999,INT05,75,15.730337078651685,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Birim South,8,0,0,0.0,INT05,8,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Bodi,39,0,0,0.0,INT05,39,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Bosome Freho,75,6,0,23.4,INT05,69,8.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Bosomtwe,45,0,0,0.0,INT05,45,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Cape Coast Metropolitan,1,0,0,0.0,INT05,1,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Denkyembour,92,9,0,34.65,INT05,83,9.782608695652174,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Dormaa Municipal,11,0,0,0.0,INT05,11,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Dormaa West,1,0,0,0.0,INT05,1,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Effia Kwesimintsim Municipal,2,0,0,0.0,INT05,2,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Ejisu Municipal,60,0,0,0.0,INT05,60,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Ejura-sekyedumase,1,0,0,0.0,INT05,1,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Ellembelle,48,0,0,0.0,INT05,48,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Fanteakwa North,34,0,0,0.0,INT05,34,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Fanteakwa South,86,0,0,0.0,INT05,86,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Ga Central Municipal,1,0,0,0.0,INT05,1,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Ga East,2,0,0,0.0,INT05,2,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Ga North Municipal,5,0,0,0.0,INT05,5,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Ga South Municipal,4,0,0,0.0,INT05,4,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Ga West Municipal,1,0,0,0.0,INT05,1,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Gomoa Central,3,0,0,0.0,INT05,3,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Gomoa East,18,0,0,0.0,INT05,18,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Gomoa West,15,0,0,0.0,INT05,15,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Jomoro,31,0,0,0.0,INT05,31,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Juaben Municipal,15,0,0,0.0,INT05,15,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Juaboso,49,0,0,0.0,INT05,49,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Komenda-edina-eguafo-abirem Municipal,56,0,0,0.0,INT05,56,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Kumasi Metropolitan,1,0,0,0.0,INT05,1,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Kwabre East,11,0,0,0.0,INT05,11,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Kwadaso Municipal,2,0,0,0.0,INT05,2,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Kwaebibirem,183,15,0,60.03,INT05,168,8.19672131147541,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Kwahu Afram Plains South,11,5,0,11.25,INT05,6,45.45454545454545,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Kwahu East,102,7,0,44.55,INT05,95,6.862745098039216,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Kwahu South,42,0,0,0.0,INT05,42,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Kwahu West,49,1,0,12.42,INT05,48,2.0408163265306123,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Mampong Municipal,3,0,0,0.0,INT05,3,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Mfantseman Municipal,1,0,0,0.0,INT05,1,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Mpohor,53,0,0,0.0,INT05,53,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+New Juaben North Municipal,2,0,0,0.0,INT05,2,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Nsawam Adoagyiri,16,0,0,0.0,INT05,16,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Nzema East,89,0,0,0.0,INT05,89,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Obuasi East,20,0,0,0.0,INT05,20,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Obuasi Municipal,47,0,0,0.0,INT05,47,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Offinso Municipal,18,0,0,0.0,INT05,18,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Offinso North,1,0,0,0.0,INT05,1,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Oforikrom Municipal,2,0,0,0.0,INT05,2,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Okere,3,0,0,0.0,INT05,3,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Prestea/huni Valley,282,19,0,57.06,INT05,263,6.73758865248227,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Sefwi Akontombra,28,0,0,0.0,INT05,28,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Sefwi-wiawso,24,0,0,0.0,INT05,24,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Sekondi Takoradi Metropolis,7,0,0,0.0,INT05,7,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Sekyere Afram Plains North,6,0,0,0.0,INT05,6,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Sekyere Central,19,0,0,0.0,INT05,19,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Sekyere East,9,0,0,0.0,INT05,9,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Sekyere Kumawu,23,0,0,0.0,INT05,23,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Sekyere South,29,0,0,0.0,INT05,29,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Shama,24,0,0,0.0,INT05,24,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Suaman,21,0,0,0.0,INT05,21,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Suhum Municipal,7,0,0,0.0,INT05,7,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Sunyani Municipal,7,0,0,0.0,INT05,7,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Tano North Municipal,14,0,0,0.0,INT05,14,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Tano South Municipal,15,0,0,0.0,INT05,15,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Tarkwa Nsuaem,196,34,0,93.06,INT05,162,17.346938775510203,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Twifo Atti-morkwa,22,0,0,0.0,INT05,22,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Twifo Hemang Lower Denkyira,4,0,0,0.0,INT05,4,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Upper Denkyira East Municipal,71,3,0,7.02,INT05,68,4.225352112676056,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Upper Denkyira West,270,66,0,197.28,INT05,204,24.444444444444443,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Upper Manya,1,0,0,0.0,INT05,1,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Upper West Akim,14,0,0,0.0,INT05,14,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Wassa Amenfi Central,438,120,0,316.35,INT05,318,27.397260273972602,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Wassa Amenfi East,763,147,0,370.8,INT05,616,19.26605504587156,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Wassa Amenfi West,308,0,0,0.0,INT05,308,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Wassa East,72,0,0,0.0,INT05,72,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+West Akim,57,0,0,0.0,INT05,57,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Yilo Krobo,2,0,0,0.0,INT05,2,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+,68,0,0,0.0,INT05,68,0.0,100.0,Spatial Monitoring,Coordinated Hotspot Monitoring
+Abuakwa North,4,0,0,0.0,INT06,4,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Abuakwa South,170,18,0,198.72,INT06,152,10.588235294117647,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Abura-asebu-kwamankese,5,0,0,0.0,INT06,5,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Achiase,8,2,0,30.240000000000002,INT06,6,25.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Adansi Akrofuom,139,4,0,27.630000000000003,INT06,135,2.877697841726619,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Adansi Asokwa,41,1,0,9.54,INT06,40,2.4390243902439024,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Adansi North,55,10,0,78.03,INT06,45,18.181818181818183,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Adansi South,25,2,0,12.510000000000002,INT06,23,8.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Afigya Kwabre North,3,0,0,0.0,INT06,3,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Afigya Kwabre South,14,0,0,0.0,INT06,14,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Agona East,3,2,0,18.63,INT06,1,66.66666666666666,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Agona West Municipal,1,0,0,0.0,INT06,1,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Ahafo Ano North,11,1,0,5.67,INT06,10,9.090909090909092,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Ahafo Ano South East,177,43,0,457.38,INT06,134,24.293785310734464,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Ahafo Ano South West,42,3,0,27.990000000000002,INT06,39,7.142857142857142,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Ahanta West Municipal,70,6,0,61.92,INT06,64,8.571428571428571,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Ajumako-enyan-essiam,27,2,0,30.15,INT06,25,7.4074074074074066,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Akwapem North,1,0,0,0.0,INT06,1,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Akwapem South,18,0,0,0.0,INT06,18,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Akyem Mansa,30,6,0,51.21,INT06,24,20.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Amansie Central,294,10,0,81.63,INT06,284,3.4013605442176873,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Amansie South,248,20,0,197.01,INT06,228,8.064516129032258,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Amansie West,192,8,0,69.48,INT06,184,4.166666666666666,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Aowin,429,35,0,320.21999999999997,INT06,394,8.158508158508159,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Asante Akim Central Municipal,80,5,0,49.769999999999996,INT06,75,6.25,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Asante Akim North,32,2,0,22.77,INT06,30,6.25,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Asante Akim South,78,6,0,46.98,INT06,72,7.6923076923076925,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Asene Akroso Manso,30,16,0,177.21,INT06,14,53.333333333333336,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Asikuma-odoben-brakwa,6,1,0,9.54,INT06,5,16.666666666666664,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Asokwa  Municipal,2,0,0,0.0,INT06,2,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Assin Fosu,1,0,0,0.0,INT06,1,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Assin North,22,0,0,0.0,INT06,22,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Assin South,4,0,0,0.0,INT06,4,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Asunafo North Municipal,10,0,0,0.0,INT06,10,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Asunafo South,10,0,0,0.0,INT06,10,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Asutifi North,28,6,0,57.69,INT06,22,21.428571428571427,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Asutifi South,20,2,0,18.630000000000003,INT06,18,10.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Atiwa East,136,21,0,198.99,INT06,115,15.441176470588236,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Atiwa West,374,48,0,440.73,INT06,326,12.834224598930483,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Atwima Kwanwoma,15,0,0,0.0,INT06,15,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Atwima Mponua,273,22,0,242.19,INT06,251,8.058608058608058,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Atwima Nwabiagya North,7,0,0,0.0,INT06,7,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Atwima Nwabiagya South,56,7,0,113.31,INT06,49,12.5,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Ayensuano,40,4,0,66.51,INT06,36,10.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Bekwai Municipal,155,10,0,82.98,INT06,145,6.451612903225806,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Bia East,3,0,0,0.0,INT06,3,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Bia West,3,0,0,0.0,INT06,3,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Bibiani-anhwiaso-bekwai Municipal,143,22,0,198.54,INT06,121,15.384615384615385,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Birim Central Municipal,19,2,0,23.22,INT06,17,10.526315789473683,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Birim North,89,20,0,214.10999999999999,INT06,69,22.47191011235955,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Birim South,8,1,0,8.19,INT06,7,12.5,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Bodi,39,3,0,21.689999999999998,INT06,36,7.6923076923076925,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Bosome Freho,75,3,0,29.7,INT06,72,4.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Bosomtwe,45,4,0,40.59,INT06,41,8.88888888888889,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Cape Coast Metropolitan,1,0,0,0.0,INT06,1,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Denkyembour,92,11,0,134.55,INT06,81,11.956521739130435,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Dormaa Municipal,11,5,0,66.42,INT06,6,45.45454545454545,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Dormaa West,1,0,0,0.0,INT06,1,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Effia Kwesimintsim Municipal,2,0,0,0.0,INT06,2,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Ejisu Municipal,60,4,0,40.5,INT06,56,6.666666666666667,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Ejura-sekyedumase,1,0,0,0.0,INT06,1,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Ellembelle,48,2,0,20.43,INT06,46,4.166666666666666,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Fanteakwa North,34,7,0,163.44,INT06,27,20.588235294117645,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Fanteakwa South,86,12,0,133.82999999999998,INT06,74,13.953488372093023,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Ga Central Municipal,1,0,0,0.0,INT06,1,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Ga East,2,0,0,0.0,INT06,2,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Ga North Municipal,5,0,0,0.0,INT06,5,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Ga South Municipal,4,0,0,0.0,INT06,4,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Ga West Municipal,1,0,0,0.0,INT06,1,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Gomoa Central,3,1,0,33.39,INT06,2,33.33333333333333,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Gomoa East,18,0,0,0.0,INT06,18,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Gomoa West,15,1,0,7.83,INT06,14,6.666666666666667,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Jomoro,31,0,0,0.0,INT06,31,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Juaben Municipal,15,5,0,62.82,INT06,10,33.33333333333333,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Juaboso,49,2,0,14.31,INT06,47,4.081632653061225,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Komenda-edina-eguafo-abirem Municipal,56,6,0,61.02,INT06,50,10.714285714285714,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Kumasi Metropolitan,1,0,0,0.0,INT06,1,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Kwabre East,11,1,0,6.12,INT06,10,9.090909090909092,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Kwadaso Municipal,2,0,0,0.0,INT06,2,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Kwaebibirem,183,26,0,233.73,INT06,157,14.207650273224044,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Kwahu Afram Plains South,11,1,0,8.82,INT06,10,9.090909090909092,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Kwahu East,102,12,0,163.17,INT06,90,11.76470588235294,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Kwahu South,42,4,0,29.52,INT06,38,9.523809523809524,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Kwahu West,49,6,0,58.32,INT06,43,12.244897959183673,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Mampong Municipal,3,0,0,0.0,INT06,3,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Mfantseman Municipal,1,0,0,0.0,INT06,1,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Mpohor,53,2,0,16.47,INT06,51,3.7735849056603774,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+New Juaben North Municipal,2,0,0,0.0,INT06,2,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Nsawam Adoagyiri,16,3,0,29.07,INT06,13,18.75,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Nzema East,89,4,0,33.12,INT06,85,4.49438202247191,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Obuasi East,20,1,0,8.55,INT06,19,5.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Obuasi Municipal,47,6,0,72.27,INT06,41,12.76595744680851,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Offinso Municipal,18,1,0,5.67,INT06,17,5.555555555555555,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Offinso North,1,0,0,0.0,INT06,1,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Oforikrom Municipal,2,0,0,0.0,INT06,2,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Okere,3,0,0,0.0,INT06,3,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Prestea/huni Valley,282,16,0,170.91,INT06,266,5.673758865248227,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Sefwi Akontombra,28,1,0,7.2,INT06,27,3.571428571428571,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Sefwi-wiawso,24,4,0,34.019999999999996,INT06,20,16.666666666666664,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Sekondi Takoradi Metropolis,7,0,0,0.0,INT06,7,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Sekyere Afram Plains North,6,1,0,13.14,INT06,5,16.666666666666664,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Sekyere Central,19,4,0,58.41,INT06,15,21.052631578947366,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Sekyere East,9,0,0,0.0,INT06,9,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Sekyere Kumawu,23,3,0,20.25,INT06,20,13.043478260869565,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Sekyere South,29,4,0,52.739999999999995,INT06,25,13.793103448275861,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Shama,24,3,0,86.39999999999999,INT06,21,12.5,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Suaman,21,4,0,26.55,INT06,17,19.047619047619047,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Suhum Municipal,7,0,0,0.0,INT06,7,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Sunyani Municipal,7,1,0,17.82,INT06,6,14.285714285714285,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Tano North Municipal,14,2,0,15.75,INT06,12,14.285714285714285,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Tano South Municipal,15,2,0,14.219999999999999,INT06,13,13.333333333333334,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Tarkwa Nsuaem,196,20,0,213.66,INT06,176,10.204081632653061,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Twifo Atti-morkwa,22,1,0,5.85,INT06,21,4.545454545454546,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Twifo Hemang Lower Denkyira,4,0,0,0.0,INT06,4,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Upper Denkyira East Municipal,71,3,0,20.25,INT06,68,4.225352112676056,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Upper Denkyira West,270,19,0,142.92,INT06,251,7.037037037037037,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Upper Manya,1,0,0,0.0,INT06,1,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Upper West Akim,14,3,0,23.939999999999998,INT06,11,21.428571428571427,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Wassa Amenfi Central,438,24,0,214.56,INT06,414,5.47945205479452,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Wassa Amenfi East,763,67,0,635.49,INT06,696,8.781127129750983,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Wassa Amenfi West,308,28,0,329.49,INT06,280,9.090909090909092,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Wassa East,72,6,0,61.019999999999996,INT06,66,8.333333333333332,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+West Akim,57,7,0,73.98,INT06,50,12.280701754385964,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Yilo Krobo,2,0,0,0.0,INT06,2,0.0,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+,68,4,0,30.419999999999998,INT06,64,5.88235294117647,100.0,Disturbance Assessment,Detailed Disturbance Extent Assessment
+Abuakwa North,4,0,0,0.0,INT07,4,0.0,100.0,Information Verification,Surface Water Information Verification
+Abuakwa South,170,11,0,25.92,INT07,159,6.470588235294119,100.0,Information Verification,Surface Water Information Verification
+Abura-asebu-kwamankese,5,0,0,0.0,INT07,5,0.0,100.0,Information Verification,Surface Water Information Verification
+Achiase,8,0,0,0.0,INT07,8,0.0,100.0,Information Verification,Surface Water Information Verification
+Adansi Akrofuom,139,4,0,6.21,INT07,135,2.877697841726619,100.0,Information Verification,Surface Water Information Verification
+Adansi Asokwa,41,0,0,0.0,INT07,41,0.0,100.0,Information Verification,Surface Water Information Verification
+Adansi North,55,0,0,0.0,INT07,55,0.0,100.0,Information Verification,Surface Water Information Verification
+Adansi South,25,0,0,0.0,INT07,25,0.0,100.0,Information Verification,Surface Water Information Verification
+Afigya Kwabre North,3,0,0,0.0,INT07,3,0.0,100.0,Information Verification,Surface Water Information Verification
+Afigya Kwabre South,14,0,0,0.0,INT07,14,0.0,100.0,Information Verification,Surface Water Information Verification
+Agona East,3,0,0,0.0,INT07,3,0.0,100.0,Information Verification,Surface Water Information Verification
+Agona West Municipal,1,0,0,0.0,INT07,1,0.0,100.0,Information Verification,Surface Water Information Verification
+Ahafo Ano North,11,3,0,4.41,INT07,8,27.27272727272727,100.0,Information Verification,Surface Water Information Verification
+Ahafo Ano South East,177,5,0,18.72,INT07,172,2.824858757062147,100.0,Information Verification,Surface Water Information Verification
+Ahafo Ano South West,42,2,0,3.24,INT07,40,4.761904761904762,100.0,Information Verification,Surface Water Information Verification
+Ahanta West Municipal,70,2,0,3.6,INT07,68,2.857142857142857,100.0,Information Verification,Surface Water Information Verification
+Ajumako-enyan-essiam,27,1,0,3.06,INT07,26,3.7037037037037033,100.0,Information Verification,Surface Water Information Verification
+Akwapem North,1,0,0,0.0,INT07,1,0.0,100.0,Information Verification,Surface Water Information Verification
+Akwapem South,18,0,0,0.0,INT07,18,0.0,100.0,Information Verification,Surface Water Information Verification
+Akyem Mansa,30,2,0,4.859999999999999,INT07,28,6.666666666666667,100.0,Information Verification,Surface Water Information Verification
+Amansie Central,294,64,0,139.77,INT07,230,21.768707482993197,100.0,Information Verification,Surface Water Information Verification
+Amansie South,248,48,0,140.22,INT07,200,19.35483870967742,100.0,Information Verification,Surface Water Information Verification
+Amansie West,192,36,0,74.43,INT07,156,18.75,100.0,Information Verification,Surface Water Information Verification
+Aowin,429,26,0,96.39,INT07,403,6.0606060606060606,100.0,Information Verification,Surface Water Information Verification
+Asante Akim Central Municipal,80,24,0,55.17,INT07,56,30.0,100.0,Information Verification,Surface Water Information Verification
+Asante Akim North,32,0,0,0.0,INT07,32,0.0,100.0,Information Verification,Surface Water Information Verification
+Asante Akim South,78,5,0,8.91,INT07,73,6.41025641025641,100.0,Information Verification,Surface Water Information Verification
+Asene Akroso Manso,30,0,0,0.0,INT07,30,0.0,100.0,Information Verification,Surface Water Information Verification
+Asikuma-odoben-brakwa,6,0,0,0.0,INT07,6,0.0,100.0,Information Verification,Surface Water Information Verification
+Asokwa  Municipal,2,0,0,0.0,INT07,2,0.0,100.0,Information Verification,Surface Water Information Verification
+Assin Fosu,1,0,0,0.0,INT07,1,0.0,100.0,Information Verification,Surface Water Information Verification
+Assin North,22,1,0,1.44,INT07,21,4.545454545454546,100.0,Information Verification,Surface Water Information Verification
+Assin South,4,1,0,1.08,INT07,3,25.0,100.0,Information Verification,Surface Water Information Verification
+Asunafo North Municipal,10,0,0,0.0,INT07,10,0.0,100.0,Information Verification,Surface Water Information Verification
+Asunafo South,10,0,0,0.0,INT07,10,0.0,100.0,Information Verification,Surface Water Information Verification
+Asutifi North,28,10,0,26.549999999999997,INT07,18,35.714285714285715,100.0,Information Verification,Surface Water Information Verification
+Asutifi South,20,5,0,16.650000000000002,INT07,15,25.0,100.0,Information Verification,Surface Water Information Verification
+Atiwa East,136,26,0,66.6,INT07,110,19.11764705882353,100.0,Information Verification,Surface Water Information Verification
+Atiwa West,374,61,0,264.42,INT07,313,16.31016042780749,100.0,Information Verification,Surface Water Information Verification
+Atwima Kwanwoma,15,0,0,0.0,INT07,15,0.0,100.0,Information Verification,Surface Water Information Verification
+Atwima Mponua,273,23,0,57.06,INT07,250,8.424908424908425,100.0,Information Verification,Surface Water Information Verification
+Atwima Nwabiagya North,7,0,0,0.0,INT07,7,0.0,100.0,Information Verification,Surface Water Information Verification
+Atwima Nwabiagya South,56,5,0,59.31,INT07,51,8.928571428571429,100.0,Information Verification,Surface Water Information Verification
+Ayensuano,40,9,0,25.650000000000002,INT07,31,22.5,100.0,Information Verification,Surface Water Information Verification
+Bekwai Municipal,155,0,0,0.0,INT07,155,0.0,100.0,Information Verification,Surface Water Information Verification
+Bia East,3,0,0,0.0,INT07,3,0.0,100.0,Information Verification,Surface Water Information Verification
+Bia West,3,0,0,0.0,INT07,3,0.0,100.0,Information Verification,Surface Water Information Verification
+Bibiani-anhwiaso-bekwai Municipal,143,39,0,133.74,INT07,104,27.27272727272727,100.0,Information Verification,Surface Water Information Verification
+Birim Central Municipal,19,0,0,0.0,INT07,19,0.0,100.0,Information Verification,Surface Water Information Verification
+Birim North,89,21,0,94.5,INT07,68,23.595505617977526,100.0,Information Verification,Surface Water Information Verification
+Birim South,8,0,0,0.0,INT07,8,0.0,100.0,Information Verification,Surface Water Information Verification
+Bodi,39,2,0,10.35,INT07,37,5.128205128205128,100.0,Information Verification,Surface Water Information Verification
+Bosome Freho,75,2,0,4.2299999999999995,INT07,73,2.666666666666667,100.0,Information Verification,Surface Water Information Verification
+Bosomtwe,45,0,0,0.0,INT07,45,0.0,100.0,Information Verification,Surface Water Information Verification
+Cape Coast Metropolitan,1,0,0,0.0,INT07,1,0.0,100.0,Information Verification,Surface Water Information Verification
+Denkyembour,92,11,0,27.81,INT07,81,11.956521739130435,100.0,Information Verification,Surface Water Information Verification
+Dormaa Municipal,11,8,0,73.89,INT07,3,72.72727272727273,100.0,Information Verification,Surface Water Information Verification
+Dormaa West,1,0,0,0.0,INT07,1,0.0,100.0,Information Verification,Surface Water Information Verification
+Effia Kwesimintsim Municipal,2,0,0,0.0,INT07,2,0.0,100.0,Information Verification,Surface Water Information Verification
+Ejisu Municipal,60,2,0,4.949999999999999,INT07,58,3.3333333333333335,100.0,Information Verification,Surface Water Information Verification
+Ejura-sekyedumase,1,0,0,0.0,INT07,1,0.0,100.0,Information Verification,Surface Water Information Verification
+Ellembelle,48,15,0,29.79,INT07,33,31.25,100.0,Information Verification,Surface Water Information Verification
+Fanteakwa North,34,1,0,2.16,INT07,33,2.941176470588235,100.0,Information Verification,Surface Water Information Verification
+Fanteakwa South,86,41,0,142.92,INT07,45,47.674418604651166,100.0,Information Verification,Surface Water Information Verification
+Ga Central Municipal,1,0,0,0.0,INT07,1,0.0,100.0,Information Verification,Surface Water Information Verification
+Ga East,2,0,0,0.0,INT07,2,0.0,100.0,Information Verification,Surface Water Information Verification
+Ga North Municipal,5,0,0,0.0,INT07,5,0.0,100.0,Information Verification,Surface Water Information Verification
+Ga South Municipal,4,0,0,0.0,INT07,4,0.0,100.0,Information Verification,Surface Water Information Verification
+Ga West Municipal,1,0,0,0.0,INT07,1,0.0,100.0,Information Verification,Surface Water Information Verification
+Gomoa Central,3,0,0,0.0,INT07,3,0.0,100.0,Information Verification,Surface Water Information Verification
+Gomoa East,18,1,0,1.62,INT07,17,5.555555555555555,100.0,Information Verification,Surface Water Information Verification
+Gomoa West,15,0,0,0.0,INT07,15,0.0,100.0,Information Verification,Surface Water Information Verification
+Jomoro,31,0,0,0.0,INT07,31,0.0,100.0,Information Verification,Surface Water Information Verification
+Juaben Municipal,15,0,0,0.0,INT07,15,0.0,100.0,Information Verification,Surface Water Information Verification
+Juaboso,49,1,0,1.17,INT07,48,2.0408163265306123,100.0,Information Verification,Surface Water Information Verification
+Komenda-edina-eguafo-abirem Municipal,56,0,0,0.0,INT07,56,0.0,100.0,Information Verification,Surface Water Information Verification
+Kumasi Metropolitan,1,0,0,0.0,INT07,1,0.0,100.0,Information Verification,Surface Water Information Verification
+Kwabre East,11,0,0,0.0,INT07,11,0.0,100.0,Information Verification,Surface Water Information Verification
+Kwadaso Municipal,2,0,0,0.0,INT07,2,0.0,100.0,Information Verification,Surface Water Information Verification
+Kwaebibirem,183,47,0,142.47,INT07,136,25.683060109289617,100.0,Information Verification,Surface Water Information Verification
+Kwahu Afram Plains South,11,0,0,0.0,INT07,11,0.0,100.0,Information Verification,Surface Water Information Verification
+Kwahu East,102,6,0,13.95,INT07,96,5.88235294117647,100.0,Information Verification,Surface Water Information Verification
+Kwahu South,42,0,0,0.0,INT07,42,0.0,100.0,Information Verification,Surface Water Information Verification
+Kwahu West,49,26,0,78.12,INT07,23,53.06122448979592,100.0,Information Verification,Surface Water Information Verification
+Mampong Municipal,3,0,0,0.0,INT07,3,0.0,100.0,Information Verification,Surface Water Information Verification
+Mfantseman Municipal,1,0,0,0.0,INT07,1,0.0,100.0,Information Verification,Surface Water Information Verification
+Mpohor,53,14,0,30.330000000000002,INT07,39,26.41509433962264,100.0,Information Verification,Surface Water Information Verification
+New Juaben North Municipal,2,1,0,2.52,INT07,1,50.0,100.0,Information Verification,Surface Water Information Verification
+Nsawam Adoagyiri,16,0,0,0.0,INT07,16,0.0,100.0,Information Verification,Surface Water Information Verification
+Nzema East,89,15,0,23.94,INT07,74,16.853932584269664,100.0,Information Verification,Surface Water Information Verification
+Obuasi East,20,0,0,0.0,INT07,20,0.0,100.0,Information Verification,Surface Water Information Verification
+Obuasi Municipal,47,15,0,66.6,INT07,32,31.914893617021278,100.0,Information Verification,Surface Water Information Verification
+Offinso Municipal,18,0,0,0.0,INT07,18,0.0,100.0,Information Verification,Surface Water Information Verification
+Offinso North,1,0,0,0.0,INT07,1,0.0,100.0,Information Verification,Surface Water Information Verification
+Oforikrom Municipal,2,0,0,0.0,INT07,2,0.0,100.0,Information Verification,Surface Water Information Verification
+Okere,3,0,0,0.0,INT07,3,0.0,100.0,Information Verification,Surface Water Information Verification
+Prestea/huni Valley,282,87,0,263.43,INT07,195,30.851063829787233,100.0,Information Verification,Surface Water Information Verification
+Sefwi Akontombra,28,2,0,6.66,INT07,26,7.142857142857142,100.0,Information Verification,Surface Water Information Verification
+Sefwi-wiawso,24,2,0,12.69,INT07,22,8.333333333333332,100.0,Information Verification,Surface Water Information Verification
+Sekondi Takoradi Metropolis,7,0,0,0.0,INT07,7,0.0,100.0,Information Verification,Surface Water Information Verification
+Sekyere Afram Plains North,6,0,0,0.0,INT07,6,0.0,100.0,Information Verification,Surface Water Information Verification
+Sekyere Central,19,0,0,0.0,INT07,19,0.0,100.0,Information Verification,Surface Water Information Verification
+Sekyere East,9,0,0,0.0,INT07,9,0.0,100.0,Information Verification,Surface Water Information Verification
+Sekyere Kumawu,23,0,0,0.0,INT07,23,0.0,100.0,Information Verification,Surface Water Information Verification
+Sekyere South,29,1,0,1.44,INT07,28,3.4482758620689653,100.0,Information Verification,Surface Water Information Verification
+Shama,24,0,0,0.0,INT07,24,0.0,100.0,Information Verification,Surface Water Information Verification
+Suaman,21,4,0,18.9,INT07,17,19.047619047619047,100.0,Information Verification,Surface Water Information Verification
+Suhum Municipal,7,0,0,0.0,INT07,7,0.0,100.0,Information Verification,Surface Water Information Verification
+Sunyani Municipal,7,0,0,0.0,INT07,7,0.0,100.0,Information Verification,Surface Water Information Verification
+Tano North Municipal,14,3,0,6.39,INT07,11,21.428571428571427,100.0,Information Verification,Surface Water Information Verification
+Tano South Municipal,15,0,0,0.0,INT07,15,0.0,100.0,Information Verification,Surface Water Information Verification
+Tarkwa Nsuaem,196,105,0,368.01,INT07,91,53.57142857142857,100.0,Information Verification,Surface Water Information Verification
+Twifo Atti-morkwa,22,0,0,0.0,INT07,22,0.0,100.0,Information Verification,Surface Water Information Verification
+Twifo Hemang Lower Denkyira,4,0,0,0.0,INT07,4,0.0,100.0,Information Verification,Surface Water Information Verification
+Upper Denkyira East Municipal,71,3,0,4.14,INT07,68,4.225352112676056,100.0,Information Verification,Surface Water Information Verification
+Upper Denkyira West,270,17,0,51.3,INT07,253,6.296296296296296,100.0,Information Verification,Surface Water Information Verification
+Upper Manya,1,0,0,0.0,INT07,1,0.0,100.0,Information Verification,Surface Water Information Verification
+Upper West Akim,14,3,0,7.47,INT07,11,21.428571428571427,100.0,Information Verification,Surface Water Information Verification
+Wassa Amenfi Central,438,58,0,134.37,INT07,380,13.24200913242009,100.0,Information Verification,Surface Water Information Verification
+Wassa Amenfi East,763,107,0,312.84,INT07,656,14.02359108781127,100.0,Information Verification,Surface Water Information Verification
+Wassa Amenfi West,308,65,0,268.47,INT07,243,21.1038961038961,100.0,Information Verification,Surface Water Information Verification
+Wassa East,72,5,0,7.470000000000001,INT07,67,6.944444444444445,100.0,Information Verification,Surface Water Information Verification
+West Akim,57,2,0,3.78,INT07,55,3.508771929824561,100.0,Information Verification,Surface Water Information Verification
+Yilo Krobo,2,0,0,0.0,INT07,2,0.0,100.0,Information Verification,Surface Water Information Verification
+,68,2,0,3.42,INT07,66,2.941176470588235,100.0,Information Verification,Surface Water Information Verification
+Abuakwa North,4,0,0,0.0,INT08,4,0.0,100.0,Information Verification,Settlement Proximity Verification
+Abuakwa South,170,0,0,0.0,INT08,170,0.0,100.0,Information Verification,Settlement Proximity Verification
+Abura-asebu-kwamankese,5,0,0,0.0,INT08,5,0.0,100.0,Information Verification,Settlement Proximity Verification
+Achiase,8,0,0,0.0,INT08,8,0.0,100.0,Information Verification,Settlement Proximity Verification
+Adansi Akrofuom,139,0,0,0.0,INT08,139,0.0,100.0,Information Verification,Settlement Proximity Verification
+Adansi Asokwa,41,0,0,0.0,INT08,41,0.0,100.0,Information Verification,Settlement Proximity Verification
+Adansi North,55,0,0,0.0,INT08,55,0.0,100.0,Information Verification,Settlement Proximity Verification
+Adansi South,25,0,0,0.0,INT08,25,0.0,100.0,Information Verification,Settlement Proximity Verification
+Afigya Kwabre North,3,0,0,0.0,INT08,3,0.0,100.0,Information Verification,Settlement Proximity Verification
+Afigya Kwabre South,14,0,0,0.0,INT08,14,0.0,100.0,Information Verification,Settlement Proximity Verification
+Agona East,3,0,0,0.0,INT08,3,0.0,100.0,Information Verification,Settlement Proximity Verification
+Agona West Municipal,1,0,0,0.0,INT08,1,0.0,100.0,Information Verification,Settlement Proximity Verification
+Ahafo Ano North,11,0,0,0.0,INT08,11,0.0,100.0,Information Verification,Settlement Proximity Verification
+Ahafo Ano South East,177,0,0,0.0,INT08,177,0.0,100.0,Information Verification,Settlement Proximity Verification
+Ahafo Ano South West,42,0,0,0.0,INT08,42,0.0,100.0,Information Verification,Settlement Proximity Verification
+Ahanta West Municipal,70,0,0,0.0,INT08,70,0.0,100.0,Information Verification,Settlement Proximity Verification
+Ajumako-enyan-essiam,27,0,0,0.0,INT08,27,0.0,100.0,Information Verification,Settlement Proximity Verification
+Akwapem North,1,0,0,0.0,INT08,1,0.0,100.0,Information Verification,Settlement Proximity Verification
+Akwapem South,18,0,0,0.0,INT08,18,0.0,100.0,Information Verification,Settlement Proximity Verification
+Akyem Mansa,30,0,0,0.0,INT08,30,0.0,100.0,Information Verification,Settlement Proximity Verification
+Amansie Central,294,0,0,0.0,INT08,294,0.0,100.0,Information Verification,Settlement Proximity Verification
+Amansie South,248,0,0,0.0,INT08,248,0.0,100.0,Information Verification,Settlement Proximity Verification
+Amansie West,192,0,0,0.0,INT08,192,0.0,100.0,Information Verification,Settlement Proximity Verification
+Aowin,429,0,0,0.0,INT08,429,0.0,100.0,Information Verification,Settlement Proximity Verification
+Asante Akim Central Municipal,80,0,0,0.0,INT08,80,0.0,100.0,Information Verification,Settlement Proximity Verification
+Asante Akim North,32,2,0,3.24,INT08,30,6.25,100.0,Information Verification,Settlement Proximity Verification
+Asante Akim South,78,0,0,0.0,INT08,78,0.0,100.0,Information Verification,Settlement Proximity Verification
+Asene Akroso Manso,30,0,0,0.0,INT08,30,0.0,100.0,Information Verification,Settlement Proximity Verification
+Asikuma-odoben-brakwa,6,0,0,0.0,INT08,6,0.0,100.0,Information Verification,Settlement Proximity Verification
+Asokwa  Municipal,2,0,0,0.0,INT08,2,0.0,100.0,Information Verification,Settlement Proximity Verification
+Assin Fosu,1,0,0,0.0,INT08,1,0.0,100.0,Information Verification,Settlement Proximity Verification
+Assin North,22,0,0,0.0,INT08,22,0.0,100.0,Information Verification,Settlement Proximity Verification
+Assin South,4,0,0,0.0,INT08,4,0.0,100.0,Information Verification,Settlement Proximity Verification
+Asunafo North Municipal,10,0,0,0.0,INT08,10,0.0,100.0,Information Verification,Settlement Proximity Verification
+Asunafo South,10,0,0,0.0,INT08,10,0.0,100.0,Information Verification,Settlement Proximity Verification
+Asutifi North,28,0,0,0.0,INT08,28,0.0,100.0,Information Verification,Settlement Proximity Verification
+Asutifi South,20,0,0,0.0,INT08,20,0.0,100.0,Information Verification,Settlement Proximity Verification
+Atiwa East,136,0,0,0.0,INT08,136,0.0,100.0,Information Verification,Settlement Proximity Verification
+Atiwa West,374,0,0,0.0,INT08,374,0.0,100.0,Information Verification,Settlement Proximity Verification
+Atwima Kwanwoma,15,0,0,0.0,INT08,15,0.0,100.0,Information Verification,Settlement Proximity Verification
+Atwima Mponua,273,0,0,0.0,INT08,273,0.0,100.0,Information Verification,Settlement Proximity Verification
+Atwima Nwabiagya North,7,0,0,0.0,INT08,7,0.0,100.0,Information Verification,Settlement Proximity Verification
+Atwima Nwabiagya South,56,0,0,0.0,INT08,56,0.0,100.0,Information Verification,Settlement Proximity Verification
+Ayensuano,40,0,0,0.0,INT08,40,0.0,100.0,Information Verification,Settlement Proximity Verification
+Bekwai Municipal,155,0,0,0.0,INT08,155,0.0,100.0,Information Verification,Settlement Proximity Verification
+Bia East,3,0,0,0.0,INT08,3,0.0,100.0,Information Verification,Settlement Proximity Verification
+Bia West,3,0,0,0.0,INT08,3,0.0,100.0,Information Verification,Settlement Proximity Verification
+Bibiani-anhwiaso-bekwai Municipal,143,0,0,0.0,INT08,143,0.0,100.0,Information Verification,Settlement Proximity Verification
+Birim Central Municipal,19,0,0,0.0,INT08,19,0.0,100.0,Information Verification,Settlement Proximity Verification
+Birim North,89,0,0,0.0,INT08,89,0.0,100.0,Information Verification,Settlement Proximity Verification
+Birim South,8,0,0,0.0,INT08,8,0.0,100.0,Information Verification,Settlement Proximity Verification
+Bodi,39,0,0,0.0,INT08,39,0.0,100.0,Information Verification,Settlement Proximity Verification
+Bosome Freho,75,0,0,0.0,INT08,75,0.0,100.0,Information Verification,Settlement Proximity Verification
+Bosomtwe,45,0,0,0.0,INT08,45,0.0,100.0,Information Verification,Settlement Proximity Verification
+Cape Coast Metropolitan,1,0,0,0.0,INT08,1,0.0,100.0,Information Verification,Settlement Proximity Verification
+Denkyembour,92,0,0,0.0,INT08,92,0.0,100.0,Information Verification,Settlement Proximity Verification
+Dormaa Municipal,11,0,0,0.0,INT08,11,0.0,100.0,Information Verification,Settlement Proximity Verification
+Dormaa West,1,0,0,0.0,INT08,1,0.0,100.0,Information Verification,Settlement Proximity Verification
+Effia Kwesimintsim Municipal,2,0,0,0.0,INT08,2,0.0,100.0,Information Verification,Settlement Proximity Verification
+Ejisu Municipal,60,0,0,0.0,INT08,60,0.0,100.0,Information Verification,Settlement Proximity Verification
+Ejura-sekyedumase,1,0,0,0.0,INT08,1,0.0,100.0,Information Verification,Settlement Proximity Verification
+Ellembelle,48,0,0,0.0,INT08,48,0.0,100.0,Information Verification,Settlement Proximity Verification
+Fanteakwa North,34,0,0,0.0,INT08,34,0.0,100.0,Information Verification,Settlement Proximity Verification
+Fanteakwa South,86,0,0,0.0,INT08,86,0.0,100.0,Information Verification,Settlement Proximity Verification
+Ga Central Municipal,1,0,0,0.0,INT08,1,0.0,100.0,Information Verification,Settlement Proximity Verification
+Ga East,2,0,0,0.0,INT08,2,0.0,100.0,Information Verification,Settlement Proximity Verification
+Ga North Municipal,5,0,0,0.0,INT08,5,0.0,100.0,Information Verification,Settlement Proximity Verification
+Ga South Municipal,4,0,0,0.0,INT08,4,0.0,100.0,Information Verification,Settlement Proximity Verification
+Ga West Municipal,1,0,0,0.0,INT08,1,0.0,100.0,Information Verification,Settlement Proximity Verification
+Gomoa Central,3,0,0,0.0,INT08,3,0.0,100.0,Information Verification,Settlement Proximity Verification
+Gomoa East,18,0,0,0.0,INT08,18,0.0,100.0,Information Verification,Settlement Proximity Verification
+Gomoa West,15,0,0,0.0,INT08,15,0.0,100.0,Information Verification,Settlement Proximity Verification
+Jomoro,31,0,0,0.0,INT08,31,0.0,100.0,Information Verification,Settlement Proximity Verification
+Juaben Municipal,15,0,0,0.0,INT08,15,0.0,100.0,Information Verification,Settlement Proximity Verification
+Juaboso,49,0,0,0.0,INT08,49,0.0,100.0,Information Verification,Settlement Proximity Verification
+Komenda-edina-eguafo-abirem Municipal,56,0,0,0.0,INT08,56,0.0,100.0,Information Verification,Settlement Proximity Verification
+Kumasi Metropolitan,1,0,0,0.0,INT08,1,0.0,100.0,Information Verification,Settlement Proximity Verification
+Kwabre East,11,0,0,0.0,INT08,11,0.0,100.0,Information Verification,Settlement Proximity Verification
+Kwadaso Municipal,2,0,0,0.0,INT08,2,0.0,100.0,Information Verification,Settlement Proximity Verification
+Kwaebibirem,183,0,0,0.0,INT08,183,0.0,100.0,Information Verification,Settlement Proximity Verification
+Kwahu Afram Plains South,11,0,0,0.0,INT08,11,0.0,100.0,Information Verification,Settlement Proximity Verification
+Kwahu East,102,0,0,0.0,INT08,102,0.0,100.0,Information Verification,Settlement Proximity Verification
+Kwahu South,42,0,0,0.0,INT08,42,0.0,100.0,Information Verification,Settlement Proximity Verification
+Kwahu West,49,0,0,0.0,INT08,49,0.0,100.0,Information Verification,Settlement Proximity Verification
+Mampong Municipal,3,0,0,0.0,INT08,3,0.0,100.0,Information Verification,Settlement Proximity Verification
+Mfantseman Municipal,1,0,0,0.0,INT08,1,0.0,100.0,Information Verification,Settlement Proximity Verification
+Mpohor,53,0,0,0.0,INT08,53,0.0,100.0,Information Verification,Settlement Proximity Verification
+New Juaben North Municipal,2,0,0,0.0,INT08,2,0.0,100.0,Information Verification,Settlement Proximity Verification
+Nsawam Adoagyiri,16,0,0,0.0,INT08,16,0.0,100.0,Information Verification,Settlement Proximity Verification
+Nzema East,89,0,0,0.0,INT08,89,0.0,100.0,Information Verification,Settlement Proximity Verification
+Obuasi East,20,0,0,0.0,INT08,20,0.0,100.0,Information Verification,Settlement Proximity Verification
+Obuasi Municipal,47,0,0,0.0,INT08,47,0.0,100.0,Information Verification,Settlement Proximity Verification
+Offinso Municipal,18,0,0,0.0,INT08,18,0.0,100.0,Information Verification,Settlement Proximity Verification
+Offinso North,1,0,0,0.0,INT08,1,0.0,100.0,Information Verification,Settlement Proximity Verification
+Oforikrom Municipal,2,0,0,0.0,INT08,2,0.0,100.0,Information Verification,Settlement Proximity Verification
+Okere,3,0,0,0.0,INT08,3,0.0,100.0,Information Verification,Settlement Proximity Verification
+Prestea/huni Valley,282,0,0,0.0,INT08,282,0.0,100.0,Information Verification,Settlement Proximity Verification
+Sefwi Akontombra,28,2,0,6.12,INT08,26,7.142857142857142,100.0,Information Verification,Settlement Proximity Verification
+Sefwi-wiawso,24,0,0,0.0,INT08,24,0.0,100.0,Information Verification,Settlement Proximity Verification
+Sekondi Takoradi Metropolis,7,0,0,0.0,INT08,7,0.0,100.0,Information Verification,Settlement Proximity Verification
+Sekyere Afram Plains North,6,1,0,13.14,INT08,5,16.666666666666664,100.0,Information Verification,Settlement Proximity Verification
+Sekyere Central,19,0,0,0.0,INT08,19,0.0,100.0,Information Verification,Settlement Proximity Verification
+Sekyere East,9,0,0,0.0,INT08,9,0.0,100.0,Information Verification,Settlement Proximity Verification
+Sekyere Kumawu,23,0,0,0.0,INT08,23,0.0,100.0,Information Verification,Settlement Proximity Verification
+Sekyere South,29,0,0,0.0,INT08,29,0.0,100.0,Information Verification,Settlement Proximity Verification
+Shama,24,0,0,0.0,INT08,24,0.0,100.0,Information Verification,Settlement Proximity Verification
+Suaman,21,0,0,0.0,INT08,21,0.0,100.0,Information Verification,Settlement Proximity Verification
+Suhum Municipal,7,0,0,0.0,INT08,7,0.0,100.0,Information Verification,Settlement Proximity Verification
+Sunyani Municipal,7,0,0,0.0,INT08,7,0.0,100.0,Information Verification,Settlement Proximity Verification
+Tano North Municipal,14,0,0,0.0,INT08,14,0.0,100.0,Information Verification,Settlement Proximity Verification
+Tano South Municipal,15,0,0,0.0,INT08,15,0.0,100.0,Information Verification,Settlement Proximity Verification
+Tarkwa Nsuaem,196,0,0,0.0,INT08,196,0.0,100.0,Information Verification,Settlement Proximity Verification
+Twifo Atti-morkwa,22,0,0,0.0,INT08,22,0.0,100.0,Information Verification,Settlement Proximity Verification
+Twifo Hemang Lower Denkyira,4,0,0,0.0,INT08,4,0.0,100.0,Information Verification,Settlement Proximity Verification
+Upper Denkyira East Municipal,71,0,0,0.0,INT08,71,0.0,100.0,Information Verification,Settlement Proximity Verification
+Upper Denkyira West,270,0,0,0.0,INT08,270,0.0,100.0,Information Verification,Settlement Proximity Verification
+Upper Manya,1,0,0,0.0,INT08,1,0.0,100.0,Information Verification,Settlement Proximity Verification
+Upper West Akim,14,0,0,0.0,INT08,14,0.0,100.0,Information Verification,Settlement Proximity Verification
+Wassa Amenfi Central,438,20,0,38.97,INT08,418,4.5662100456621,100.0,Information Verification,Settlement Proximity Verification
+Wassa Amenfi East,763,0,0,0.0,INT08,763,0.0,100.0,Information Verification,Settlement Proximity Verification
+Wassa Amenfi West,308,0,0,0.0,INT08,308,0.0,100.0,Information Verification,Settlement Proximity Verification
+Wassa East,72,1,0,3.51,INT08,71,1.3888888888888888,100.0,Information Verification,Settlement Proximity Verification
+West Akim,57,0,0,0.0,INT08,57,0.0,100.0,Information Verification,Settlement Proximity Verification
+Yilo Krobo,2,0,0,0.0,INT08,2,0.0,100.0,Information Verification,Settlement Proximity Verification
+,68,38,0,64.98,INT08,30,55.88235294117647,100.0,Information Verification,Settlement Proximity Verification
+Abuakwa North,4,0,0,0.0,INT09,4,0.0,100.0,Administrative Verification,Administrative Location Verification
+Abuakwa South,170,0,0,0.0,INT09,170,0.0,100.0,Administrative Verification,Administrative Location Verification
+Abura-asebu-kwamankese,5,0,0,0.0,INT09,5,0.0,100.0,Administrative Verification,Administrative Location Verification
+Achiase,8,0,0,0.0,INT09,8,0.0,100.0,Administrative Verification,Administrative Location Verification
+Adansi Akrofuom,139,0,0,0.0,INT09,139,0.0,100.0,Administrative Verification,Administrative Location Verification
+Adansi Asokwa,41,0,0,0.0,INT09,41,0.0,100.0,Administrative Verification,Administrative Location Verification
+Adansi North,55,0,0,0.0,INT09,55,0.0,100.0,Administrative Verification,Administrative Location Verification
+Adansi South,25,0,0,0.0,INT09,25,0.0,100.0,Administrative Verification,Administrative Location Verification
+Afigya Kwabre North,3,0,0,0.0,INT09,3,0.0,100.0,Administrative Verification,Administrative Location Verification
+Afigya Kwabre South,14,0,0,0.0,INT09,14,0.0,100.0,Administrative Verification,Administrative Location Verification
+Agona East,3,0,0,0.0,INT09,3,0.0,100.0,Administrative Verification,Administrative Location Verification
+Agona West Municipal,1,0,0,0.0,INT09,1,0.0,100.0,Administrative Verification,Administrative Location Verification
+Ahafo Ano North,11,0,0,0.0,INT09,11,0.0,100.0,Administrative Verification,Administrative Location Verification
+Ahafo Ano South East,177,0,0,0.0,INT09,177,0.0,100.0,Administrative Verification,Administrative Location Verification
+Ahafo Ano South West,42,0,0,0.0,INT09,42,0.0,100.0,Administrative Verification,Administrative Location Verification
+Ahanta West Municipal,70,0,0,0.0,INT09,70,0.0,100.0,Administrative Verification,Administrative Location Verification
+Ajumako-enyan-essiam,27,0,0,0.0,INT09,27,0.0,100.0,Administrative Verification,Administrative Location Verification
+Akwapem North,1,0,0,0.0,INT09,1,0.0,100.0,Administrative Verification,Administrative Location Verification
+Akwapem South,18,0,0,0.0,INT09,18,0.0,100.0,Administrative Verification,Administrative Location Verification
+Akyem Mansa,30,0,0,0.0,INT09,30,0.0,100.0,Administrative Verification,Administrative Location Verification
+Amansie Central,294,0,0,0.0,INT09,294,0.0,100.0,Administrative Verification,Administrative Location Verification
+Amansie South,248,0,0,0.0,INT09,248,0.0,100.0,Administrative Verification,Administrative Location Verification
+Amansie West,192,0,0,0.0,INT09,192,0.0,100.0,Administrative Verification,Administrative Location Verification
+Aowin,429,0,0,0.0,INT09,429,0.0,100.0,Administrative Verification,Administrative Location Verification
+Asante Akim Central Municipal,80,0,0,0.0,INT09,80,0.0,100.0,Administrative Verification,Administrative Location Verification
+Asante Akim North,32,0,0,0.0,INT09,32,0.0,100.0,Administrative Verification,Administrative Location Verification
+Asante Akim South,78,0,0,0.0,INT09,78,0.0,100.0,Administrative Verification,Administrative Location Verification
+Asene Akroso Manso,30,0,0,0.0,INT09,30,0.0,100.0,Administrative Verification,Administrative Location Verification
+Asikuma-odoben-brakwa,6,0,0,0.0,INT09,6,0.0,100.0,Administrative Verification,Administrative Location Verification
+Asokwa  Municipal,2,0,0,0.0,INT09,2,0.0,100.0,Administrative Verification,Administrative Location Verification
+Assin Fosu,1,0,0,0.0,INT09,1,0.0,100.0,Administrative Verification,Administrative Location Verification
+Assin North,22,0,0,0.0,INT09,22,0.0,100.0,Administrative Verification,Administrative Location Verification
+Assin South,4,0,0,0.0,INT09,4,0.0,100.0,Administrative Verification,Administrative Location Verification
+Asunafo North Municipal,10,0,0,0.0,INT09,10,0.0,100.0,Administrative Verification,Administrative Location Verification
+Asunafo South,10,0,0,0.0,INT09,10,0.0,100.0,Administrative Verification,Administrative Location Verification
+Asutifi North,28,0,0,0.0,INT09,28,0.0,100.0,Administrative Verification,Administrative Location Verification
+Asutifi South,20,0,0,0.0,INT09,20,0.0,100.0,Administrative Verification,Administrative Location Verification
+Atiwa East,136,0,0,0.0,INT09,136,0.0,100.0,Administrative Verification,Administrative Location Verification
+Atiwa West,374,0,0,0.0,INT09,374,0.0,100.0,Administrative Verification,Administrative Location Verification
+Atwima Kwanwoma,15,0,0,0.0,INT09,15,0.0,100.0,Administrative Verification,Administrative Location Verification
+Atwima Mponua,273,0,0,0.0,INT09,273,0.0,100.0,Administrative Verification,Administrative Location Verification
+Atwima Nwabiagya North,7,0,0,0.0,INT09,7,0.0,100.0,Administrative Verification,Administrative Location Verification
+Atwima Nwabiagya South,56,0,0,0.0,INT09,56,0.0,100.0,Administrative Verification,Administrative Location Verification
+Ayensuano,40,0,0,0.0,INT09,40,0.0,100.0,Administrative Verification,Administrative Location Verification
+Bekwai Municipal,155,0,0,0.0,INT09,155,0.0,100.0,Administrative Verification,Administrative Location Verification
+Bia East,3,0,0,0.0,INT09,3,0.0,100.0,Administrative Verification,Administrative Location Verification
+Bia West,3,0,0,0.0,INT09,3,0.0,100.0,Administrative Verification,Administrative Location Verification
+Bibiani-anhwiaso-bekwai Municipal,143,0,0,0.0,INT09,143,0.0,100.0,Administrative Verification,Administrative Location Verification
+Birim Central Municipal,19,0,0,0.0,INT09,19,0.0,100.0,Administrative Verification,Administrative Location Verification
+Birim North,89,0,0,0.0,INT09,89,0.0,100.0,Administrative Verification,Administrative Location Verification
+Birim South,8,0,0,0.0,INT09,8,0.0,100.0,Administrative Verification,Administrative Location Verification
+Bodi,39,0,0,0.0,INT09,39,0.0,100.0,Administrative Verification,Administrative Location Verification
+Bosome Freho,75,0,0,0.0,INT09,75,0.0,100.0,Administrative Verification,Administrative Location Verification
+Bosomtwe,45,0,0,0.0,INT09,45,0.0,100.0,Administrative Verification,Administrative Location Verification
+Cape Coast Metropolitan,1,0,0,0.0,INT09,1,0.0,100.0,Administrative Verification,Administrative Location Verification
+Denkyembour,92,0,0,0.0,INT09,92,0.0,100.0,Administrative Verification,Administrative Location Verification
+Dormaa Municipal,11,0,0,0.0,INT09,11,0.0,100.0,Administrative Verification,Administrative Location Verification
+Dormaa West,1,0,0,0.0,INT09,1,0.0,100.0,Administrative Verification,Administrative Location Verification
+Effia Kwesimintsim Municipal,2,0,0,0.0,INT09,2,0.0,100.0,Administrative Verification,Administrative Location Verification
+Ejisu Municipal,60,0,0,0.0,INT09,60,0.0,100.0,Administrative Verification,Administrative Location Verification
+Ejura-sekyedumase,1,0,0,0.0,INT09,1,0.0,100.0,Administrative Verification,Administrative Location Verification
+Ellembelle,48,0,0,0.0,INT09,48,0.0,100.0,Administrative Verification,Administrative Location Verification
+Fanteakwa North,34,0,0,0.0,INT09,34,0.0,100.0,Administrative Verification,Administrative Location Verification
+Fanteakwa South,86,0,0,0.0,INT09,86,0.0,100.0,Administrative Verification,Administrative Location Verification
+Ga Central Municipal,1,0,0,0.0,INT09,1,0.0,100.0,Administrative Verification,Administrative Location Verification
+Ga East,2,0,0,0.0,INT09,2,0.0,100.0,Administrative Verification,Administrative Location Verification
+Ga North Municipal,5,0,0,0.0,INT09,5,0.0,100.0,Administrative Verification,Administrative Location Verification
+Ga South Municipal,4,0,0,0.0,INT09,4,0.0,100.0,Administrative Verification,Administrative Location Verification
+Ga West Municipal,1,0,0,0.0,INT09,1,0.0,100.0,Administrative Verification,Administrative Location Verification
+Gomoa Central,3,0,0,0.0,INT09,3,0.0,100.0,Administrative Verification,Administrative Location Verification
+Gomoa East,18,0,0,0.0,INT09,18,0.0,100.0,Administrative Verification,Administrative Location Verification
+Gomoa West,15,0,0,0.0,INT09,15,0.0,100.0,Administrative Verification,Administrative Location Verification
+Jomoro,31,0,0,0.0,INT09,31,0.0,100.0,Administrative Verification,Administrative Location Verification
+Juaben Municipal,15,0,0,0.0,INT09,15,0.0,100.0,Administrative Verification,Administrative Location Verification
+Juaboso,49,0,0,0.0,INT09,49,0.0,100.0,Administrative Verification,Administrative Location Verification
+Komenda-edina-eguafo-abirem Municipal,56,0,0,0.0,INT09,56,0.0,100.0,Administrative Verification,Administrative Location Verification
+Kumasi Metropolitan,1,0,0,0.0,INT09,1,0.0,100.0,Administrative Verification,Administrative Location Verification
+Kwabre East,11,0,0,0.0,INT09,11,0.0,100.0,Administrative Verification,Administrative Location Verification
+Kwadaso Municipal,2,0,0,0.0,INT09,2,0.0,100.0,Administrative Verification,Administrative Location Verification
+Kwaebibirem,183,0,0,0.0,INT09,183,0.0,100.0,Administrative Verification,Administrative Location Verification
+Kwahu Afram Plains South,11,0,0,0.0,INT09,11,0.0,100.0,Administrative Verification,Administrative Location Verification
+Kwahu East,102,0,0,0.0,INT09,102,0.0,100.0,Administrative Verification,Administrative Location Verification
+Kwahu South,42,0,0,0.0,INT09,42,0.0,100.0,Administrative Verification,Administrative Location Verification
+Kwahu West,49,0,0,0.0,INT09,49,0.0,100.0,Administrative Verification,Administrative Location Verification
+Mampong Municipal,3,0,0,0.0,INT09,3,0.0,100.0,Administrative Verification,Administrative Location Verification
+Mfantseman Municipal,1,0,0,0.0,INT09,1,0.0,100.0,Administrative Verification,Administrative Location Verification
+Mpohor,53,0,0,0.0,INT09,53,0.0,100.0,Administrative Verification,Administrative Location Verification
+New Juaben North Municipal,2,0,0,0.0,INT09,2,0.0,100.0,Administrative Verification,Administrative Location Verification
+Nsawam Adoagyiri,16,0,0,0.0,INT09,16,0.0,100.0,Administrative Verification,Administrative Location Verification
+Nzema East,89,0,0,0.0,INT09,89,0.0,100.0,Administrative Verification,Administrative Location Verification
+Obuasi East,20,0,0,0.0,INT09,20,0.0,100.0,Administrative Verification,Administrative Location Verification
+Obuasi Municipal,47,0,0,0.0,INT09,47,0.0,100.0,Administrative Verification,Administrative Location Verification
+Offinso Municipal,18,0,0,0.0,INT09,18,0.0,100.0,Administrative Verification,Administrative Location Verification
+Offinso North,1,0,0,0.0,INT09,1,0.0,100.0,Administrative Verification,Administrative Location Verification
+Oforikrom Municipal,2,0,0,0.0,INT09,2,0.0,100.0,Administrative Verification,Administrative Location Verification
+Okere,3,0,0,0.0,INT09,3,0.0,100.0,Administrative Verification,Administrative Location Verification
+Prestea/huni Valley,282,0,0,0.0,INT09,282,0.0,100.0,Administrative Verification,Administrative Location Verification
+Sefwi Akontombra,28,0,0,0.0,INT09,28,0.0,100.0,Administrative Verification,Administrative Location Verification
+Sefwi-wiawso,24,0,0,0.0,INT09,24,0.0,100.0,Administrative Verification,Administrative Location Verification
+Sekondi Takoradi Metropolis,7,0,0,0.0,INT09,7,0.0,100.0,Administrative Verification,Administrative Location Verification
+Sekyere Afram Plains North,6,0,0,0.0,INT09,6,0.0,100.0,Administrative Verification,Administrative Location Verification
+Sekyere Central,19,0,0,0.0,INT09,19,0.0,100.0,Administrative Verification,Administrative Location Verification
+Sekyere East,9,0,0,0.0,INT09,9,0.0,100.0,Administrative Verification,Administrative Location Verification
+Sekyere Kumawu,23,0,0,0.0,INT09,23,0.0,100.0,Administrative Verification,Administrative Location Verification
+Sekyere South,29,0,0,0.0,INT09,29,0.0,100.0,Administrative Verification,Administrative Location Verification
+Shama,24,0,0,0.0,INT09,24,0.0,100.0,Administrative Verification,Administrative Location Verification
+Suaman,21,0,0,0.0,INT09,21,0.0,100.0,Administrative Verification,Administrative Location Verification
+Suhum Municipal,7,0,0,0.0,INT09,7,0.0,100.0,Administrative Verification,Administrative Location Verification
+Sunyani Municipal,7,0,0,0.0,INT09,7,0.0,100.0,Administrative Verification,Administrative Location Verification
+Tano North Municipal,14,0,0,0.0,INT09,14,0.0,100.0,Administrative Verification,Administrative Location Verification
+Tano South Municipal,15,0,0,0.0,INT09,15,0.0,100.0,Administrative Verification,Administrative Location Verification
+Tarkwa Nsuaem,196,0,0,0.0,INT09,196,0.0,100.0,Administrative Verification,Administrative Location Verification
+Twifo Atti-morkwa,22,0,0,0.0,INT09,22,0.0,100.0,Administrative Verification,Administrative Location Verification
+Twifo Hemang Lower Denkyira,4,0,0,0.0,INT09,4,0.0,100.0,Administrative Verification,Administrative Location Verification
+Upper Denkyira East Municipal,71,0,0,0.0,INT09,71,0.0,100.0,Administrative Verification,Administrative Location Verification
+Upper Denkyira West,270,0,0,0.0,INT09,270,0.0,100.0,Administrative Verification,Administrative Location Verification
+Upper Manya,1,0,0,0.0,INT09,1,0.0,100.0,Administrative Verification,Administrative Location Verification
+Upper West Akim,14,0,0,0.0,INT09,14,0.0,100.0,Administrative Verification,Administrative Location Verification
+Wassa Amenfi Central,438,0,0,0.0,INT09,438,0.0,100.0,Administrative Verification,Administrative Location Verification
+Wassa Amenfi East,763,0,0,0.0,INT09,763,0.0,100.0,Administrative Verification,Administrative Location Verification
+Wassa Amenfi West,308,0,0,0.0,INT09,308,0.0,100.0,Administrative Verification,Administrative Location Verification
+Wassa East,72,0,0,0.0,INT09,72,0.0,100.0,Administrative Verification,Administrative Location Verification
+West Akim,57,0,0,0.0,INT09,57,0.0,100.0,Administrative Verification,Administrative Location Verification
+Yilo Krobo,2,0,0,0.0,INT09,2,0.0,100.0,Administrative Verification,Administrative Location Verification
+,68,68,0,146.16,INT09,0,100.0,100.0,Administrative Verification,Administrative Location Verification

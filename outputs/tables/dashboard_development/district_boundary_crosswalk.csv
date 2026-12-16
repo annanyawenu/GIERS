@@ -1,0 +1,164 @@
+district,District_Boundary_ID,District_Boundary_Name,District_Name_Status,Patches,Total_Area_ha,Source_District_Total_Patches,Source_District_Match_Share_Pct
+Abuakwa North,2480657B42374646075926,Abuakwa North,Name Agreement,4,10.44,4,100.0
+Abuakwa South,2480657B6434141016984,Abuakwa South,Name Agreement,169,543.06,170,99.41176470588235
+Abuakwa South,2480657B5172435396617,Fanteakwa South,Name Review Required,1,1.35,170,0.5882352941176471
+Abura-asebu-kwamankese,2480657B30493820921,Abura-asebu-kwamankese,Name Agreement,5,6.57,5,100.0
+Achiase,2480657B77450065295387,Achiase,Name Agreement,8,40.230000000000004,8,100.0
+Adansi Akrofuom,2480657B88279606337785,Adansi Akrofuom,Name Agreement,138,304.92,139,99.28057553956835
+Adansi Akrofuom,2480657B45731574572143,Upper Denkyira East Municipal,Name Review Required,1,1.08,139,0.7194244604316548
+Adansi Asokwa,2480657B45906044715427,Adansi Asokwa,Name Agreement,41,93.96,41,100.0
+Adansi North,2480657B92670413622569,Adansi North,Name Agreement,54,166.68,55,98.18181818181819
+Adansi North,2480657B45906044715427,Adansi Asokwa,Name Review Required,1,6.84,55,1.8181818181818181
+Adansi South,2480657B97463209696641,Adansi South,Name Agreement,25,60.75,25,100.0
+Afigya Kwabre North,2480657B47912218033723,Afigya Kwabre North,Name Agreement,3,6.300000000000001,3,100.0
+Afigya Kwabre South,2480657B27047738560833,Afigya Kwabre South,Name Agreement,14,26.82,14,100.0
+Agona East,2480657B54607197552612,Agona East,Name Agreement,3,19.71,3,100.0
+Agona West Municipal,2480657B39435178884870,Agona West Municipal,Name Agreement,1,1.26,1,100.0
+Ahafo Ano North,2480657B6504340506710,Ahafo Ano North,Name Agreement,10,19.08,11,90.9090909090909
+Ahafo Ano North,2480657B58897854519282,Ahafo Ano South West,Name Review Required,1,5.67,11,9.090909090909092
+Ahafo Ano South East,2480657B91945870955547,Ahafo Ano South East,Name Agreement,177,776.97,177,100.0
+Ahafo Ano South West,2480657B58897854519282,Ahafo Ano South West,Name Agreement,42,116.46000000000001,42,100.0
+Ahanta West Municipal,2480657B81057694902297,Ahanta West Municipal,Name Agreement,70,184.14000000000001,70,100.0
+Ajumako-enyan-essiam,2480657B3117094904377,Ajumako-enyan-essiam,Name Agreement,27,83.25,27,100.0
+Akwapem North,2480657B16553972090858,Akwapem North,Name Agreement,1,1.17,1,100.0
+Akwapem South,2480657B26354408705676,Akwapem South,Name Agreement,18,31.95,18,100.0
+Akyem Mansa,2480657B32538733435540,Akyem Mansa,Name Agreement,30,104.58,30,100.0
+Amansie Central,2480657B25462964367622,Amansie Central,Name Agreement,293,630.72,294,99.65986394557824
+Amansie Central,2480657B43720081643569,Obuasi Municipal,Name Review Required,1,1.08,294,0.3401360544217687
+Amansie South,2480657B37143689168174,Amansie South,Name Agreement,246,674.19,248,99.19354838709677
+Amansie South,2480657B25462964367622,Amansie Central,Name Review Required,1,1.17,248,0.4032258064516129
+Amansie South,2480657B72362309510067,Upper Denkyira West,Name Review Required,1,3.06,248,0.4032258064516129
+Amansie West,2480657B59515552665793,Amansie West,Name Agreement,190,419.22,192,98.95833333333334
+Amansie West,2480657B37143689168174,Amansie South,Name Review Required,1,9.99,192,0.5208333333333333
+Amansie West,2480657B55478680834493,Bekwai Municipal,Name Review Required,1,2.79,192,0.5208333333333333
+Aowin,2480657B72501418673064,Aowin,Name Agreement,429,1136.97,429,100.0
+Asante Akim Central Municipal,2480657B1767599566587,Asante Akim Central Municipal,Name Agreement,79,202.77,80,98.75
+Asante Akim Central Municipal,2480657B30283206314404,Bosome Freho,Name Review Required,1,3.69,80,1.25
+Asante Akim North,2480657B62831767110058,Asante Akim North,Name Agreement,31,81.45,32,96.875
+Asante Akim North,2480657B37542209080123,Sekyere Afram Plains North,Name Review Required,1,2.07,32,3.125
+Asante Akim South,2480657B39079904074923,Asante Akim South,Name Agreement,76,195.48,78,97.43589743589743
+Asante Akim South,2480657B50723205918173,Kwahu West,Name Review Required,1,2.34,78,1.282051282051282
+Asante Akim South,2480657B81401264659986,Birim North,Name Review Required,1,4.77,78,1.282051282051282
+Asene Akroso Manso,2480657B68278489034036,Asene Akroso Manso,Name Agreement,30,211.59,30,100.0
+Asikuma-odoben-brakwa,2480657B2595733520620,Asikuma-odoben-brakwa,Name Agreement,6,20.97,6,100.0
+Asokwa  Municipal,2480657B91188187265148,Asokwa  Municipal,Name Agreement,2,3.87,2,100.0
+Assin Fosu,2480657B24956698199939,Assin Fosu,Name Agreement,1,1.26,1,100.0
+Assin North,2480657B44214183650816,Assin North,Name Agreement,22,39.69,22,100.0
+Assin South,2480657B73071492710762,Assin South,Name Agreement,4,7.29,4,100.0
+Asunafo North Municipal,2480657B96138797401471,Asunafo North Municipal,Name Agreement,10,18.99,10,100.0
+Asunafo South,2480657B2337940648547,Asunafo South,Name Agreement,9,14.67,10,90.0
+Asunafo South,2480657B56579001772859,Juaboso,Name Review Required,1,1.26,10,10.0
+Asutifi North,2480657B98266466330064,Asutifi North,Name Agreement,28,111.51,28,100.0
+Asutifi South,2480657B57037677938762,Asutifi South,Name Agreement,20,49.95,20,100.0
+Atiwa East,2480657B7526405183619,Atiwa East,Name Agreement,136,474.75,136,100.0
+Atiwa West,2480657B65169023596143,Atiwa West,Name Agreement,372,1152.9,374,99.46524064171123
+Atiwa West,2480657B54074930978119,Kwaebibirem,Name Review Required,1,2.25,374,0.267379679144385
+Atiwa West,2480657B7526405183619,Atiwa East,Name Review Required,1,3.06,374,0.267379679144385
+Atwima Kwanwoma,2480657B14749544754301,Atwima Kwanwoma,Name Agreement,15,23.04,15,100.0
+Atwima Mponua,2480657B25907117051030,Atwima Mponua,Name Agreement,272,771.9300000000001,273,99.63369963369964
+Atwima Mponua,2480657B37143689168174,Amansie South,Name Review Required,1,1.17,273,0.3663003663003663
+Atwima Nwabiagya North,2480657B14484334363928,Atwima Nwabiagya North,Name Agreement,7,13.41,7,100.0
+Atwima Nwabiagya South,2480657B44972771575405,Atwima Nwabiagya South,Name Agreement,55,214.82999999999998,56,98.21428571428571
+Atwima Nwabiagya South,2480657B91945870955547,Ahafo Ano South East,Name Review Required,1,1.98,56,1.7857142857142856
+Ayensuano,2480657B11085167902059,Ayensuano,Name Agreement,40,151.2,40,100.0
+Bekwai Municipal,2480657B55478680834493,Bekwai Municipal,Name Agreement,155,375.93,155,100.0
+Bia East,2480657B75704309897075,Bia East,Name Agreement,3,4.050000000000001,3,100.0
+Bia West,2480657B58435284570364,Bia West,Name Agreement,3,4.5,3,100.0
+Bibiani-anhwiaso-bekwai Municipal,2480657B81329004729189,Bibiani-anhwiaso-bekwai Municipal,Name Agreement,141,435.42,143,98.6013986013986
+Bibiani-anhwiaso-bekwai Municipal,2480657B37143689168174,Amansie South,Name Review Required,1,2.52,143,0.6993006993006993
+Bibiani-anhwiaso-bekwai Municipal,2480657B72362309510067,Upper Denkyira West,Name Review Required,1,6.12,143,0.6993006993006993
+Birim Central Municipal,2480657B80684943588404,Birim Central Municipal,Name Agreement,18,61.2,19,94.73684210526315
+Birim Central Municipal,2480657B53762921220630,Denkyembour,Name Review Required,1,1.53,19,5.263157894736842
+Birim North,2480657B81401264659986,Birim North,Name Agreement,89,372.06,89,100.0
+Birim South,2480657B71012260699376,Birim South,Name Agreement,8,19.44,8,100.0
+Bodi,2480657B1960270363323,Bodi,Name Agreement,39,103.41,39,100.0
+Bosome Freho,2480657B30283206314404,Bosome Freho,Name Agreement,75,177.39000000000001,75,100.0
+Bosomtwe,2480657B90441463194933,Bosomtwe,Name Agreement,45,125.55,45,100.0
+Cape Coast Metropolitan,2480657B31989943834082,Cape Coast Metropolitan,Name Agreement,1,2.61,1,100.0
+Denkyembour,2480657B53762921220630,Denkyembour,Name Agreement,91,313.92,92,98.91304347826086
+Denkyembour,2480657B57614018833162,West Akim,Name Review Required,1,1.08,92,1.0869565217391304
+Dormaa Municipal,2480657B85939384202988,Dormaa Municipal,Name Agreement,11,78.39,11,100.0
+Dormaa West,2480657B11503231198633,Dormaa West,Name Agreement,1,1.08,1,100.0
+Effia Kwesimintsim Municipal,2480657B49181902253284,Effia Kwesimintsim Municipal,Name Agreement,2,2.25,2,100.0
+Ejisu Municipal,2480657B74771824828795,Ejisu Municipal,Name Agreement,58,153.09,60,96.66666666666667
+Ejisu Municipal,2480657B30283206314404,Bosome Freho,Name Review Required,1,2.7,60,1.6666666666666667
+Ejisu Municipal,2480657B60556198830817,Kwabre East,Name Review Required,1,2.43,60,1.6666666666666667
+Ejura-sekyedumase,2480657B28564915274944,Ejura-sekyedumase,Name Agreement,1,1.62,1,100.0
+Ellembelle,2480657B39512912083476,Ellembelle,Name Agreement,48,108.45,48,100.0
+Fanteakwa North,2480657B42231307300111,Fanteakwa North,Name Agreement,34,229.77,34,100.0
+Fanteakwa South,2480657B5172435396617,Fanteakwa South,Name Agreement,85,312.66,86,98.83720930232558
+Fanteakwa South,2480657B6434141016984,Abuakwa South,Name Review Required,1,1.35,86,1.1627906976744187
+Ga Central Municipal,2480657B96936068561499,Ga Central Municipal,Name Agreement,1,2.43,1,100.0
+Ga East,2480657B24635332146555,Ga East,Name Agreement,2,2.52,2,100.0
+Ga North Municipal,2480657B39319620746428,Ga North Municipal,Name Agreement,4,6.03,5,80.0
+Ga North Municipal,2480657B74727980909537,Nsawam Adoagyiri,Name Review Required,1,1.17,5,20.0
+Ga South Municipal,2480657B41485746076017,Ga South Municipal,Name Agreement,4,7.2,4,100.0
+Ga West Municipal,2480657B90617621807510,Ga West Municipal,Name Agreement,1,1.62,1,100.0
+Gomoa Central,2480657B15531990631346,Gomoa Central,Name Agreement,3,35.730000000000004,3,100.0
+Gomoa East,2480657B26264719340764,Gomoa East,Name Agreement,18,28.98,18,100.0
+Gomoa West,2480657B81635079362570,Gomoa West,Name Agreement,15,39.69,15,100.0
+Jomoro,2480657B70421803893954,Jomoro,Name Agreement,31,51.03,31,100.0
+Juaben Municipal,2480657B53382680619634,Juaben Municipal,Name Agreement,15,80.28,15,100.0
+Juaboso,2480657B56579001772859,Juaboso,Name Agreement,49,114.57,49,100.0
+Komenda-edina-eguafo-abirem Municipal,2480657B89828953333594,Komenda-edina-eguafo-abirem Municipal,Name Agreement,56,152.73,56,100.0
+Kumasi Metropolitan,2480657B53854728613413,Kumasi Metropolitan,Name Agreement,1,1.17,1,100.0
+Kwabre East,2480657B60556198830817,Kwabre East,Name Agreement,11,23.85,11,100.0
+Kwadaso Municipal,2480657B94630675221037,Kwadaso Municipal,Name Agreement,2,3.33,2,100.0
+Kwaebibirem,2480657B54074930978119,Kwaebibirem,Name Agreement,179,563.4,183,97.81420765027322
+Kwaebibirem,2480657B7526405183619,Atiwa East,Name Review Required,3,6.93,183,1.639344262295082
+Kwaebibirem,2480657B65169023596143,Atiwa West,Name Review Required,1,4.41,183,0.546448087431694
+Kwahu Afram Plains South,2480657B87039075961323,Kwahu Afram Plains South,Name Agreement,9,28.71,11,81.81818181818183
+Kwahu Afram Plains South,2480657B54162505201867,Kwahu East,Name Review Required,2,2.25,11,18.181818181818183
+Kwahu East,2480657B54162505201867,Kwahu East,Name Agreement,101,360.36,102,99.01960784313727
+Kwahu East,2480657B87039075961323,Kwahu Afram Plains South,Name Review Required,1,2.97,102,0.9803921568627451
+Kwahu South,2480657B68408124911047,Kwahu South,Name Agreement,42,105.66,42,100.0
+Kwahu West,2480657B50723205918173,Kwahu West,Name Agreement,48,157.59,49,97.95918367346938
+Kwahu West,2480657B7526405183619,Atiwa East,Name Review Required,1,2.07,49,2.0408163265306123
+Mampong Municipal,2480657B66784074859314,Mampong Municipal,Name Agreement,3,4.86,3,100.0
+Mfantseman Municipal,2480657B5340678211162,Mfantseman Municipal,Name Agreement,1,4.5,1,100.0
+Mpohor,2480657B89256099008264,Mpohor,Name Agreement,53,112.5,53,100.0
+New Juaben North Municipal,2480657B95199515281033,New Juaben North Municipal,Name Agreement,2,3.7800000000000002,2,100.0
+Nsawam Adoagyiri,2480657B74727980909537,Nsawam Adoagyiri,Name Agreement,16,52.83,16,100.0
+Nzema East,2480657B37092877755739,Nzema East,Name Agreement,89,192.6,89,100.0
+Obuasi East,2480657B26017273678273,Obuasi East,Name Agreement,20,44.910000000000004,20,100.0
+Obuasi Municipal,2480657B43720081643569,Obuasi Municipal,Name Agreement,47,150.48,47,100.0
+Offinso Municipal,2480657B80894926360364,Offinso Municipal,Name Agreement,18,36.45,18,100.0
+Offinso North,2480657B15542052325310,Offinso North,Name Agreement,1,1.17,1,100.0
+Oforikrom Municipal,2480657B70835976798974,Oforikrom Municipal,Name Agreement,2,2.34,2,100.0
+Okere,2480657B59311092791004,Okere,Name Agreement,3,4.5,3,100.0
+Prestea/huni Valley,2480657B71205229821948,Prestea/huni Valley,Name Agreement,282,691.29,282,100.0
+Sefwi Akontombra,2480657B96818528094138,Sefwi Akontombra,Name Agreement,28,66.51,28,100.0
+Sefwi-wiawso,2480657B7942392054994,Sefwi-wiawso,Name Agreement,24,78.75,24,100.0
+Sekondi Takoradi Metropolis,2480657B3368374944964,Sekondi Takoradi Metropolis,Name Agreement,7,13.860000000000001,7,100.0
+Sekyere Afram Plains North,2480657B37542209080123,Sekyere Afram Plains North,Name Agreement,6,23.490000000000002,6,100.0
+Sekyere Central,2480657B47319682331963,Sekyere Central,Name Agreement,19,94.05,19,100.0
+Sekyere East,2480657B61321065662810,Sekyere East,Name Agreement,9,19.98,9,100.0
+Sekyere Kumawu,2480657B32008532681061,Sekyere Kumawu,Name Agreement,23,55.53,23,100.0
+Sekyere South,2480657B66267254954762,Sekyere South,Name Agreement,29,94.14,29,100.0
+Shama,2480657B99130964172058,Shama,Name Agreement,24,131.31,24,100.0
+Suaman,2480657B41275879010095,Suaman,Name Agreement,21,64.26,21,100.0
+Suhum Municipal,2480657B2570339807900,Suhum Municipal,Name Agreement,7,14.94,7,100.0
+Sunyani Municipal,2480657B55840347650819,Sunyani Municipal,Name Agreement,7,32.13,7,100.0
+Tano North Municipal,2480657B68079094729511,Tano North Municipal,Name Agreement,14,40.14,14,100.0
+Tano South Municipal,2480657B7981851544250,Tano South Municipal,Name Agreement,15,40.32,15,100.0
+Tarkwa Nsuaem,2480657B19905724513669,Tarkwa Nsuaem,Name Agreement,195,533.52,196,99.48979591836735
+Tarkwa Nsuaem,2480657B71205229821948,Prestea/huni Valley,Name Review Required,1,30.6,196,0.5102040816326531
+Twifo Atti-morkwa,2480657B2289284937660,Twifo Atti-morkwa,Name Agreement,22,56.07,22,100.0
+Twifo Hemang Lower Denkyira,2480657B44541331554905,Twifo Hemang Lower Denkyira,Name Agreement,4,4.95,4,100.0
+Upper Denkyira East Municipal,2480657B45731574572143,Upper Denkyira East Municipal,Name Agreement,71,147.33,71,100.0
+Upper Denkyira West,2480657B72362309510067,Upper Denkyira West,Name Agreement,267,619.74,270,98.88888888888889
+Upper Denkyira West,2480657B37143689168174,Amansie South,Name Review Required,2,11.79,270,0.7407407407407408
+Upper Denkyira West,2480657B25462964367622,Amansie Central,Name Review Required,1,3.06,270,0.3703703703703704
+Upper Manya,2480657B72113427832631,Upper Manya,Name Agreement,1,1.17,1,100.0
+Upper West Akim,2480657B98999442599484,Upper West Akim,Name Agreement,14,54.0,14,100.0
+Wassa Amenfi Central,2480657B10255028610816,Wassa Amenfi Central,Name Agreement,438,1044.18,438,100.0
+Wassa Amenfi East,2480657B15365927336493,Wassa Amenfi East,Name Agreement,758,2053.71,763,99.34469200524246
+Wassa Amenfi East,2480657B10255028610816,Wassa Amenfi Central,Name Review Required,3,6.66,763,0.39318479685452157
+Wassa Amenfi East,2480657B45731574572143,Upper Denkyira East Municipal,Name Review Required,1,7.56,763,0.1310615989515072
+Wassa Amenfi East,2480657B71205229821948,Prestea/huni Valley,Name Review Required,1,1.08,763,0.1310615989515072
+Wassa Amenfi West,2480657B13145859726554,Wassa Amenfi West,Name Agreement,308,929.97,308,100.0
+Wassa East,2480657B7921909152770,Wassa East,Name Agreement,72,192.42,72,100.0
+West Akim,2480657B57614018833162,West Akim,Name Agreement,56,175.05,57,98.24561403508771
+West Akim,2480657B11085167902059,Ayensuano,Name Review Required,1,14.49,57,1.7543859649122806
+Yilo Krobo,2480657B63323125119927,Yilo Krobo,Name Agreement,2,2.7,2,100.0
+,,,Source District Missing,68,146.16,68,100.0

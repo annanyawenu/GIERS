@@ -1,0 +1,1117 @@
+Scenario,Strategy,district,Allocated_Patches,Allocated_Area_ha,Allocated_Tier_1_Patches,Allocated_Tier_2_Patches,Allocated_Tier_3_Patches,Allocated_Budget_GHS,Targeted_Actions_Covered,Monitoring_Rank,Total_Patches,Total_Area_ha,Tier_1_Patches,Unallocated_Patches,District_Patch_Coverage_Pct,District_Area_Coverage_Pct
+Limited Resources,Risk-First,Wassa Amenfi East,16,63.72,16,0,0,16000,61,1,763,2069.01,142,747,2.0969855832241153,3.0797337857236062
+Limited Resources,Risk-First,Atiwa West,21,124.02000000000001,21,0,0,21000,91,2,374,1158.21,112,353,5.614973262032086,10.707902711943431
+Limited Resources,Risk-First,Ahafo Ano South East,4,17.28,4,0,0,4000,18,3,177,776.97,68,173,2.2598870056497176,2.2240240935943474
+Limited Resources,Risk-First,Aowin,0,0.0,0,0,0,0,0,4,429,1136.97,91,429,0.0,0.0
+Limited Resources,Risk-First,Atwima Mponua,29,195.39000000000001,29,0,0,29000,107,5,273,773.1,135,244,10.622710622710622,25.273573923166477
+Limited Resources,Risk-First,Wassa Amenfi Central,15,80.01,15,0,0,15000,59,6,438,1044.18,135,423,3.4246575342465753,7.662471987588347
+Limited Resources,Risk-First,Wassa Amenfi West,0,0.0,0,0,0,0,0,7,308,929.97,56,308,0.0,0.0
+Limited Resources,Risk-First,Amansie South,23,147.51,23,0,0,23000,97,8,248,678.42,96,225,9.274193548387096,21.743167949058105
+Limited Resources,Risk-First,Kwaebibirem,14,79.47,14,0,0,14000,54,9,183,574.74,61,169,7.650273224043716,13.827121829000937
+Limited Resources,Risk-First,Upper Denkyira West,24,102.51,24,0,0,24000,97,10,270,634.59,86,246,8.88888888888889,16.153737058573252
+Limited Resources,Risk-First,Prestea/huni Valley,9,27.09,9,0,0,9000,27,11,282,691.29,55,273,3.1914893617021276,3.918760578049733
+Limited Resources,Risk-First,Birim North,0,0.0,0,0,0,0,0,12,89,372.06,36,89,0.0,0.0
+Limited Resources,Risk-First,Atiwa East,3,26.82,3,0,0,3000,15,13,136,474.75,34,133,2.2058823529411766,5.649289099526066
+Limited Resources,Risk-First,Tarkwa Nsuaem,0,0.0,0,0,0,0,0,14,196,564.12,35,196,0.0,0.0
+Limited Resources,Risk-First,Abuakwa South,0,0.0,0,0,0,0,0,15,170,544.41,27,170,0.0,0.0
+Limited Resources,Risk-First,Bibiani-anhwiaso-bekwai Municipal,2,9.36,2,0,0,2000,7,16,143,444.06,31,141,1.3986013986013985,2.107823267126064
+Limited Resources,Risk-First,Denkyembour,8,68.94,8,0,0,8000,32,17,92,315.0,29,84,8.695652173913043,21.885714285714286
+Limited Resources,Risk-First,Kwahu East,0,0.0,0,0,0,0,0,18,102,363.33,21,102,0.0,0.0
+Limited Resources,Risk-First,Asene Akroso Manso,2,31.05,2,0,0,2000,8,19,30,211.59,14,28,6.666666666666667,14.674606550404084
+Limited Resources,Risk-First,Atwima Nwabiagya South,4,55.8,4,0,0,4000,18,20,56,216.81,21,52,7.142857142857142,25.736820257368205
+Limited Resources,Risk-First,Amansie Central,5,13.86,5,0,0,5000,19,21,294,631.8,45,289,1.7006802721088436,2.1937321937321936
+Limited Resources,Risk-First,Fanteakwa North,0,0.0,0,0,0,0,0,22,34,229.77,4,34,0.0,0.0
+Limited Resources,Risk-First,Fanteakwa South,0,0.0,0,0,0,0,0,23,86,314.01,14,86,0.0,0.0
+Limited Resources,Risk-First,Nzema East,9,37.08,9,0,0,9000,28,24,89,192.6,49,80,10.112359550561797,19.252336448598133
+Limited Resources,Risk-First,Adansi Akrofuom,10,35.73,10,0,0,10000,36,25,139,306.0,45,129,7.194244604316546,11.676470588235293
+Limited Resources,Risk-First,Bekwai Municipal,0,0.0,0,0,0,0,0,26,155,375.93,14,155,0.0,0.0
+Limited Resources,Risk-First,Shama,0,0.0,0,0,0,0,0,27,24,131.31,4,24,0.0,0.0
+Limited Resources,Risk-First,Obuasi Municipal,0,0.0,0,0,0,0,0,28,47,150.48,10,47,0.0,0.0
+Limited Resources,Risk-First,Adansi North,0,0.0,0,0,0,0,0,29,55,173.52,13,55,0.0,0.0
+Limited Resources,Risk-First,Amansie West,0,0.0,0,0,0,0,0,30,192,432.0,13,192,0.0,0.0
+Limited Resources,Risk-First,Wassa East,2,15.93,2,0,0,2000,8,31,72,192.42,20,70,2.7777777777777777,8.278765201122546
+Limited Resources,Risk-First,Ayensuano,0,0.0,0,0,0,0,0,32,40,151.2,7,40,0.0,0.0
+Limited Resources,Risk-First,Juaben Municipal,0,0.0,0,0,0,0,0,33,15,80.28,6,15,0.0,0.0
+Limited Resources,Risk-First,Kwahu West,0,0.0,0,0,0,0,0,34,49,159.66,7,49,0.0,0.0
+Limited Resources,Risk-First,Bosome Freho,3,7.5600000000000005,3,0,0,3000,10,35,75,177.39000000000001,18,72,4.0,4.26179604261796
+Limited Resources,Risk-First,Asante Akim South,0,0.0,0,0,0,0,0,36,78,202.59,13,78,0.0,0.0
+Limited Resources,Risk-First,Akyem Mansa,6,10.71,6,0,0,6000,23,37,30,104.58,19,24,20.0,10.240963855421688
+Limited Resources,Risk-First,Ahafo Ano South West,0,0.0,0,0,0,0,0,38,42,116.46000000000001,15,42,0.0,0.0
+Limited Resources,Risk-First,Asutifi North,0,0.0,0,0,0,0,0,39,28,111.51,7,28,0.0,0.0
+Limited Resources,Risk-First,Ahanta West Municipal,0,0.0,0,0,0,0,0,40,70,184.14000000000001,7,70,0.0,0.0
+Limited Resources,Risk-First,Upper Denkyira East Municipal,8,18.36,8,0,0,8000,29,41,71,147.33,24,63,11.267605633802818,12.46182040317654
+Limited Resources,Risk-First,Dormaa Municipal,0,0.0,0,0,0,0,0,42,11,78.39,3,11,0.0,0.0
+Limited Resources,Risk-First,West Akim,0,0.0,0,0,0,0,0,43,57,189.54,4,57,0.0,0.0
+Limited Resources,Risk-First,Asante Akim Central Municipal,0,0.0,0,0,0,0,0,44,80,206.46,9,80,0.0,0.0
+Limited Resources,Risk-First,Birim Central Municipal,6,24.3,6,0,0,6000,19,45,19,62.730000000000004,14,13,31.57894736842105,38.737446197991396
+Limited Resources,Risk-First,Komenda-edina-eguafo-abirem Municipal,0,0.0,0,0,0,0,0,46,56,152.73,4,56,0.0,0.0
+Limited Resources,Risk-First,Sekyere Central,0,0.0,0,0,0,0,0,47,19,94.05,3,19,0.0,0.0
+Limited Resources,Risk-First,Twifo Atti-morkwa,5,20.7,5,0,0,5000,15,48,22,56.07,17,17,22.727272727272727,36.91813804173354
+Limited Resources,Risk-First,Sekyere South,0,0.0,0,0,0,0,0,49,29,94.14,2,29,0.0,0.0
+Limited Resources,Risk-First,Assin North,9,20.7,9,0,0,9000,28,50,22,39.69,21,13,40.909090909090914,52.15419501133787
+Limited Resources,Risk-First,Adansi South,10,22.68,10,0,0,10000,33,51,25,60.75,17,15,40.0,37.333333333333336
+Limited Resources,Risk-First,Ajumako-enyan-essiam,0,0.0,0,0,0,0,0,52,27,83.25,5,27,0.0,0.0
+Limited Resources,Risk-First,Gomoa Central,0,0.0,0,0,0,0,0,53,3,35.730000000000004,1,3,0.0,0.0
+Limited Resources,Risk-First,Bodi,0,0.0,0,0,0,0,0,54,39,103.41,7,39,0.0,0.0
+Limited Resources,Risk-First,Bosomtwe,0,0.0,0,0,0,0,0,55,45,125.55,3,45,0.0,0.0
+Limited Resources,Risk-First,Ejisu Municipal,0,0.0,0,0,0,0,0,56,60,158.22,3,60,0.0,0.0
+Limited Resources,Risk-First,Sefwi-wiawso,0,0.0,0,0,0,0,0,57,24,78.75,5,24,0.0,0.0
+Limited Resources,Risk-First,Nsawam Adoagyiri,2,8.370000000000001,2,0,0,2000,5,58,16,52.83,4,14,12.5,15.843270868824533
+Limited Resources,Risk-First,Adansi Asokwa,0,0.0,0,0,0,0,0,59,41,93.96,8,41,0.0,0.0
+Limited Resources,Risk-First,Obuasi East,0,0.0,0,0,0,0,0,60,20,44.910000000000004,7,20,0.0,0.0
+Limited Resources,Risk-First,Sunyani Municipal,0,0.0,0,0,0,0,0,61,7,32.13,3,7,0.0,0.0
+Limited Resources,Risk-First,Achiase,0,0.0,0,0,0,0,0,62,8,40.230000000000004,1,8,0.0,0.0
+Limited Resources,Risk-First,Mpohor,0,0.0,0,0,0,0,0,63,53,112.5,3,53,0.0,0.0
+Limited Resources,Risk-First,Ellembelle,0,0.0,0,0,0,0,0,64,48,108.45,4,48,0.0,0.0
+Limited Resources,Risk-First,Asante Akim North,0,0.0,0,0,0,0,0,65,32,83.52,3,32,0.0,0.0
+Limited Resources,Risk-First,Asutifi South,0,0.0,0,0,0,0,0,66,20,49.95,2,20,0.0,0.0
+Limited Resources,Risk-First,Upper West Akim,0,0.0,0,0,0,0,0,67,14,54.0,3,14,0.0,0.0
+Limited Resources,Risk-First,Birim South,1,8.19,1,0,0,1000,4,68,8,19.44,7,7,12.5,42.12962962962962
+Limited Resources,Risk-First,Juaboso,0,0.0,0,0,0,0,0,69,49,114.57,5,49,0.0,0.0
+Limited Resources,Risk-First,Tano North Municipal,0,0.0,0,0,0,0,0,70,14,40.14,2,14,0.0,0.0
+Limited Resources,Risk-First,Sefwi Akontombra,0,0.0,0,0,0,0,0,71,28,66.51,5,28,0.0,0.0
+Limited Resources,Risk-First,Kwahu South,0,0.0,0,0,0,0,0,72,42,105.66,3,42,0.0,0.0
+Limited Resources,Risk-First,Kwahu Afram Plains South,0,0.0,0,0,0,0,0,73,11,30.96,2,11,0.0,0.0
+Limited Resources,Risk-First,Suaman,0,0.0,0,0,0,0,0,74,21,64.26,2,21,0.0,0.0
+Limited Resources,Risk-First,Agona East,0,0.0,0,0,0,0,0,75,3,19.71,1,3,0.0,0.0
+Limited Resources,Risk-First,Tano South Municipal,0,0.0,0,0,0,0,0,76,15,40.32,2,15,0.0,0.0
+Limited Resources,Risk-First,Offinso Municipal,0,0.0,0,0,0,0,0,77,18,36.45,2,18,0.0,0.0
+Limited Resources,Risk-First,Sekyere Afram Plains North,0,0.0,0,0,0,0,0,78,6,23.490000000000002,1,6,0.0,0.0
+Limited Resources,Risk-First,Gomoa West,0,0.0,0,0,0,0,0,79,15,39.69,1,15,0.0,0.0
+Limited Resources,Risk-First,Cape Coast Metropolitan,0,0.0,0,0,0,0,0,80,1,2.61,1,1,0.0,0.0
+Limited Resources,Risk-First,Gomoa East,0,0.0,0,0,0,0,0,81,18,28.98,1,18,0.0,0.0
+Limited Resources,Risk-First,Atwima Nwabiagya North,0,0.0,0,0,0,0,0,82,7,13.41,1,7,0.0,0.0
+Limited Resources,Risk-First,Suhum Municipal,0,0.0,0,0,0,0,0,83,7,14.94,1,7,0.0,0.0
+Limited Resources,Risk-First,Ga West Municipal,0,0.0,0,0,0,0,0,84,1,1.62,1,1,0.0,0.0
+Limited Resources,Risk-First,Twifo Hemang Lower Denkyira,0,0.0,0,0,0,0,0,85,4,4.95,1,4,0.0,0.0
+Limited Resources,Risk-First,Yilo Krobo,0,0.0,0,0,0,0,0,86,2,2.7,1,2,0.0,0.0
+Limited Resources,Risk-First,Asunafo South,0,0.0,0,0,0,0,0,87,10,15.93,1,10,0.0,0.0
+Limited Resources,Risk-First,Mampong Municipal,0,0.0,0,0,0,0,0,88,3,4.86,1,3,0.0,0.0
+Limited Resources,Risk-First,Ahafo Ano North,0,0.0,0,0,0,0,0,89,11,24.75,0,11,0.0,0.0
+Limited Resources,Risk-First,New Juaben North Municipal,0,0.0,0,0,0,0,0,90,2,3.7800000000000002,0,2,0.0,0.0
+Limited Resources,Risk-First,Assin South,0,0.0,0,0,0,0,0,91,4,7.29,0,4,0.0,0.0
+Limited Resources,Risk-First,Sekyere Kumawu,0,0.0,0,0,0,0,0,92,23,55.53,0,23,0.0,0.0
+Limited Resources,Risk-First,Jomoro,0,0.0,0,0,0,0,0,93,31,51.03,0,31,0.0,0.0
+Limited Resources,Risk-First,Akwapem South,0,0.0,0,0,0,0,0,94,18,31.95,0,18,0.0,0.0
+Limited Resources,Risk-First,Afigya Kwabre South,0,0.0,0,0,0,0,0,95,14,26.82,0,14,0.0,0.0
+Limited Resources,Risk-First,Kwabre East,0,0.0,0,0,0,0,0,96,11,23.85,0,11,0.0,0.0
+Limited Resources,Risk-First,Atwima Kwanwoma,0,0.0,0,0,0,0,0,97,15,23.04,0,15,0.0,0.0
+Limited Resources,Risk-First,Asikuma-odoben-brakwa,0,0.0,0,0,0,0,0,98,6,20.97,0,6,0.0,0.0
+Limited Resources,Risk-First,Sekyere East,0,0.0,0,0,0,0,0,99,9,19.98,0,9,0.0,0.0
+Limited Resources,Risk-First,Asunafo North Municipal,0,0.0,0,0,0,0,0,100,10,18.99,0,10,0.0,0.0
+Limited Resources,Risk-First,Sekondi Takoradi Metropolis,0,0.0,0,0,0,0,0,101,7,13.860000000000001,0,7,0.0,0.0
+Limited Resources,Risk-First,Abuakwa North,0,0.0,0,0,0,0,0,102,4,10.44,0,4,0.0,0.0
+Limited Resources,Risk-First,Ga North Municipal,0,0.0,0,0,0,0,0,103,5,7.2,0,5,0.0,0.0
+Limited Resources,Risk-First,Ga South Municipal,0,0.0,0,0,0,0,0,104,4,7.2,0,4,0.0,0.0
+Limited Resources,Risk-First,Abura-asebu-kwamankese,0,0.0,0,0,0,0,0,105,5,6.57,0,5,0.0,0.0
+Limited Resources,Risk-First,Afigya Kwabre North,0,0.0,0,0,0,0,0,106,3,6.300000000000001,0,3,0.0,0.0
+Limited Resources,Risk-First,Bia West,0,0.0,0,0,0,0,0,107,3,4.5,0,3,0.0,0.0
+Limited Resources,Risk-First,Mfantseman Municipal,0,0.0,0,0,0,0,0,108,1,4.5,0,1,0.0,0.0
+Limited Resources,Risk-First,Okere,0,0.0,0,0,0,0,0,109,3,4.5,0,3,0.0,0.0
+Limited Resources,Risk-First,Bia East,0,0.0,0,0,0,0,0,110,3,4.050000000000001,0,3,0.0,0.0
+Limited Resources,Risk-First,Asokwa  Municipal,0,0.0,0,0,0,0,0,111,2,3.87,0,2,0.0,0.0
+Limited Resources,Risk-First,Kwadaso Municipal,0,0.0,0,0,0,0,0,112,2,3.33,0,2,0.0,0.0
+Limited Resources,Risk-First,Ga East,0,0.0,0,0,0,0,0,113,2,2.52,0,2,0.0,0.0
+Limited Resources,Risk-First,Ga Central Municipal,0,0.0,0,0,0,0,0,114,1,2.43,0,1,0.0,0.0
+Limited Resources,Risk-First,Oforikrom Municipal,0,0.0,0,0,0,0,0,115,2,2.34,0,2,0.0,0.0
+Limited Resources,Risk-First,Effia Kwesimintsim Municipal,0,0.0,0,0,0,0,0,116,2,2.25,0,2,0.0,0.0
+Limited Resources,Risk-First,Ejura-sekyedumase,0,0.0,0,0,0,0,0,117,1,1.62,0,1,0.0,0.0
+Limited Resources,Risk-First,Agona West Municipal,0,0.0,0,0,0,0,0,118,1,1.26,0,1,0.0,0.0
+Limited Resources,Risk-First,Assin Fosu,0,0.0,0,0,0,0,0,119,1,1.26,0,1,0.0,0.0
+Limited Resources,Risk-First,Akwapem North,0,0.0,0,0,0,0,0,120,1,1.17,0,1,0.0,0.0
+Limited Resources,Risk-First,Kumasi Metropolitan,0,0.0,0,0,0,0,0,121,1,1.17,0,1,0.0,0.0
+Limited Resources,Risk-First,Offinso North,0,0.0,0,0,0,0,0,122,1,1.17,0,1,0.0,0.0
+Limited Resources,Risk-First,Upper Manya,0,0.0,0,0,0,0,0,123,1,1.17,0,1,0.0,0.0
+Limited Resources,Risk-First,Dormaa West,0,0.0,0,0,0,0,0,124,1,1.08,0,1,0.0,0.0
+Limited Resources,Area-First,Wassa Amenfi East,19,294.93,19,0,0,19000,52,1,763,2069.01,142,744,2.490170380078637,14.254643525164207
+Limited Resources,Area-First,Atiwa West,17,223.11,17,0,0,17000,56,2,374,1158.21,112,357,4.545454545454546,19.263346025332197
+Limited Resources,Area-First,Ahafo Ano South East,14,250.74,14,0,0,14000,47,3,177,776.97,68,163,7.909604519774012,32.27151627475964
+Limited Resources,Area-First,Aowin,10,139.59,10,0,0,10000,29,4,429,1136.97,91,419,2.331002331002331,12.27736879601045
+Limited Resources,Area-First,Atwima Mponua,9,155.16,9,0,0,9000,37,5,273,773.1,135,264,3.296703296703297,20.06984866123399
+Limited Resources,Area-First,Wassa Amenfi Central,6,88.47,6,0,0,6000,26,6,438,1044.18,135,432,1.36986301369863,8.472677124633684
+Limited Resources,Area-First,Wassa Amenfi West,13,222.75,13,0,0,13000,32,7,308,929.97,56,295,4.220779220779221,23.952385560824542
+Limited Resources,Area-First,Amansie South,10,128.34,10,0,0,10000,41,8,248,678.42,96,238,4.032258064516129,18.917484743963918
+Limited Resources,Area-First,Kwaebibirem,8,107.01,8,0,0,8000,25,9,183,574.74,61,175,4.371584699453552,18.618853742561857
+Limited Resources,Area-First,Upper Denkyira West,3,33.66,3,0,0,3000,11,10,270,634.59,86,267,1.1111111111111112,5.304212168486739
+Limited Resources,Area-First,Prestea/huni Valley,7,113.31,7,0,0,7000,16,11,282,691.29,55,275,2.4822695035460995,16.39109490951699
+Limited Resources,Area-First,Birim North,10,146.7,10,0,0,10000,25,12,89,372.06,36,79,11.235955056179774,39.42912433478471
+Limited Resources,Area-First,Atiwa East,5,92.07,5,0,0,5000,19,13,136,474.75,34,131,3.6764705882352944,19.39336492890995
+Limited Resources,Area-First,Tarkwa Nsuaem,8,134.64000000000001,8,0,0,8000,17,14,196,564.12,35,188,4.081632653061225,23.867262284620296
+Limited Resources,Area-First,Abuakwa South,5,111.86999999999999,5,0,0,5000,14,15,170,544.41,27,165,2.941176470588235,20.54885104976029
+Limited Resources,Area-First,Bibiani-anhwiaso-bekwai Municipal,6,86.13,6,0,0,6000,17,16,143,444.06,31,137,4.195804195804196,19.396027563842722
+Limited Resources,Area-First,Denkyembour,4,83.25,4,0,0,4000,12,17,92,315.0,29,88,4.3478260869565215,26.42857142857143
+Limited Resources,Area-First,Kwahu East,7,129.96,7,0,0,7000,16,18,102,363.33,21,95,6.862745098039216,35.769135496655935
+Limited Resources,Area-First,Asene Akroso Manso,7,110.07000000000001,7,0,0,7000,17,19,30,211.59,14,23,23.333333333333332,52.02041684389622
+Limited Resources,Area-First,Atwima Nwabiagya South,5,99.45,5,0,0,5000,20,20,56,216.81,21,51,8.928571428571429,45.869655458696556
+Limited Resources,Area-First,Amansie Central,3,32.4,3,0,0,3000,10,21,294,631.8,45,291,1.0204081632653061,5.128205128205128
+Limited Resources,Area-First,Fanteakwa North,3,136.71,3,0,0,3000,6,22,34,229.77,4,31,8.823529411764707,59.49862906384645
+Limited Resources,Area-First,Fanteakwa South,7,97.56,7,0,0,7000,18,23,86,314.01,14,79,8.13953488372093,31.069074233304672
+Limited Resources,Area-First,Nzema East,1,10.98,1,0,0,1000,4,24,89,192.6,49,88,1.1235955056179776,5.700934579439252
+Limited Resources,Area-First,Adansi Akrofuom,0,0.0,0,0,0,0,0,25,139,306.0,45,139,0.0,0.0
+Limited Resources,Area-First,Bekwai Municipal,2,31.14,2,0,0,2000,6,26,155,375.93,14,153,1.2903225806451613,8.283457026574096
+Limited Resources,Area-First,Shama,1,69.57,1,0,0,1000,3,27,24,131.31,4,23,4.166666666666666,52.981494174091836
+Limited Resources,Area-First,Obuasi Municipal,4,57.69,4,0,0,4000,9,28,47,150.48,10,43,8.51063829787234,38.33732057416268
+Limited Resources,Area-First,Adansi North,3,32.22,3,0,0,3000,8,29,55,173.52,13,52,5.454545454545454,18.568464730290454
+Limited Resources,Area-First,Amansie West,2,26.910000000000004,2,0,0,2000,6,30,192,432.0,13,190,1.0416666666666665,6.229166666666668
+Limited Resources,Area-First,Wassa East,2,34.56,2,0,0,2000,6,31,72,192.42,20,70,2.7777777777777777,17.960710944808234
+Limited Resources,Area-First,Ayensuano,3,60.75,3,0,0,3000,8,32,40,151.2,7,37,7.5,40.17857142857143
+Limited Resources,Area-First,Juaben Municipal,3,48.33,3,0,0,3000,8,33,15,80.28,6,12,20.0,60.2017937219731
+Limited Resources,Area-First,Kwahu West,3,35.370000000000005,3,0,0,3000,9,34,49,159.66,7,46,6.122448979591836,22.153325817361896
+Limited Resources,Area-First,Bosome Freho,1,14.85,1,0,0,1000,4,35,75,177.39000000000001,18,74,1.3333333333333335,8.37138508371385
+Limited Resources,Area-First,Asante Akim South,1,13.14,1,0,0,1000,2,36,78,202.59,13,77,1.282051282051282,6.486006219458018
+Limited Resources,Area-First,Akyem Mansa,1,9.63,1,0,0,1000,2,37,30,104.58,19,29,3.3333333333333335,9.208261617900174
+Limited Resources,Area-First,Ahafo Ano South West,2,20.34,2,0,0,2000,4,38,42,116.46000000000001,15,40,4.761904761904762,17.465224111282843
+Limited Resources,Area-First,Asutifi North,2,31.32,2,0,0,2000,4,39,28,111.51,7,26,7.142857142857142,28.087167070217916
+Limited Resources,Area-First,Ahanta West Municipal,2,35.19,2,0,0,2000,5,40,70,184.14000000000001,7,68,2.857142857142857,19.110459433040074
+Limited Resources,Area-First,Upper Denkyira East Municipal,0,0.0,0,0,0,0,0,41,71,147.33,24,71,0.0,0.0
+Limited Resources,Area-First,Dormaa Municipal,3,51.75,3,0,0,3000,6,42,11,78.39,3,8,27.27272727272727,66.01607347876003
+Limited Resources,Area-First,West Akim,3,43.47,3,0,0,3000,7,43,57,189.54,4,54,5.263157894736842,22.934472934472936
+Limited Resources,Area-First,Asante Akim Central Municipal,1,22.23,1,0,0,1000,3,44,80,206.46,9,79,1.25,10.767218831734962
+Limited Resources,Area-First,Birim Central Municipal,2,23.22,2,0,0,2000,6,45,19,62.730000000000004,14,17,10.526315789473683,37.01578192252511
+Limited Resources,Area-First,Komenda-edina-eguafo-abirem Municipal,3,39.33,3,0,0,3000,7,46,56,152.73,4,53,5.357142857142857,25.751325869180906
+Limited Resources,Area-First,Sekyere Central,2,43.019999999999996,2,0,0,2000,4,47,19,94.05,3,17,10.526315789473683,45.74162679425837
+Limited Resources,Area-First,Twifo Atti-morkwa,0,0.0,0,0,0,0,0,48,22,56.07,17,22,0.0,0.0
+Limited Resources,Area-First,Sekyere South,2,39.33,2,0,0,2000,4,49,29,94.14,2,27,6.896551724137931,41.77820267686424
+Limited Resources,Area-First,Assin North,0,0.0,0,0,0,0,0,50,22,39.69,21,22,0.0,0.0
+Limited Resources,Area-First,Adansi South,0,0.0,0,0,0,0,0,51,25,60.75,17,25,0.0,0.0
+Limited Resources,Area-First,Ajumako-enyan-essiam,1,22.41,1,0,0,1000,2,52,27,83.25,5,26,3.7037037037037033,26.918918918918923
+Limited Resources,Area-First,Gomoa Central,1,33.39,1,0,0,1000,2,53,3,35.730000000000004,1,2,33.33333333333333,93.45088161209067
+Limited Resources,Area-First,Bodi,0,0.0,0,0,0,0,0,54,39,103.41,7,39,0.0,0.0
+Limited Resources,Area-First,Bosomtwe,1,19.8,1,0,0,1000,2,55,45,125.55,3,44,2.2222222222222223,15.770609318996417
+Limited Resources,Area-First,Ejisu Municipal,1,21.69,1,0,0,1000,2,56,60,158.22,3,59,1.6666666666666667,13.708759954493743
+Limited Resources,Area-First,Sefwi-wiawso,0,0.0,0,0,0,0,0,57,24,78.75,5,24,0.0,0.0
+Limited Resources,Area-First,Nsawam Adoagyiri,1,17.64,1,0,0,1000,2,58,16,52.83,4,15,6.25,33.3901192504259
+Limited Resources,Area-First,Adansi Asokwa,1,9.54,1,0,0,1000,2,59,41,93.96,8,40,2.4390243902439024,10.153256704980842
+Limited Resources,Area-First,Obuasi East,0,0.0,0,0,0,0,0,60,20,44.910000000000004,7,20,0.0,0.0
+Limited Resources,Area-First,Sunyani Municipal,1,17.82,1,0,0,1000,3,61,7,32.13,3,6,14.285714285714285,55.462184873949575
+Limited Resources,Area-First,Achiase,1,21.87,1,0,0,1000,2,62,8,40.230000000000004,1,7,12.5,54.36241610738255
+Limited Resources,Area-First,Mpohor,1,10.26,1,0,0,1000,2,63,53,112.5,3,52,1.8867924528301887,9.120000000000001
+Limited Resources,Area-First,Ellembelle,1,14.31,1,0,0,1000,2,64,48,108.45,4,47,2.083333333333333,13.195020746887968
+Limited Resources,Area-First,Asante Akim North,1,13.59,1,0,0,1000,2,65,32,83.52,3,31,3.125,16.271551724137932
+Limited Resources,Area-First,Asutifi South,1,10.71,1,0,0,1000,2,66,20,49.95,2,19,5.0,21.44144144144144
+Limited Resources,Area-First,Upper West Akim,0,0.0,0,0,0,0,0,67,14,54.0,3,14,0.0,0.0
+Limited Resources,Area-First,Birim South,0,0.0,0,0,0,0,0,68,8,19.44,7,8,0.0,0.0
+Limited Resources,Area-First,Juaboso,0,0.0,0,0,0,0,0,69,49,114.57,5,49,0.0,0.0
+Limited Resources,Area-First,Tano North Municipal,1,10.26,1,0,0,1000,2,70,14,40.14,2,13,7.142857142857142,25.56053811659193
+Limited Resources,Area-First,Sefwi Akontombra,0,0.0,0,0,0,0,0,71,28,66.51,5,28,0.0,0.0
+Limited Resources,Area-First,Kwahu South,1,9.63,1,0,0,1000,2,72,42,105.66,3,41,2.380952380952381,9.11413969335605
+Limited Resources,Area-First,Kwahu Afram Plains South,0,0.0,0,0,0,0,0,73,11,30.96,2,11,0.0,0.0
+Limited Resources,Area-First,Suaman,0,0.0,0,0,0,0,0,74,21,64.26,2,21,0.0,0.0
+Limited Resources,Area-First,Agona East,1,12.6,1,0,0,1000,2,75,3,19.71,1,2,33.33333333333333,63.926940639269404
+Limited Resources,Area-First,Tano South Municipal,0,0.0,0,0,0,0,0,76,15,40.32,2,15,0.0,0.0
+Limited Resources,Area-First,Offinso Municipal,0,0.0,0,0,0,0,0,77,18,36.45,2,18,0.0,0.0
+Limited Resources,Area-First,Sekyere Afram Plains North,0,0.0,0,0,0,0,0,78,6,23.490000000000002,1,6,0.0,0.0
+Limited Resources,Area-First,Gomoa West,0,0.0,0,0,0,0,0,79,15,39.69,1,15,0.0,0.0
+Limited Resources,Area-First,Cape Coast Metropolitan,0,0.0,0,0,0,0,0,80,1,2.61,1,1,0.0,0.0
+Limited Resources,Area-First,Gomoa East,0,0.0,0,0,0,0,0,81,18,28.98,1,18,0.0,0.0
+Limited Resources,Area-First,Atwima Nwabiagya North,0,0.0,0,0,0,0,0,82,7,13.41,1,7,0.0,0.0
+Limited Resources,Area-First,Suhum Municipal,0,0.0,0,0,0,0,0,83,7,14.94,1,7,0.0,0.0
+Limited Resources,Area-First,Ga West Municipal,0,0.0,0,0,0,0,0,84,1,1.62,1,1,0.0,0.0
+Limited Resources,Area-First,Twifo Hemang Lower Denkyira,0,0.0,0,0,0,0,0,85,4,4.95,1,4,0.0,0.0
+Limited Resources,Area-First,Yilo Krobo,0,0.0,0,0,0,0,0,86,2,2.7,1,2,0.0,0.0
+Limited Resources,Area-First,Asunafo South,0,0.0,0,0,0,0,0,87,10,15.93,1,10,0.0,0.0
+Limited Resources,Area-First,Mampong Municipal,0,0.0,0,0,0,0,0,88,3,4.86,1,3,0.0,0.0
+Limited Resources,Area-First,Ahafo Ano North,0,0.0,0,0,0,0,0,89,11,24.75,0,11,0.0,0.0
+Limited Resources,Area-First,New Juaben North Municipal,0,0.0,0,0,0,0,0,90,2,3.7800000000000002,0,2,0.0,0.0
+Limited Resources,Area-First,Assin South,0,0.0,0,0,0,0,0,91,4,7.29,0,4,0.0,0.0
+Limited Resources,Area-First,Sekyere Kumawu,0,0.0,0,0,0,0,0,92,23,55.53,0,23,0.0,0.0
+Limited Resources,Area-First,Jomoro,0,0.0,0,0,0,0,0,93,31,51.03,0,31,0.0,0.0
+Limited Resources,Area-First,Akwapem South,0,0.0,0,0,0,0,0,94,18,31.95,0,18,0.0,0.0
+Limited Resources,Area-First,Afigya Kwabre South,0,0.0,0,0,0,0,0,95,14,26.82,0,14,0.0,0.0
+Limited Resources,Area-First,Kwabre East,0,0.0,0,0,0,0,0,96,11,23.85,0,11,0.0,0.0
+Limited Resources,Area-First,Atwima Kwanwoma,0,0.0,0,0,0,0,0,97,15,23.04,0,15,0.0,0.0
+Limited Resources,Area-First,Asikuma-odoben-brakwa,0,0.0,0,0,0,0,0,98,6,20.97,0,6,0.0,0.0
+Limited Resources,Area-First,Sekyere East,0,0.0,0,0,0,0,0,99,9,19.98,0,9,0.0,0.0
+Limited Resources,Area-First,Asunafo North Municipal,0,0.0,0,0,0,0,0,100,10,18.99,0,10,0.0,0.0
+Limited Resources,Area-First,Sekondi Takoradi Metropolis,0,0.0,0,0,0,0,0,101,7,13.860000000000001,0,7,0.0,0.0
+Limited Resources,Area-First,Abuakwa North,0,0.0,0,0,0,0,0,102,4,10.44,0,4,0.0,0.0
+Limited Resources,Area-First,Ga North Municipal,0,0.0,0,0,0,0,0,103,5,7.2,0,5,0.0,0.0
+Limited Resources,Area-First,Ga South Municipal,0,0.0,0,0,0,0,0,104,4,7.2,0,4,0.0,0.0
+Limited Resources,Area-First,Abura-asebu-kwamankese,0,0.0,0,0,0,0,0,105,5,6.57,0,5,0.0,0.0
+Limited Resources,Area-First,Afigya Kwabre North,0,0.0,0,0,0,0,0,106,3,6.300000000000001,0,3,0.0,0.0
+Limited Resources,Area-First,Bia West,0,0.0,0,0,0,0,0,107,3,4.5,0,3,0.0,0.0
+Limited Resources,Area-First,Mfantseman Municipal,0,0.0,0,0,0,0,0,108,1,4.5,0,1,0.0,0.0
+Limited Resources,Area-First,Okere,0,0.0,0,0,0,0,0,109,3,4.5,0,3,0.0,0.0
+Limited Resources,Area-First,Bia East,0,0.0,0,0,0,0,0,110,3,4.050000000000001,0,3,0.0,0.0
+Limited Resources,Area-First,Asokwa  Municipal,0,0.0,0,0,0,0,0,111,2,3.87,0,2,0.0,0.0
+Limited Resources,Area-First,Kwadaso Municipal,0,0.0,0,0,0,0,0,112,2,3.33,0,2,0.0,0.0
+Limited Resources,Area-First,Ga East,0,0.0,0,0,0,0,0,113,2,2.52,0,2,0.0,0.0
+Limited Resources,Area-First,Ga Central Municipal,0,0.0,0,0,0,0,0,114,1,2.43,0,1,0.0,0.0
+Limited Resources,Area-First,Oforikrom Municipal,0,0.0,0,0,0,0,0,115,2,2.34,0,2,0.0,0.0
+Limited Resources,Area-First,Effia Kwesimintsim Municipal,0,0.0,0,0,0,0,0,116,2,2.25,0,2,0.0,0.0
+Limited Resources,Area-First,Ejura-sekyedumase,0,0.0,0,0,0,0,0,117,1,1.62,0,1,0.0,0.0
+Limited Resources,Area-First,Agona West Municipal,0,0.0,0,0,0,0,0,118,1,1.26,0,1,0.0,0.0
+Limited Resources,Area-First,Assin Fosu,0,0.0,0,0,0,0,0,119,1,1.26,0,1,0.0,0.0
+Limited Resources,Area-First,Akwapem North,0,0.0,0,0,0,0,0,120,1,1.17,0,1,0.0,0.0
+Limited Resources,Area-First,Kumasi Metropolitan,0,0.0,0,0,0,0,0,121,1,1.17,0,1,0.0,0.0
+Limited Resources,Area-First,Offinso North,0,0.0,0,0,0,0,0,122,1,1.17,0,1,0.0,0.0
+Limited Resources,Area-First,Upper Manya,0,0.0,0,0,0,0,0,123,1,1.17,0,1,0.0,0.0
+Limited Resources,Area-First,Dormaa West,0,0.0,0,0,0,0,0,124,1,1.08,0,1,0.0,0.0
+Limited Resources,District-Balanced,Wassa Amenfi East,4,12.42,4,0,0,4000,14,1,763,2069.01,142,759,0.5242463958060288,0.6002870938274827
+Limited Resources,District-Balanced,Atiwa West,4,40.5,4,0,0,4000,20,2,374,1158.21,112,370,1.06951871657754,3.4967751962079414
+Limited Resources,District-Balanced,Ahafo Ano South East,4,17.28,4,0,0,4000,18,3,177,776.97,68,173,2.2598870056497176,2.2240240935943474
+Limited Resources,District-Balanced,Aowin,4,18.54,4,0,0,4000,14,4,429,1136.97,91,425,0.9324009324009324,1.6306498852212459
+Limited Resources,District-Balanced,Atwima Mponua,4,81.18,4,0,0,4000,16,5,273,773.1,135,269,1.465201465201465,10.50058207217695
+Limited Resources,District-Balanced,Wassa Amenfi Central,4,37.35,4,0,0,4000,16,6,438,1044.18,135,434,0.91324200913242,3.576969488019307
+Limited Resources,District-Balanced,Wassa Amenfi West,4,62.730000000000004,4,0,0,4000,13,7,308,929.97,56,304,1.2987012987012987,6.7453788831897805
+Limited Resources,District-Balanced,Amansie South,4,40.14,4,0,0,4000,18,8,248,678.42,96,244,1.6129032258064515,5.91668877686389
+Limited Resources,District-Balanced,Kwaebibirem,4,41.31,4,0,0,4000,18,9,183,574.74,61,179,2.185792349726776,7.1875978703413725
+Limited Resources,District-Balanced,Upper Denkyira West,4,16.65,4,0,0,4000,18,10,270,634.59,86,266,1.4814814814814816,2.6237413132888947
+Limited Resources,District-Balanced,Prestea/huni Valley,4,11.61,4,0,0,4000,12,11,282,691.29,55,278,1.4184397163120568,1.6794688191641716
+Limited Resources,District-Balanced,Birim North,4,51.75,4,0,0,4000,12,12,89,372.06,36,85,4.49438202247191,13.909046927914853
+Limited Resources,District-Balanced,Atiwa East,4,32.22,4,0,0,4000,19,13,136,474.75,34,132,2.941176470588235,6.786729857819905
+Limited Resources,District-Balanced,Tarkwa Nsuaem,4,15.66,4,0,0,4000,15,14,196,564.12,35,192,2.0408163265306123,2.7760051052967456
+Limited Resources,District-Balanced,Abuakwa South,4,86.75999999999999,4,0,0,4000,14,15,170,544.41,27,166,2.3529411764705883,15.93651843279881
+Limited Resources,District-Balanced,Bibiani-anhwiaso-bekwai Municipal,4,17.009999999999998,4,0,0,4000,13,16,143,444.06,31,139,2.797202797202797,3.830563437373327
+Limited Resources,District-Balanced,Denkyembour,4,52.11,4,0,0,4000,17,17,92,315.0,29,88,4.3478260869565215,16.54285714285714
+Limited Resources,District-Balanced,Kwahu East,4,38.97,4,0,0,4000,14,18,102,363.33,21,98,3.9215686274509802,10.725786475105277
+Limited Resources,District-Balanced,Asene Akroso Manso,4,47.43,4,0,0,4000,14,19,30,211.59,14,26,13.333333333333334,22.41599319438537
+Limited Resources,District-Balanced,Atwima Nwabiagya South,4,55.8,4,0,0,4000,18,20,56,216.81,21,52,7.142857142857142,25.736820257368205
+Limited Resources,District-Balanced,Amansie Central,4,10.98,4,0,0,4000,15,21,294,631.8,45,290,1.3605442176870748,1.737891737891738
+Limited Resources,District-Balanced,Fanteakwa North,3,123.39,3,0,0,3000,6,22,34,229.77,4,31,8.823529411764707,53.701527614571084
+Limited Resources,District-Balanced,Fanteakwa South,3,30.779999999999998,3,0,0,3000,8,23,86,314.01,14,83,3.488372093023256,9.802235597592434
+Limited Resources,District-Balanced,Nzema East,3,15.93,3,0,0,3000,9,24,89,192.6,49,86,3.3707865168539324,8.271028037383179
+Limited Resources,District-Balanced,Adansi Akrofuom,3,16.38,3,0,0,3000,12,25,139,306.0,45,136,2.158273381294964,5.352941176470588
+Limited Resources,District-Balanced,Bekwai Municipal,3,30.240000000000002,3,0,0,3000,8,26,155,375.93,14,152,1.935483870967742,8.044050754129758
+Limited Resources,District-Balanced,Shama,3,78.47999999999999,3,0,0,3000,7,27,24,131.31,4,21,12.5,59.76696367374913
+Limited Resources,District-Balanced,Obuasi Municipal,3,34.29,3,0,0,3000,6,28,47,150.48,10,44,6.382978723404255,22.78708133971292
+Limited Resources,District-Balanced,Adansi North,3,23.4,3,0,0,3000,9,29,55,173.52,13,52,5.454545454545454,13.485477178423237
+Limited Resources,District-Balanced,Amansie West,3,4.859999999999999,3,0,0,3000,8,30,192,432.0,13,189,1.5625,1.1249999999999998
+Limited Resources,District-Balanced,Wassa East,3,18.18,3,0,0,3000,11,31,72,192.42,20,69,4.166666666666666,9.448082319925165
+Limited Resources,District-Balanced,Ayensuano,3,42.57,3,0,0,3000,7,32,40,151.2,7,37,7.5,28.154761904761905
+Limited Resources,District-Balanced,Juaben Municipal,3,48.33,3,0,0,3000,8,33,15,80.28,6,12,20.0,60.2017937219731
+Limited Resources,District-Balanced,Kwahu West,3,33.3,3,0,0,3000,8,34,49,159.66,7,46,6.122448979591836,20.85682074408117
+Limited Resources,District-Balanced,Bosome Freho,3,7.5600000000000005,3,0,0,3000,10,35,75,177.39000000000001,18,72,4.0,4.26179604261796
+Limited Resources,District-Balanced,Asante Akim South,3,11.34,3,0,0,3000,10,36,78,202.59,13,75,3.8461538461538463,5.597512216792536
+Limited Resources,District-Balanced,Akyem Mansa,3,6.3,3,0,0,3000,12,37,30,104.58,19,27,10.0,6.024096385542169
+Limited Resources,District-Balanced,Ahafo Ano South West,3,21.78,3,0,0,3000,7,38,42,116.46000000000001,15,39,7.142857142857142,18.701700154559507
+Limited Resources,District-Balanced,Asutifi North,3,30.87,3,0,0,3000,6,39,28,111.51,7,25,10.714285714285714,27.683615819209038
+Limited Resources,District-Balanced,Ahanta West Municipal,3,38.34,3,0,0,3000,7,40,70,184.14000000000001,7,67,4.285714285714286,20.821114369501466
+Limited Resources,District-Balanced,Upper Denkyira East Municipal,3,7.74,3,0,0,3000,11,41,71,147.33,24,68,4.225352112676056,5.253512522907758
+Limited Resources,District-Balanced,Dormaa Municipal,3,51.75,3,0,0,3000,6,42,11,78.39,3,8,27.27272727272727,66.01607347876003
+Limited Resources,District-Balanced,West Akim,3,43.47,3,0,0,3000,7,43,57,189.54,4,54,5.263157894736842,22.934472934472936
+Limited Resources,District-Balanced,Asante Akim Central Municipal,3,26.91,3,0,0,3000,8,44,80,206.46,9,77,3.75,13.034001743679163
+Limited Resources,District-Balanced,Birim Central Municipal,3,16.11,3,0,0,3000,10,45,19,62.730000000000004,14,16,15.789473684210526,25.681492109038732
+Limited Resources,District-Balanced,Komenda-edina-eguafo-abirem Municipal,3,36.72,3,0,0,3000,7,46,56,152.73,4,53,5.357142857142857,24.04242781378904
+Limited Resources,District-Balanced,Sekyere Central,3,45.269999999999996,3,0,0,3000,6,47,19,94.05,3,16,15.789473684210526,48.133971291866025
+Limited Resources,District-Balanced,Twifo Atti-morkwa,3,12.24,3,0,0,3000,10,48,22,56.07,17,19,13.636363636363635,21.829855537720707
+Limited Resources,District-Balanced,Sekyere South,2,39.33,2,0,0,2000,4,49,29,94.14,2,27,6.896551724137931,41.77820267686424
+Limited Resources,District-Balanced,Assin North,3,7.02,3,0,0,3000,10,50,22,39.69,21,19,13.636363636363635,17.687074829931973
+Limited Resources,District-Balanced,Adansi South,3,5.22,3,0,0,3000,12,51,25,60.75,17,22,12.0,8.592592592592592
+Limited Resources,District-Balanced,Ajumako-enyan-essiam,3,31.680000000000003,3,0,0,3000,7,52,27,83.25,5,24,11.11111111111111,38.054054054054056
+Limited Resources,District-Balanced,Gomoa Central,1,33.39,1,0,0,1000,2,53,3,35.730000000000004,1,2,33.33333333333333,93.45088161209067
+Limited Resources,District-Balanced,Bodi,3,10.620000000000001,3,0,0,3000,7,54,39,103.41,7,36,7.6923076923076925,10.269799825935598
+Limited Resources,District-Balanced,Bosomtwe,3,30.96,3,0,0,3000,6,55,45,125.55,3,42,6.666666666666667,24.659498207885306
+Limited Resources,District-Balanced,Ejisu Municipal,3,30.330000000000002,3,0,0,3000,7,56,60,158.22,3,57,5.0,19.169510807736064
+Limited Resources,District-Balanced,Sefwi-wiawso,3,23.939999999999998,3,0,0,3000,9,57,24,78.75,5,21,12.5,30.4
+Limited Resources,District-Balanced,Nsawam Adoagyiri,3,11.61,3,0,0,3000,7,58,16,52.83,4,13,18.75,21.976149914821125
+Limited Resources,District-Balanced,Adansi Asokwa,3,9.09,3,0,0,3000,11,59,41,93.96,8,38,7.317073170731707,9.67432950191571
+Limited Resources,District-Balanced,Obuasi East,3,13.14,3,0,0,3000,9,60,20,44.910000000000004,7,17,15.0,29.258517034068138
+Limited Resources,District-Balanced,Sunyani Municipal,3,24.3,3,0,0,3000,7,61,7,32.13,3,4,42.857142857142854,75.63025210084034
+Limited Resources,District-Balanced,Achiase,1,21.87,1,0,0,1000,2,62,8,40.230000000000004,1,7,12.5,54.36241610738255
+Limited Resources,District-Balanced,Mpohor,3,20.79,3,0,0,3000,6,63,53,112.5,3,50,5.660377358490567,18.48
+Limited Resources,District-Balanced,Ellembelle,3,6.03,3,0,0,3000,5,64,48,108.45,4,45,6.25,5.560165975103735
+Limited Resources,District-Balanced,Asante Akim North,3,19.71,3,0,0,3000,6,65,32,83.52,3,29,9.375,23.599137931034488
+Limited Resources,District-Balanced,Asutifi South,2,18.630000000000003,2,0,0,2000,5,66,20,49.95,2,18,10.0,37.2972972972973
+Limited Resources,District-Balanced,Upper West Akim,3,18.63,3,0,0,3000,8,67,14,54.0,3,11,21.428571428571427,34.5
+Limited Resources,District-Balanced,Birim South,3,12.33,3,0,0,3000,10,68,8,19.44,7,5,37.5,63.42592592592592
+Limited Resources,District-Balanced,Juaboso,3,6.66,3,0,0,3000,6,69,49,114.57,5,46,6.122448979591836,5.813040062843677
+Limited Resources,District-Balanced,Tano North Municipal,2,15.75,2,0,0,2000,4,70,14,40.14,2,12,14.285714285714285,39.237668161434975
+Limited Resources,District-Balanced,Sefwi Akontombra,3,8.1,3,0,0,3000,7,71,28,66.51,5,25,10.714285714285714,12.178619756427603
+Limited Resources,District-Balanced,Kwahu South,3,13.68,3,0,0,3000,5,72,42,105.66,3,39,7.142857142857142,12.947189097103918
+Limited Resources,District-Balanced,Kwahu Afram Plains South,2,12.780000000000001,2,0,0,2000,4,73,11,30.96,2,9,18.181818181818183,41.27906976744186
+Limited Resources,District-Balanced,Suaman,2,12.78,2,0,0,2000,5,74,21,64.26,2,19,9.523809523809524,19.88795518207283
+Limited Resources,District-Balanced,Agona East,1,12.6,1,0,0,1000,2,75,3,19.71,1,2,33.33333333333333,63.926940639269404
+Limited Resources,District-Balanced,Tano South Municipal,2,9.629999999999999,2,0,0,2000,4,76,15,40.32,2,13,13.333333333333334,23.88392857142857
+Limited Resources,District-Balanced,Offinso Municipal,2,7.2,2,0,0,2000,4,77,18,36.45,2,16,11.11111111111111,19.753086419753085
+Limited Resources,District-Balanced,Sekyere Afram Plains North,1,4.86,1,0,0,1000,1,78,6,23.490000000000002,1,5,16.666666666666664,20.689655172413794
+Limited Resources,District-Balanced,Gomoa West,1,2.97,1,0,0,1000,2,79,15,39.69,1,14,6.666666666666667,7.482993197278913
+Limited Resources,District-Balanced,Cape Coast Metropolitan,1,2.61,1,0,0,1000,1,80,1,2.61,1,0,100.0,100.0
+Limited Resources,District-Balanced,Gomoa East,1,1.98,1,0,0,1000,2,81,18,28.98,1,17,5.555555555555555,6.832298136645963
+Limited Resources,District-Balanced,Atwima Nwabiagya North,1,1.89,1,0,0,1000,3,82,7,13.41,1,6,14.285714285714285,14.093959731543624
+Limited Resources,District-Balanced,Suhum Municipal,1,1.8,1,0,0,1000,2,83,7,14.94,1,6,14.285714285714285,12.048192771084338
+Limited Resources,District-Balanced,Ga West Municipal,1,1.62,1,0,0,1000,2,84,1,1.62,1,0,100.0,100.0
+Limited Resources,District-Balanced,Twifo Hemang Lower Denkyira,1,1.26,1,0,0,1000,3,85,4,4.95,1,3,25.0,25.454545454545453
+Limited Resources,District-Balanced,Yilo Krobo,1,1.26,1,0,0,1000,2,86,2,2.7,1,1,50.0,46.666666666666664
+Limited Resources,District-Balanced,Asunafo South,1,1.08,1,0,0,1000,2,87,10,15.93,1,9,10.0,6.779661016949152
+Limited Resources,District-Balanced,Mampong Municipal,1,1.08,1,0,0,1000,2,88,3,4.86,1,2,33.33333333333333,22.22222222222222
+Limited Resources,District-Balanced,Ahafo Ano North,0,0.0,0,0,0,0,0,89,11,24.75,0,11,0.0,0.0
+Limited Resources,District-Balanced,New Juaben North Municipal,0,0.0,0,0,0,0,0,90,2,3.7800000000000002,0,2,0.0,0.0
+Limited Resources,District-Balanced,Assin South,0,0.0,0,0,0,0,0,91,4,7.29,0,4,0.0,0.0
+Limited Resources,District-Balanced,Sekyere Kumawu,0,0.0,0,0,0,0,0,92,23,55.53,0,23,0.0,0.0
+Limited Resources,District-Balanced,Jomoro,0,0.0,0,0,0,0,0,93,31,51.03,0,31,0.0,0.0
+Limited Resources,District-Balanced,Akwapem South,0,0.0,0,0,0,0,0,94,18,31.95,0,18,0.0,0.0
+Limited Resources,District-Balanced,Afigya Kwabre South,0,0.0,0,0,0,0,0,95,14,26.82,0,14,0.0,0.0
+Limited Resources,District-Balanced,Kwabre East,0,0.0,0,0,0,0,0,96,11,23.85,0,11,0.0,0.0
+Limited Resources,District-Balanced,Atwima Kwanwoma,0,0.0,0,0,0,0,0,97,15,23.04,0,15,0.0,0.0
+Limited Resources,District-Balanced,Asikuma-odoben-brakwa,0,0.0,0,0,0,0,0,98,6,20.97,0,6,0.0,0.0
+Limited Resources,District-Balanced,Sekyere East,0,0.0,0,0,0,0,0,99,9,19.98,0,9,0.0,0.0
+Limited Resources,District-Balanced,Asunafo North Municipal,0,0.0,0,0,0,0,0,100,10,18.99,0,10,0.0,0.0
+Limited Resources,District-Balanced,Sekondi Takoradi Metropolis,0,0.0,0,0,0,0,0,101,7,13.860000000000001,0,7,0.0,0.0
+Limited Resources,District-Balanced,Abuakwa North,0,0.0,0,0,0,0,0,102,4,10.44,0,4,0.0,0.0
+Limited Resources,District-Balanced,Ga North Municipal,0,0.0,0,0,0,0,0,103,5,7.2,0,5,0.0,0.0
+Limited Resources,District-Balanced,Ga South Municipal,0,0.0,0,0,0,0,0,104,4,7.2,0,4,0.0,0.0
+Limited Resources,District-Balanced,Abura-asebu-kwamankese,0,0.0,0,0,0,0,0,105,5,6.57,0,5,0.0,0.0
+Limited Resources,District-Balanced,Afigya Kwabre North,0,0.0,0,0,0,0,0,106,3,6.300000000000001,0,3,0.0,0.0
+Limited Resources,District-Balanced,Bia West,0,0.0,0,0,0,0,0,107,3,4.5,0,3,0.0,0.0
+Limited Resources,District-Balanced,Mfantseman Municipal,0,0.0,0,0,0,0,0,108,1,4.5,0,1,0.0,0.0
+Limited Resources,District-Balanced,Okere,0,0.0,0,0,0,0,0,109,3,4.5,0,3,0.0,0.0
+Limited Resources,District-Balanced,Bia East,0,0.0,0,0,0,0,0,110,3,4.050000000000001,0,3,0.0,0.0
+Limited Resources,District-Balanced,Asokwa  Municipal,0,0.0,0,0,0,0,0,111,2,3.87,0,2,0.0,0.0
+Limited Resources,District-Balanced,Kwadaso Municipal,0,0.0,0,0,0,0,0,112,2,3.33,0,2,0.0,0.0
+Limited Resources,District-Balanced,Ga East,0,0.0,0,0,0,0,0,113,2,2.52,0,2,0.0,0.0
+Limited Resources,District-Balanced,Ga Central Municipal,0,0.0,0,0,0,0,0,114,1,2.43,0,1,0.0,0.0
+Limited Resources,District-Balanced,Oforikrom Municipal,0,0.0,0,0,0,0,0,115,2,2.34,0,2,0.0,0.0
+Limited Resources,District-Balanced,Effia Kwesimintsim Municipal,0,0.0,0,0,0,0,0,116,2,2.25,0,2,0.0,0.0
+Limited Resources,District-Balanced,Ejura-sekyedumase,0,0.0,0,0,0,0,0,117,1,1.62,0,1,0.0,0.0
+Limited Resources,District-Balanced,Agona West Municipal,0,0.0,0,0,0,0,0,118,1,1.26,0,1,0.0,0.0
+Limited Resources,District-Balanced,Assin Fosu,0,0.0,0,0,0,0,0,119,1,1.26,0,1,0.0,0.0
+Limited Resources,District-Balanced,Akwapem North,0,0.0,0,0,0,0,0,120,1,1.17,0,1,0.0,0.0
+Limited Resources,District-Balanced,Kumasi Metropolitan,0,0.0,0,0,0,0,0,121,1,1.17,0,1,0.0,0.0
+Limited Resources,District-Balanced,Offinso North,0,0.0,0,0,0,0,0,122,1,1.17,0,1,0.0,0.0
+Limited Resources,District-Balanced,Upper Manya,0,0.0,0,0,0,0,0,123,1,1.17,0,1,0.0,0.0
+Limited Resources,District-Balanced,Dormaa West,0,0.0,0,0,0,0,0,124,1,1.08,0,1,0.0,0.0
+Moderate Resources,Risk-First,Wassa Amenfi East,74,216.9,74,0,0,74000,269,1,763,2069.01,142,689,9.698558322411534,10.483274609595892
+Moderate Resources,Risk-First,Atiwa West,82,270.18,82,0,0,82000,311,2,374,1158.21,112,292,21.92513368983957,23.327375864480533
+Moderate Resources,Risk-First,Ahafo Ano South East,18,157.86,18,0,0,18000,72,3,177,776.97,68,159,10.16949152542373,20.31738677169003
+Moderate Resources,Risk-First,Aowin,16,64.98,16,0,0,16000,55,4,429,1136.97,91,413,3.7296037296037294,5.715190374416212
+Moderate Resources,Risk-First,Atwima Mponua,116,396.54,116,0,0,116000,405,5,273,773.1,135,157,42.49084249084249,51.292200232828876
+Moderate Resources,Risk-First,Wassa Amenfi Central,106,305.64,106,0,0,106000,374,6,438,1044.18,135,332,24.200913242009133,29.270815376659193
+Moderate Resources,Risk-First,Wassa Amenfi West,10,142.65,10,0,0,10000,26,7,308,929.97,56,298,3.2467532467532463,15.339204490467434
+Moderate Resources,Risk-First,Amansie South,80,263.52,80,0,0,80000,302,8,248,678.42,96,168,32.25806451612903,38.84319448129477
+Moderate Resources,Risk-First,Kwaebibirem,37,159.66,37,0,0,37000,129,9,183,574.74,61,146,20.21857923497268,27.77951769495772
+Moderate Resources,Risk-First,Upper Denkyira West,67,176.04,67,0,0,67000,239,10,270,634.59,86,203,24.814814814814813,27.7407459934761
+Moderate Resources,Risk-First,Prestea/huni Valley,32,102.78,32,0,0,32000,89,11,282,691.29,55,250,11.347517730496454,14.867855747949488
+Moderate Resources,Risk-First,Birim North,7,67.58999999999999,7,0,0,7000,21,12,89,372.06,36,82,7.865168539325842,18.166424770198354
+Moderate Resources,Risk-First,Atiwa East,14,111.69,14,0,0,14000,53,13,136,474.75,34,122,10.294117647058822,23.5260663507109
+Moderate Resources,Risk-First,Tarkwa Nsuaem,7,32.85,7,0,0,7000,25,14,196,564.12,35,189,3.571428571428571,5.8232291001914485
+Moderate Resources,Risk-First,Abuakwa South,1,49.41,1,0,0,1000,3,15,170,544.41,27,169,0.5882352941176471,9.075880310795172
+Moderate Resources,Risk-First,Bibiani-anhwiaso-bekwai Municipal,11,33.839999999999996,11,0,0,11000,34,16,143,444.06,31,132,7.6923076923076925,7.620591811917307
+Moderate Resources,Risk-First,Denkyembour,25,145.8,25,0,0,25000,89,17,92,315.0,29,67,27.173913043478258,46.28571428571429
+Moderate Resources,Risk-First,Kwahu East,4,38.97,4,0,0,4000,14,18,102,363.33,21,98,3.9215686274509802,10.725786475105277
+Moderate Resources,Risk-First,Asene Akroso Manso,3,37.44,3,0,0,3000,12,19,30,211.59,14,27,10.0,17.694598043385792
+Moderate Resources,Risk-First,Atwima Nwabiagya South,15,85.86,15,0,0,15000,54,20,56,216.81,21,41,26.785714285714285,39.60149439601494
+Moderate Resources,Risk-First,Amansie Central,33,79.29,33,0,0,33000,125,21,294,631.8,45,261,11.224489795918368,12.54985754985755
+Moderate Resources,Risk-First,Fanteakwa North,0,0.0,0,0,0,0,0,22,34,229.77,4,34,0.0,0.0
+Moderate Resources,Risk-First,Fanteakwa South,1,16.74,1,0,0,1000,3,23,86,314.01,14,85,1.1627906976744187,5.331040412725709
+Moderate Resources,Risk-First,Nzema East,43,100.89,43,0,0,43000,125,24,89,192.6,49,46,48.31460674157304,52.383177570093466
+Moderate Resources,Risk-First,Adansi Akrofuom,37,82.44,37,0,0,37000,114,25,139,306.0,45,102,26.618705035971225,26.941176470588236
+Moderate Resources,Risk-First,Bekwai Municipal,0,0.0,0,0,0,0,0,26,155,375.93,14,155,0.0,0.0
+Moderate Resources,Risk-First,Shama,2,70.64999999999999,2,0,0,2000,5,27,24,131.31,4,22,8.333333333333332,53.803975325565446
+Moderate Resources,Risk-First,Obuasi Municipal,0,0.0,0,0,0,0,0,28,47,150.48,10,47,0.0,0.0
+Moderate Resources,Risk-First,Adansi North,3,23.4,3,0,0,3000,9,29,55,173.52,13,52,5.454545454545454,13.485477178423237
+Moderate Resources,Risk-First,Amansie West,0,0.0,0,0,0,0,0,30,192,432.0,13,192,0.0,0.0
+Moderate Resources,Risk-First,Wassa East,18,45.0,18,0,0,18000,50,31,72,192.42,20,54,25.0,23.386342376052387
+Moderate Resources,Risk-First,Ayensuano,0,0.0,0,0,0,0,0,32,40,151.2,7,40,0.0,0.0
+Moderate Resources,Risk-First,Juaben Municipal,0,0.0,0,0,0,0,0,33,15,80.28,6,15,0.0,0.0
+Moderate Resources,Risk-First,Kwahu West,1,12.42,1,0,0,1000,3,34,49,159.66,7,48,2.0408163265306123,7.7790304396843295
+Moderate Resources,Risk-First,Bosome Freho,9,29.79,9,0,0,9000,29,35,75,177.39000000000001,18,66,12.0,16.793505834601724
+Moderate Resources,Risk-First,Asante Akim South,2,6.119999999999999,2,0,0,2000,6,36,78,202.59,13,76,2.564102564102564,3.0208796090626384
+Moderate Resources,Risk-First,Akyem Mansa,13,21.78,13,0,0,13000,43,37,30,104.58,19,17,43.333333333333336,20.826161790017213
+Moderate Resources,Risk-First,Ahafo Ano South West,0,0.0,0,0,0,0,0,38,42,116.46000000000001,15,42,0.0,0.0
+Moderate Resources,Risk-First,Asutifi North,0,0.0,0,0,0,0,0,39,28,111.51,7,28,0.0,0.0
+Moderate Resources,Risk-First,Ahanta West Municipal,0,0.0,0,0,0,0,0,40,70,184.14000000000001,7,70,0.0,0.0
+Moderate Resources,Risk-First,Upper Denkyira East Municipal,23,45.72,23,0,0,23000,75,41,71,147.33,24,48,32.3943661971831,31.03237629810629
+Moderate Resources,Risk-First,Dormaa Municipal,0,0.0,0,0,0,0,0,42,11,78.39,3,11,0.0,0.0
+Moderate Resources,Risk-First,West Akim,0,0.0,0,0,0,0,0,43,57,189.54,4,57,0.0,0.0
+Moderate Resources,Risk-First,Asante Akim Central Municipal,1,1.17,1,0,0,1000,3,44,80,206.46,9,79,1.25,0.5666957279860505
+Moderate Resources,Risk-First,Birim Central Municipal,13,36.09,13,0,0,13000,43,45,19,62.730000000000004,14,6,68.42105263157895,57.53228120516499
+Moderate Resources,Risk-First,Komenda-edina-eguafo-abirem Municipal,0,0.0,0,0,0,0,0,46,56,152.73,4,56,0.0,0.0
+Moderate Resources,Risk-First,Sekyere Central,0,0.0,0,0,0,0,0,47,19,94.05,3,19,0.0,0.0
+Moderate Resources,Risk-First,Twifo Atti-morkwa,17,44.19,17,0,0,17000,48,48,22,56.07,17,5,77.27272727272727,78.81219903691813
+Moderate Resources,Risk-First,Sekyere South,0,0.0,0,0,0,0,0,49,29,94.14,2,29,0.0,0.0
+Moderate Resources,Risk-First,Assin North,20,37.17,20,0,0,20000,59,50,22,39.69,21,2,90.9090909090909,93.65079365079366
+Moderate Resources,Risk-First,Adansi South,15,30.42,15,0,0,15000,47,51,25,60.75,17,10,60.0,50.07407407407408
+Moderate Resources,Risk-First,Ajumako-enyan-essiam,2,30.15,2,0,0,2000,5,52,27,83.25,5,25,7.4074074074074066,36.21621621621621
+Moderate Resources,Risk-First,Gomoa Central,0,0.0,0,0,0,0,0,53,3,35.730000000000004,1,3,0.0,0.0
+Moderate Resources,Risk-First,Bodi,0,0.0,0,0,0,0,0,54,39,103.41,7,39,0.0,0.0
+Moderate Resources,Risk-First,Bosomtwe,0,0.0,0,0,0,0,0,55,45,125.55,3,45,0.0,0.0
+Moderate Resources,Risk-First,Ejisu Municipal,0,0.0,0,0,0,0,0,56,60,158.22,3,60,0.0,0.0
+Moderate Resources,Risk-First,Sefwi-wiawso,1,7.74,1,0,0,1000,3,57,24,78.75,5,23,4.166666666666666,9.828571428571427
+Moderate Resources,Risk-First,Nsawam Adoagyiri,3,11.61,3,0,0,3000,7,58,16,52.83,4,13,18.75,21.976149914821125
+Moderate Resources,Risk-First,Adansi Asokwa,1,1.53,1,0,0,1000,4,59,41,93.96,8,40,2.4390243902439024,1.6283524904214561
+Moderate Resources,Risk-First,Obuasi East,2,11.43,2,0,0,2000,6,60,20,44.910000000000004,7,18,10.0,25.450901803607213
+Moderate Resources,Risk-First,Sunyani Municipal,0,0.0,0,0,0,0,0,61,7,32.13,3,7,0.0,0.0
+Moderate Resources,Risk-First,Achiase,0,0.0,0,0,0,0,0,62,8,40.230000000000004,1,8,0.0,0.0
+Moderate Resources,Risk-First,Mpohor,0,0.0,0,0,0,0,0,63,53,112.5,3,53,0.0,0.0
+Moderate Resources,Risk-First,Ellembelle,0,0.0,0,0,0,0,0,64,48,108.45,4,48,0.0,0.0
+Moderate Resources,Risk-First,Asante Akim North,1,13.59,1,0,0,1000,2,65,32,83.52,3,31,3.125,16.271551724137932
+Moderate Resources,Risk-First,Asutifi South,0,0.0,0,0,0,0,0,66,20,49.95,2,20,0.0,0.0
+Moderate Resources,Risk-First,Upper West Akim,1,1.53,1,0,0,1000,3,67,14,54.0,3,13,7.142857142857142,2.8333333333333335
+Moderate Resources,Risk-First,Birim South,7,18.18,7,0,0,7000,22,68,8,19.44,7,1,87.5,93.5185185185185
+Moderate Resources,Risk-First,Juaboso,1,1.44,1,0,0,1000,3,69,49,114.57,5,48,2.0408163265306123,1.2568735271013356
+Moderate Resources,Risk-First,Tano North Municipal,0,0.0,0,0,0,0,0,70,14,40.14,2,14,0.0,0.0
+Moderate Resources,Risk-First,Sefwi Akontombra,0,0.0,0,0,0,0,0,71,28,66.51,5,28,0.0,0.0
+Moderate Resources,Risk-First,Kwahu South,0,0.0,0,0,0,0,0,72,42,105.66,3,42,0.0,0.0
+Moderate Resources,Risk-First,Kwahu Afram Plains South,0,0.0,0,0,0,0,0,73,11,30.96,2,11,0.0,0.0
+Moderate Resources,Risk-First,Suaman,0,0.0,0,0,0,0,0,74,21,64.26,2,21,0.0,0.0
+Moderate Resources,Risk-First,Agona East,0,0.0,0,0,0,0,0,75,3,19.71,1,3,0.0,0.0
+Moderate Resources,Risk-First,Tano South Municipal,0,0.0,0,0,0,0,0,76,15,40.32,2,15,0.0,0.0
+Moderate Resources,Risk-First,Offinso Municipal,0,0.0,0,0,0,0,0,77,18,36.45,2,18,0.0,0.0
+Moderate Resources,Risk-First,Sekyere Afram Plains North,0,0.0,0,0,0,0,0,78,6,23.490000000000002,1,6,0.0,0.0
+Moderate Resources,Risk-First,Gomoa West,0,0.0,0,0,0,0,0,79,15,39.69,1,15,0.0,0.0
+Moderate Resources,Risk-First,Cape Coast Metropolitan,0,0.0,0,0,0,0,0,80,1,2.61,1,1,0.0,0.0
+Moderate Resources,Risk-First,Gomoa East,1,1.98,1,0,0,1000,2,81,18,28.98,1,17,5.555555555555555,6.832298136645963
+Moderate Resources,Risk-First,Atwima Nwabiagya North,1,1.89,1,0,0,1000,3,82,7,13.41,1,6,14.285714285714285,14.093959731543624
+Moderate Resources,Risk-First,Suhum Municipal,1,1.8,1,0,0,1000,2,83,7,14.94,1,6,14.285714285714285,12.048192771084338
+Moderate Resources,Risk-First,Ga West Municipal,1,1.62,1,0,0,1000,2,84,1,1.62,1,0,100.0,100.0
+Moderate Resources,Risk-First,Twifo Hemang Lower Denkyira,1,1.26,1,0,0,1000,3,85,4,4.95,1,3,25.0,25.454545454545453
+Moderate Resources,Risk-First,Yilo Krobo,0,0.0,0,0,0,0,0,86,2,2.7,1,2,0.0,0.0
+Moderate Resources,Risk-First,Asunafo South,0,0.0,0,0,0,0,0,87,10,15.93,1,10,0.0,0.0
+Moderate Resources,Risk-First,Mampong Municipal,0,0.0,0,0,0,0,0,88,3,4.86,1,3,0.0,0.0
+Moderate Resources,Risk-First,Ahafo Ano North,0,0.0,0,0,0,0,0,89,11,24.75,0,11,0.0,0.0
+Moderate Resources,Risk-First,New Juaben North Municipal,0,0.0,0,0,0,0,0,90,2,3.7800000000000002,0,2,0.0,0.0
+Moderate Resources,Risk-First,Assin South,0,0.0,0,0,0,0,0,91,4,7.29,0,4,0.0,0.0
+Moderate Resources,Risk-First,Sekyere Kumawu,0,0.0,0,0,0,0,0,92,23,55.53,0,23,0.0,0.0
+Moderate Resources,Risk-First,Jomoro,0,0.0,0,0,0,0,0,93,31,51.03,0,31,0.0,0.0
+Moderate Resources,Risk-First,Akwapem South,0,0.0,0,0,0,0,0,94,18,31.95,0,18,0.0,0.0
+Moderate Resources,Risk-First,Afigya Kwabre South,0,0.0,0,0,0,0,0,95,14,26.82,0,14,0.0,0.0
+Moderate Resources,Risk-First,Kwabre East,0,0.0,0,0,0,0,0,96,11,23.85,0,11,0.0,0.0
+Moderate Resources,Risk-First,Atwima Kwanwoma,0,0.0,0,0,0,0,0,97,15,23.04,0,15,0.0,0.0
+Moderate Resources,Risk-First,Asikuma-odoben-brakwa,0,0.0,0,0,0,0,0,98,6,20.97,0,6,0.0,0.0
+Moderate Resources,Risk-First,Sekyere East,0,0.0,0,0,0,0,0,99,9,19.98,0,9,0.0,0.0
+Moderate Resources,Risk-First,Asunafo North Municipal,0,0.0,0,0,0,0,0,100,10,18.99,0,10,0.0,0.0
+Moderate Resources,Risk-First,Sekondi Takoradi Metropolis,0,0.0,0,0,0,0,0,101,7,13.860000000000001,0,7,0.0,0.0
+Moderate Resources,Risk-First,Abuakwa North,0,0.0,0,0,0,0,0,102,4,10.44,0,4,0.0,0.0
+Moderate Resources,Risk-First,Ga North Municipal,0,0.0,0,0,0,0,0,103,5,7.2,0,5,0.0,0.0
+Moderate Resources,Risk-First,Ga South Municipal,0,0.0,0,0,0,0,0,104,4,7.2,0,4,0.0,0.0
+Moderate Resources,Risk-First,Abura-asebu-kwamankese,0,0.0,0,0,0,0,0,105,5,6.57,0,5,0.0,0.0
+Moderate Resources,Risk-First,Afigya Kwabre North,0,0.0,0,0,0,0,0,106,3,6.300000000000001,0,3,0.0,0.0
+Moderate Resources,Risk-First,Bia West,0,0.0,0,0,0,0,0,107,3,4.5,0,3,0.0,0.0
+Moderate Resources,Risk-First,Mfantseman Municipal,0,0.0,0,0,0,0,0,108,1,4.5,0,1,0.0,0.0
+Moderate Resources,Risk-First,Okere,0,0.0,0,0,0,0,0,109,3,4.5,0,3,0.0,0.0
+Moderate Resources,Risk-First,Bia East,0,0.0,0,0,0,0,0,110,3,4.050000000000001,0,3,0.0,0.0
+Moderate Resources,Risk-First,Asokwa  Municipal,0,0.0,0,0,0,0,0,111,2,3.87,0,2,0.0,0.0
+Moderate Resources,Risk-First,Kwadaso Municipal,0,0.0,0,0,0,0,0,112,2,3.33,0,2,0.0,0.0
+Moderate Resources,Risk-First,Ga East,0,0.0,0,0,0,0,0,113,2,2.52,0,2,0.0,0.0
+Moderate Resources,Risk-First,Ga Central Municipal,0,0.0,0,0,0,0,0,114,1,2.43,0,1,0.0,0.0
+Moderate Resources,Risk-First,Oforikrom Municipal,0,0.0,0,0,0,0,0,115,2,2.34,0,2,0.0,0.0
+Moderate Resources,Risk-First,Effia Kwesimintsim Municipal,0,0.0,0,0,0,0,0,116,2,2.25,0,2,0.0,0.0
+Moderate Resources,Risk-First,Ejura-sekyedumase,0,0.0,0,0,0,0,0,117,1,1.62,0,1,0.0,0.0
+Moderate Resources,Risk-First,Agona West Municipal,0,0.0,0,0,0,0,0,118,1,1.26,0,1,0.0,0.0
+Moderate Resources,Risk-First,Assin Fosu,0,0.0,0,0,0,0,0,119,1,1.26,0,1,0.0,0.0
+Moderate Resources,Risk-First,Akwapem North,0,0.0,0,0,0,0,0,120,1,1.17,0,1,0.0,0.0
+Moderate Resources,Risk-First,Kumasi Metropolitan,0,0.0,0,0,0,0,0,121,1,1.17,0,1,0.0,0.0
+Moderate Resources,Risk-First,Offinso North,0,0.0,0,0,0,0,0,122,1,1.17,0,1,0.0,0.0
+Moderate Resources,Risk-First,Upper Manya,0,0.0,0,0,0,0,0,123,1,1.17,0,1,0.0,0.0
+Moderate Resources,Risk-First,Dormaa West,0,0.0,0,0,0,0,0,124,1,1.08,0,1,0.0,0.0
+Moderate Resources,Area-First,Wassa Amenfi East,80,625.68,80,0,0,80000,248,1,763,2069.01,142,683,10.484927916120576,30.240549828178686
+Moderate Resources,Area-First,Atiwa West,67,460.26,67,0,0,67000,239,2,374,1158.21,112,307,17.914438502673796,39.73890745201647
+Moderate Resources,Area-First,Ahafo Ano South East,54,488.43,54,0,0,54000,166,3,177,776.97,68,123,30.508474576271187,62.86343102050272
+Moderate Resources,Area-First,Aowin,63,430.38,63,0,0,63000,171,4,429,1136.97,91,366,14.685314685314685,37.853241510330086
+Moderate Resources,Area-First,Atwima Mponua,47,317.34000000000003,47,0,0,47000,169,5,273,773.1,135,226,17.216117216117215,41.047729918509894
+Moderate Resources,Area-First,Wassa Amenfi Central,46,280.35,46,0,0,46000,154,6,438,1044.18,135,392,10.50228310502283,26.848819169108772
+Moderate Resources,Area-First,Wassa Amenfi West,44,382.59,44,0,0,44000,100,7,308,929.97,56,264,14.285714285714285,41.14003677537985
+Moderate Resources,Area-First,Amansie South,39,267.03000000000003,39,0,0,39000,142,8,248,678.42,96,209,15.725806451612904,39.360573096312024
+Moderate Resources,Area-First,Kwaebibirem,37,263.43,37,0,0,37000,114,9,183,574.74,61,146,20.21857923497268,45.83463827121829
+Moderate Resources,Area-First,Upper Denkyira West,33,179.28,33,0,0,33000,114,10,270,634.59,86,237,12.222222222222221,28.251311870656643
+Moderate Resources,Area-First,Prestea/huni Valley,28,206.55,28,0,0,28000,70,11,282,691.29,55,254,9.929078014184398,29.878922015362587
+Moderate Resources,Area-First,Birim North,26,223.92,26,0,0,26000,63,12,89,372.06,36,63,29.213483146067414,60.18384131591679
+Moderate Resources,Area-First,Atiwa East,27,218.79,27,0,0,27000,94,13,136,474.75,34,109,19.852941176470587,46.08530805687204
+Moderate Resources,Area-First,Tarkwa Nsuaem,21,197.28,21,0,0,21000,49,14,196,564.12,35,175,10.714285714285714,34.971282705807276
+Moderate Resources,Area-First,Abuakwa South,25,217.35,25,0,0,25000,73,15,170,544.41,27,145,14.705882352941178,39.92395437262358
+Moderate Resources,Area-First,Bibiani-anhwiaso-bekwai Municipal,24,181.98,24,0,0,24000,64,16,143,444.06,31,119,16.783216783216783,40.98094852047021
+Moderate Resources,Area-First,Denkyembour,20,168.21,20,0,0,20000,68,17,92,315.0,29,72,21.73913043478261,53.400000000000006
+Moderate Resources,Area-First,Kwahu East,15,162.0,15,0,0,15000,29,18,102,363.33,21,87,14.705882352941178,44.58756502353233
+Moderate Resources,Area-First,Asene Akroso Manso,14,161.73,14,0,0,14000,39,19,30,211.59,14,16,46.666666666666664,76.43555933645257
+Moderate Resources,Area-First,Atwima Nwabiagya South,12,130.32,12,0,0,12000,41,20,56,216.81,21,44,21.428571428571427,60.10792860107929
+Moderate Resources,Area-First,Amansie Central,20,102.42,20,0,0,20000,65,21,294,631.8,45,274,6.802721088435375,16.210826210826212
+Moderate Resources,Area-First,Fanteakwa North,3,136.71,3,0,0,3000,6,22,34,229.77,4,31,8.823529411764707,59.49862906384645
+Moderate Resources,Area-First,Fanteakwa South,13,129.24,13,0,0,13000,32,23,86,314.01,14,73,15.11627906976744,41.1579249068501
+Moderate Resources,Area-First,Nzema East,13,63.54,13,0,0,13000,39,24,89,192.6,49,76,14.606741573033707,32.99065420560748
+Moderate Resources,Area-First,Adansi Akrofuom,12,56.07,12,0,0,12000,38,25,139,306.0,45,127,8.633093525179856,18.323529411764707
+Moderate Resources,Area-First,Bekwai Municipal,13,87.75,13,0,0,13000,32,26,155,375.93,14,142,8.38709677419355,23.34211156332296
+Moderate Resources,Area-First,Shama,3,86.39999999999999,3,0,0,3000,7,27,24,131.31,4,21,12.5,65.79849211788897
+Moderate Resources,Area-First,Obuasi Municipal,7,77.03999999999999,7,0,0,7000,14,28,47,150.48,10,40,14.893617021276595,51.196172248803826
+Moderate Resources,Area-First,Adansi North,10,75.33,10,0,0,10000,28,29,55,173.52,13,45,18.181818181818183,43.412863070539416
+Moderate Resources,Area-First,Amansie West,9,73.35,9,0,0,9000,25,30,192,432.0,13,183,4.6875,16.979166666666664
+Moderate Resources,Area-First,Wassa East,6,55.26,6,0,0,6000,18,31,72,192.42,20,66,8.333333333333332,28.718428437792333
+Moderate Resources,Area-First,Ayensuano,6,72.27,6,0,0,6000,13,32,40,151.2,7,34,15.0,47.79761904761905
+Moderate Resources,Area-First,Juaben Municipal,5,62.82,5,0,0,5000,12,33,15,80.28,6,10,33.33333333333333,78.25112107623319
+Moderate Resources,Area-First,Kwahu West,7,62.910000000000004,7,0,0,7000,18,34,49,159.66,7,42,14.285714285714285,39.402480270574976
+Moderate Resources,Area-First,Bosome Freho,5,37.17,5,0,0,5000,14,35,75,177.39000000000001,18,70,6.666666666666667,20.95383054287164
+Moderate Resources,Area-First,Asante Akim South,7,48.06,7,0,0,7000,18,36,78,202.59,13,71,8.974358974358974,23.72278987116837
+Moderate Resources,Area-First,Akyem Mansa,7,39.96,7,0,0,7000,15,37,30,104.58,19,23,23.333333333333332,38.209982788296045
+Moderate Resources,Area-First,Ahafo Ano South West,7,44.28,7,0,0,7000,14,38,42,116.46000000000001,15,35,16.666666666666664,38.02163833075734
+Moderate Resources,Area-First,Asutifi North,6,54.45,6,0,0,6000,12,39,28,111.51,7,22,21.428571428571427,48.829701372074254
+Moderate Resources,Area-First,Ahanta West Municipal,6,53.19,6,0,0,6000,14,40,70,184.14000000000001,7,64,8.571428571428571,28.885630498533722
+Moderate Resources,Area-First,Upper Denkyira East Municipal,7,25.56,7,0,0,7000,23,41,71,147.33,24,64,9.859154929577464,17.348808796579107
+Moderate Resources,Area-First,Dormaa Municipal,3,51.75,3,0,0,3000,6,42,11,78.39,3,8,27.27272727272727,66.01607347876003
+Moderate Resources,Area-First,West Akim,4,50.76,4,0,0,4000,9,43,57,189.54,4,53,7.017543859649122,26.780626780626783
+Moderate Resources,Area-First,Asante Akim Central Municipal,5,42.93,5,0,0,5000,10,44,80,206.46,9,75,6.25,20.79337401918047
+Moderate Resources,Area-First,Birim Central Municipal,6,36.0,6,0,0,6000,18,45,19,62.730000000000004,14,13,31.57894736842105,57.388809182209464
+Moderate Resources,Area-First,Komenda-edina-eguafo-abirem Municipal,4,46.89,4,0,0,4000,9,46,56,152.73,4,52,7.142857142857142,30.701237477902183
+Moderate Resources,Area-First,Sekyere Central,2,43.019999999999996,2,0,0,2000,4,47,19,94.05,3,17,10.526315789473683,45.74162679425837
+Moderate Resources,Area-First,Twifo Atti-morkwa,7,28.17,7,0,0,7000,21,48,22,56.07,17,15,31.818181818181817,50.24077046548957
+Moderate Resources,Area-First,Sekyere South,2,39.33,2,0,0,2000,4,49,29,94.14,2,27,6.896551724137931,41.77820267686424
+Moderate Resources,Area-First,Assin North,4,14.4,4,0,0,4000,12,50,22,39.69,21,18,18.181818181818183,36.281179138322
+Moderate Resources,Area-First,Adansi South,4,16.02,4,0,0,4000,10,51,25,60.75,17,21,16.0,26.37037037037037
+Moderate Resources,Area-First,Ajumako-enyan-essiam,3,33.57,3,0,0,3000,6,52,27,83.25,5,24,11.11111111111111,40.32432432432432
+Moderate Resources,Area-First,Gomoa Central,1,33.39,1,0,0,1000,2,53,3,35.730000000000004,1,2,33.33333333333333,93.45088161209067
+Moderate Resources,Area-First,Bodi,6,30.87,6,0,0,6000,13,54,39,103.41,7,33,15.384615384615385,29.852045256744997
+Moderate Resources,Area-First,Bosomtwe,3,30.96,3,0,0,3000,6,55,45,125.55,3,42,6.666666666666667,24.659498207885306
+Moderate Resources,Area-First,Ejisu Municipal,2,27.810000000000002,2,0,0,2000,5,56,60,158.22,3,58,3.3333333333333335,17.576791808873722
+Moderate Resources,Area-First,Sefwi-wiawso,4,27.99,4,0,0,4000,11,57,24,78.75,5,20,16.666666666666664,35.542857142857144
+Moderate Resources,Area-First,Nsawam Adoagyiri,4,29.25,4,0,0,4000,9,58,16,52.83,4,12,25.0,55.36626916524702
+Moderate Resources,Area-First,Adansi Asokwa,5,23.759999999999998,5,0,0,5000,14,59,41,93.96,8,36,12.195121951219512,25.287356321839077
+Moderate Resources,Area-First,Obuasi East,4,19.35,4,0,0,4000,10,60,20,44.910000000000004,7,16,20.0,43.08617234468938
+Moderate Resources,Area-First,Sunyani Municipal,2,22.95,2,0,0,2000,5,61,7,32.13,3,5,28.57142857142857,71.42857142857142
+Moderate Resources,Area-First,Achiase,1,21.87,1,0,0,1000,2,62,8,40.230000000000004,1,7,12.5,54.36241610738255
+Moderate Resources,Area-First,Mpohor,3,20.79,3,0,0,3000,6,63,53,112.5,3,50,5.660377358490567,18.48
+Moderate Resources,Area-First,Ellembelle,2,17.73,2,0,0,2000,3,64,48,108.45,4,46,4.166666666666666,16.348547717842322
+Moderate Resources,Area-First,Asante Akim North,2,17.19,2,0,0,2000,4,65,32,83.52,3,30,6.25,20.581896551724142
+Moderate Resources,Area-First,Asutifi South,2,18.630000000000003,2,0,0,2000,5,66,20,49.95,2,18,10.0,37.2972972972973
+Moderate Resources,Area-First,Upper West Akim,2,17.1,2,0,0,2000,5,67,14,54.0,3,12,14.285714285714285,31.66666666666667
+Moderate Resources,Area-First,Birim South,1,8.19,1,0,0,1000,4,68,8,19.44,7,7,12.5,42.12962962962962
+Moderate Resources,Area-First,Juaboso,3,12.780000000000001,3,0,0,3000,7,69,49,114.57,5,46,6.122448979591836,11.154752553024354
+Moderate Resources,Area-First,Tano North Municipal,2,15.75,2,0,0,2000,4,70,14,40.14,2,12,14.285714285714285,39.237668161434975
+Moderate Resources,Area-First,Sefwi Akontombra,2,10.62,2,0,0,2000,3,71,28,66.51,5,26,7.142857142857142,15.967523680649522
+Moderate Resources,Area-First,Kwahu South,1,9.63,1,0,0,1000,2,72,42,105.66,3,41,2.380952380952381,9.11413969335605
+Moderate Resources,Area-First,Kwahu Afram Plains South,2,12.780000000000001,2,0,0,2000,4,73,11,30.96,2,9,18.181818181818183,41.27906976744186
+Moderate Resources,Area-First,Suaman,2,12.78,2,0,0,2000,5,74,21,64.26,2,19,9.523809523809524,19.88795518207283
+Moderate Resources,Area-First,Agona East,1,12.6,1,0,0,1000,2,75,3,19.71,1,2,33.33333333333333,63.926940639269404
+Moderate Resources,Area-First,Tano South Municipal,1,8.1,1,0,0,1000,2,76,15,40.32,2,14,6.666666666666667,20.08928571428571
+Moderate Resources,Area-First,Offinso Municipal,1,5.67,1,0,0,1000,2,77,18,36.45,2,17,5.555555555555555,15.555555555555554
+Moderate Resources,Area-First,Sekyere Afram Plains North,1,4.86,1,0,0,1000,1,78,6,23.490000000000002,1,5,16.666666666666664,20.689655172413794
+Moderate Resources,Area-First,Gomoa West,1,2.97,1,0,0,1000,2,79,15,39.69,1,14,6.666666666666667,7.482993197278913
+Moderate Resources,Area-First,Cape Coast Metropolitan,1,2.61,1,0,0,1000,1,80,1,2.61,1,0,100.0,100.0
+Moderate Resources,Area-First,Gomoa East,0,0.0,0,0,0,0,0,81,18,28.98,1,18,0.0,0.0
+Moderate Resources,Area-First,Atwima Nwabiagya North,0,0.0,0,0,0,0,0,82,7,13.41,1,7,0.0,0.0
+Moderate Resources,Area-First,Suhum Municipal,0,0.0,0,0,0,0,0,83,7,14.94,1,7,0.0,0.0
+Moderate Resources,Area-First,Ga West Municipal,0,0.0,0,0,0,0,0,84,1,1.62,1,1,0.0,0.0
+Moderate Resources,Area-First,Twifo Hemang Lower Denkyira,0,0.0,0,0,0,0,0,85,4,4.95,1,4,0.0,0.0
+Moderate Resources,Area-First,Yilo Krobo,0,0.0,0,0,0,0,0,86,2,2.7,1,2,0.0,0.0
+Moderate Resources,Area-First,Asunafo South,0,0.0,0,0,0,0,0,87,10,15.93,1,10,0.0,0.0
+Moderate Resources,Area-First,Mampong Municipal,0,0.0,0,0,0,0,0,88,3,4.86,1,3,0.0,0.0
+Moderate Resources,Area-First,Ahafo Ano North,0,0.0,0,0,0,0,0,89,11,24.75,0,11,0.0,0.0
+Moderate Resources,Area-First,New Juaben North Municipal,0,0.0,0,0,0,0,0,90,2,3.7800000000000002,0,2,0.0,0.0
+Moderate Resources,Area-First,Assin South,0,0.0,0,0,0,0,0,91,4,7.29,0,4,0.0,0.0
+Moderate Resources,Area-First,Sekyere Kumawu,0,0.0,0,0,0,0,0,92,23,55.53,0,23,0.0,0.0
+Moderate Resources,Area-First,Jomoro,0,0.0,0,0,0,0,0,93,31,51.03,0,31,0.0,0.0
+Moderate Resources,Area-First,Akwapem South,0,0.0,0,0,0,0,0,94,18,31.95,0,18,0.0,0.0
+Moderate Resources,Area-First,Afigya Kwabre South,0,0.0,0,0,0,0,0,95,14,26.82,0,14,0.0,0.0
+Moderate Resources,Area-First,Kwabre East,0,0.0,0,0,0,0,0,96,11,23.85,0,11,0.0,0.0
+Moderate Resources,Area-First,Atwima Kwanwoma,0,0.0,0,0,0,0,0,97,15,23.04,0,15,0.0,0.0
+Moderate Resources,Area-First,Asikuma-odoben-brakwa,0,0.0,0,0,0,0,0,98,6,20.97,0,6,0.0,0.0
+Moderate Resources,Area-First,Sekyere East,0,0.0,0,0,0,0,0,99,9,19.98,0,9,0.0,0.0
+Moderate Resources,Area-First,Asunafo North Municipal,0,0.0,0,0,0,0,0,100,10,18.99,0,10,0.0,0.0
+Moderate Resources,Area-First,Sekondi Takoradi Metropolis,0,0.0,0,0,0,0,0,101,7,13.860000000000001,0,7,0.0,0.0
+Moderate Resources,Area-First,Abuakwa North,0,0.0,0,0,0,0,0,102,4,10.44,0,4,0.0,0.0
+Moderate Resources,Area-First,Ga North Municipal,0,0.0,0,0,0,0,0,103,5,7.2,0,5,0.0,0.0
+Moderate Resources,Area-First,Ga South Municipal,0,0.0,0,0,0,0,0,104,4,7.2,0,4,0.0,0.0
+Moderate Resources,Area-First,Abura-asebu-kwamankese,0,0.0,0,0,0,0,0,105,5,6.57,0,5,0.0,0.0
+Moderate Resources,Area-First,Afigya Kwabre North,0,0.0,0,0,0,0,0,106,3,6.300000000000001,0,3,0.0,0.0
+Moderate Resources,Area-First,Bia West,0,0.0,0,0,0,0,0,107,3,4.5,0,3,0.0,0.0
+Moderate Resources,Area-First,Mfantseman Municipal,0,0.0,0,0,0,0,0,108,1,4.5,0,1,0.0,0.0
+Moderate Resources,Area-First,Okere,0,0.0,0,0,0,0,0,109,3,4.5,0,3,0.0,0.0
+Moderate Resources,Area-First,Bia East,0,0.0,0,0,0,0,0,110,3,4.050000000000001,0,3,0.0,0.0
+Moderate Resources,Area-First,Asokwa  Municipal,0,0.0,0,0,0,0,0,111,2,3.87,0,2,0.0,0.0
+Moderate Resources,Area-First,Kwadaso Municipal,0,0.0,0,0,0,0,0,112,2,3.33,0,2,0.0,0.0
+Moderate Resources,Area-First,Ga East,0,0.0,0,0,0,0,0,113,2,2.52,0,2,0.0,0.0
+Moderate Resources,Area-First,Ga Central Municipal,0,0.0,0,0,0,0,0,114,1,2.43,0,1,0.0,0.0
+Moderate Resources,Area-First,Oforikrom Municipal,0,0.0,0,0,0,0,0,115,2,2.34,0,2,0.0,0.0
+Moderate Resources,Area-First,Effia Kwesimintsim Municipal,0,0.0,0,0,0,0,0,116,2,2.25,0,2,0.0,0.0
+Moderate Resources,Area-First,Ejura-sekyedumase,0,0.0,0,0,0,0,0,117,1,1.62,0,1,0.0,0.0
+Moderate Resources,Area-First,Agona West Municipal,0,0.0,0,0,0,0,0,118,1,1.26,0,1,0.0,0.0
+Moderate Resources,Area-First,Assin Fosu,0,0.0,0,0,0,0,0,119,1,1.26,0,1,0.0,0.0
+Moderate Resources,Area-First,Akwapem North,0,0.0,0,0,0,0,0,120,1,1.17,0,1,0.0,0.0
+Moderate Resources,Area-First,Kumasi Metropolitan,0,0.0,0,0,0,0,0,121,1,1.17,0,1,0.0,0.0
+Moderate Resources,Area-First,Offinso North,0,0.0,0,0,0,0,0,122,1,1.17,0,1,0.0,0.0
+Moderate Resources,Area-First,Upper Manya,0,0.0,0,0,0,0,0,123,1,1.17,0,1,0.0,0.0
+Moderate Resources,Area-First,Dormaa West,0,0.0,0,0,0,0,0,124,1,1.08,0,1,0.0,0.0
+Moderate Resources,District-Balanced,Wassa Amenfi East,27,94.77,27,0,0,27000,102,1,763,2069.01,142,736,3.5386631716906947,4.580451520292313
+Moderate Resources,District-Balanced,Atiwa West,27,139.95000000000002,27,0,0,27000,115,2,374,1158.21,112,347,7.219251336898395,12.083300955785221
+Moderate Resources,District-Balanced,Ahafo Ano South East,27,238.41,27,0,0,27000,100,3,177,776.97,68,150,15.254237288135593,30.684582416309507
+Moderate Resources,District-Balanced,Aowin,27,128.34,27,0,0,27000,86,4,429,1136.97,91,402,6.293706293706294,11.28789677827911
+Moderate Resources,District-Balanced,Atwima Mponua,27,179.46,27,0,0,27000,100,5,273,773.1,135,246,9.89010989010989,23.21303841676368
+Moderate Resources,District-Balanced,Wassa Amenfi Central,27,147.96,27,0,0,27000,106,6,438,1044.18,135,411,6.164383561643835,14.169970694707809
+Moderate Resources,District-Balanced,Wassa Amenfi West,27,263.7,27,0,0,27000,65,7,308,929.97,56,281,8.766233766233766,28.355753411400364
+Moderate Resources,District-Balanced,Amansie South,27,158.85,27,0,0,27000,112,8,248,678.42,96,221,10.887096774193548,23.414698859113827
+Moderate Resources,District-Balanced,Kwaebibirem,27,104.58,27,0,0,27000,97,9,183,574.74,61,156,14.754098360655737,18.19605386783589
+Moderate Resources,District-Balanced,Upper Denkyira West,27,106.74,27,0,0,27000,108,10,270,634.59,86,243,10.0,16.820309176003402
+Moderate Resources,District-Balanced,Prestea/huni Valley,27,62.37,27,0,0,27000,78,11,282,691.29,55,255,9.574468085106384,9.022262726207526
+Moderate Resources,District-Balanced,Birim North,26,191.25,26,0,0,26000,66,12,89,372.06,36,63,29.213483146067414,51.40299951620706
+Moderate Resources,District-Balanced,Atiwa East,26,189.26999999999998,26,0,0,26000,95,13,136,474.75,34,110,19.11764705882353,39.86729857819905
+Moderate Resources,District-Balanced,Tarkwa Nsuaem,26,186.48,26,0,0,26000,74,14,196,564.12,35,170,13.26530612244898,33.05679642629228
+Moderate Resources,District-Balanced,Abuakwa South,26,217.26,26,0,0,26000,76,15,170,544.41,27,144,15.294117647058824,39.90742271449827
+Moderate Resources,District-Balanced,Bibiani-anhwiaso-bekwai Municipal,26,159.39,26,0,0,26000,74,16,143,444.06,31,117,18.181818181818183,35.89379813538711
+Moderate Resources,District-Balanced,Denkyembour,26,154.35,26,0,0,26000,92,17,92,315.0,29,66,28.26086956521739,49.0
+Moderate Resources,District-Balanced,Kwahu East,21,173.97,21,0,0,21000,44,18,102,363.33,21,81,20.588235294117645,47.882090661382215
+Moderate Resources,District-Balanced,Asene Akroso Manso,14,161.73,14,0,0,14000,39,19,30,211.59,14,16,46.666666666666664,76.43555933645257
+Moderate Resources,District-Balanced,Atwima Nwabiagya South,21,147.33,21,0,0,21000,70,20,56,216.81,21,35,37.5,67.95350767953508
+Moderate Resources,District-Balanced,Amansie Central,26,60.84,26,0,0,26000,99,21,294,631.8,45,268,8.843537414965986,9.629629629629632
+Moderate Resources,District-Balanced,Fanteakwa North,4,139.23,4,0,0,4000,8,22,34,229.77,4,30,11.76470588235294,60.59537798668233
+Moderate Resources,District-Balanced,Fanteakwa South,14,130.59,14,0,0,14000,34,23,86,314.01,14,72,16.27906976744186,41.5878475207796
+Moderate Resources,District-Balanced,Nzema East,26,71.82,26,0,0,26000,79,24,89,192.6,49,63,29.213483146067414,37.28971962616822
+Moderate Resources,District-Balanced,Adansi Akrofuom,26,65.25,26,0,0,26000,85,25,139,306.0,45,113,18.705035971223023,21.323529411764707
+Moderate Resources,District-Balanced,Bekwai Municipal,14,89.37,14,0,0,14000,34,26,155,375.93,14,141,9.032258064516128,23.773042853722767
+Moderate Resources,District-Balanced,Shama,4,87.47999999999999,4,0,0,4000,9,27,24,131.31,4,20,16.666666666666664,66.62097326936257
+Moderate Resources,District-Balanced,Obuasi Municipal,10,82.44,10,0,0,10000,21,28,47,150.48,10,37,21.27659574468085,54.78468899521531
+Moderate Resources,District-Balanced,Adansi North,13,80.82,13,0,0,13000,34,29,55,173.52,13,42,23.636363636363637,46.57676348547717
+Moderate Resources,District-Balanced,Amansie West,13,79.38,13,0,0,13000,35,30,192,432.0,13,179,6.770833333333333,18.375
+Moderate Resources,District-Balanced,Wassa East,20,77.49,20,0,0,20000,55,31,72,192.42,20,52,27.77777777777778,40.271281571562206
+Moderate Resources,District-Balanced,Ayensuano,7,73.71000000000001,7,0,0,7000,15,32,40,151.2,7,33,17.5,48.75000000000001
+Moderate Resources,District-Balanced,Juaben Municipal,6,64.89,6,0,0,6000,13,33,15,80.28,6,9,40.0,80.82959641255604
+Moderate Resources,District-Balanced,Kwahu West,7,62.91,7,0,0,7000,18,34,49,159.66,7,42,14.285714285714285,39.40248027057497
+Moderate Resources,District-Balanced,Bosome Freho,18,60.48,18,0,0,18000,49,35,75,177.39000000000001,18,57,24.0,34.09436834094368
+Moderate Resources,District-Balanced,Asante Akim South,13,59.4,13,0,0,13000,31,36,78,202.59,13,65,16.666666666666664,29.320302087960904
+Moderate Resources,District-Balanced,Akyem Mansa,19,58.95,19,0,0,19000,54,37,30,104.58,19,11,63.33333333333333,56.36833046471601
+Moderate Resources,District-Balanced,Ahafo Ano South West,15,56.61,15,0,0,15000,36,38,42,116.46000000000001,15,27,35.714285714285715,48.60896445131375
+Moderate Resources,District-Balanced,Asutifi North,7,55.71,7,0,0,7000,14,39,28,111.51,7,21,25.0,49.95964487489911
+Moderate Resources,District-Balanced,Ahanta West Municipal,7,54.81,7,0,0,7000,16,40,70,184.14000000000001,7,63,10.0,29.765395894428153
+Moderate Resources,District-Balanced,Upper Denkyira East Municipal,24,53.19,24,0,0,24000,78,41,71,147.33,24,47,33.80281690140845,36.102626756261444
+Moderate Resources,District-Balanced,Dormaa Municipal,3,51.75,3,0,0,3000,6,42,11,78.39,3,8,27.27272727272727,66.01607347876003
+Moderate Resources,District-Balanced,West Akim,4,50.76,4,0,0,4000,9,43,57,189.54,4,53,7.017543859649122,26.780626780626783
+Moderate Resources,District-Balanced,Asante Akim Central Municipal,9,50.31,9,0,0,9000,18,44,80,206.46,9,71,11.25,24.367916303400175
+Moderate Resources,District-Balanced,Birim Central Municipal,14,47.97,14,0,0,14000,45,45,19,62.730000000000004,14,5,73.68421052631578,76.47058823529412
+Moderate Resources,District-Balanced,Komenda-edina-eguafo-abirem Municipal,4,46.89,4,0,0,4000,9,46,56,152.73,4,52,7.142857142857142,30.701237477902183
+Moderate Resources,District-Balanced,Sekyere Central,3,45.269999999999996,3,0,0,3000,6,47,19,94.05,3,16,15.789473684210526,48.133971291866025
+Moderate Resources,District-Balanced,Twifo Atti-morkwa,17,44.19,17,0,0,17000,48,48,22,56.07,17,5,77.27272727272727,78.81219903691813
+Moderate Resources,District-Balanced,Sekyere South,2,39.33,2,0,0,2000,4,49,29,94.14,2,27,6.896551724137931,41.77820267686424
+Moderate Resources,District-Balanced,Assin North,21,38.52,21,0,0,21000,61,50,22,39.69,21,1,95.45454545454545,97.05215419501135
+Moderate Resources,District-Balanced,Adansi South,17,38.16,17,0,0,17000,51,51,25,60.75,17,8,68.0,62.81481481481481
+Moderate Resources,District-Balanced,Ajumako-enyan-essiam,5,37.17,5,0,0,5000,9,52,27,83.25,5,22,18.51851851851852,44.64864864864865
+Moderate Resources,District-Balanced,Gomoa Central,1,33.39,1,0,0,1000,2,53,3,35.730000000000004,1,2,33.33333333333333,93.45088161209067
+Moderate Resources,District-Balanced,Bodi,7,32.22,7,0,0,7000,16,54,39,103.41,7,32,17.94871794871795,31.157528285465624
+Moderate Resources,District-Balanced,Bosomtwe,3,30.96,3,0,0,3000,6,55,45,125.55,3,42,6.666666666666667,24.659498207885306
+Moderate Resources,District-Balanced,Ejisu Municipal,3,30.330000000000002,3,0,0,3000,7,56,60,158.22,3,57,5.0,19.169510807736064
+Moderate Resources,District-Balanced,Sefwi-wiawso,5,30.06,5,0,0,5000,13,57,24,78.75,5,19,20.833333333333336,38.171428571428564
+Moderate Resources,District-Balanced,Nsawam Adoagyiri,4,29.25,4,0,0,4000,9,58,16,52.83,4,12,25.0,55.36626916524702
+Moderate Resources,District-Balanced,Adansi Asokwa,8,27.990000000000002,8,0,0,8000,23,59,41,93.96,8,33,19.51219512195122,29.789272030651343
+Moderate Resources,District-Balanced,Obuasi East,7,25.02,7,0,0,7000,17,60,20,44.910000000000004,7,13,35.0,55.711422845691374
+Moderate Resources,District-Balanced,Sunyani Municipal,3,24.3,3,0,0,3000,7,61,7,32.13,3,4,42.857142857142854,75.63025210084034
+Moderate Resources,District-Balanced,Achiase,1,21.87,1,0,0,1000,2,62,8,40.230000000000004,1,7,12.5,54.36241610738255
+Moderate Resources,District-Balanced,Mpohor,3,20.79,3,0,0,3000,6,63,53,112.5,3,50,5.660377358490567,18.48
+Moderate Resources,District-Balanced,Ellembelle,4,20.34,4,0,0,4000,7,64,48,108.45,4,44,8.333333333333332,18.755186721991702
+Moderate Resources,District-Balanced,Asante Akim North,3,19.71,3,0,0,3000,6,65,32,83.52,3,29,9.375,23.599137931034488
+Moderate Resources,District-Balanced,Asutifi South,2,18.630000000000003,2,0,0,2000,5,66,20,49.95,2,18,10.0,37.2972972972973
+Moderate Resources,District-Balanced,Upper West Akim,3,18.63,3,0,0,3000,8,67,14,54.0,3,11,21.428571428571427,34.5
+Moderate Resources,District-Balanced,Birim South,7,18.18,7,0,0,7000,22,68,8,19.44,7,1,87.5,93.5185185185185
+Moderate Resources,District-Balanced,Juaboso,5,16.380000000000003,5,0,0,5000,11,69,49,114.57,5,44,10.204081632653061,14.296936370777694
+Moderate Resources,District-Balanced,Tano North Municipal,2,15.75,2,0,0,2000,4,70,14,40.14,2,12,14.285714285714285,39.237668161434975
+Moderate Resources,District-Balanced,Sefwi Akontombra,5,14.579999999999998,5,0,0,5000,12,71,28,66.51,5,23,17.857142857142858,21.921515561569684
+Moderate Resources,District-Balanced,Kwahu South,3,13.68,3,0,0,3000,5,72,42,105.66,3,39,7.142857142857142,12.947189097103918
+Moderate Resources,District-Balanced,Kwahu Afram Plains South,2,12.780000000000001,2,0,0,2000,4,73,11,30.96,2,9,18.181818181818183,41.27906976744186
+Moderate Resources,District-Balanced,Suaman,2,12.78,2,0,0,2000,5,74,21,64.26,2,19,9.523809523809524,19.88795518207283
+Moderate Resources,District-Balanced,Agona East,1,12.6,1,0,0,1000,2,75,3,19.71,1,2,33.33333333333333,63.926940639269404
+Moderate Resources,District-Balanced,Tano South Municipal,2,9.629999999999999,2,0,0,2000,4,76,15,40.32,2,13,13.333333333333334,23.88392857142857
+Moderate Resources,District-Balanced,Offinso Municipal,2,7.2,2,0,0,2000,4,77,18,36.45,2,16,11.11111111111111,19.753086419753085
+Moderate Resources,District-Balanced,Sekyere Afram Plains North,1,4.86,1,0,0,1000,1,78,6,23.490000000000002,1,5,16.666666666666664,20.689655172413794
+Moderate Resources,District-Balanced,Gomoa West,1,2.97,1,0,0,1000,2,79,15,39.69,1,14,6.666666666666667,7.482993197278913
+Moderate Resources,District-Balanced,Cape Coast Metropolitan,1,2.61,1,0,0,1000,1,80,1,2.61,1,0,100.0,100.0
+Moderate Resources,District-Balanced,Gomoa East,1,1.98,1,0,0,1000,2,81,18,28.98,1,17,5.555555555555555,6.832298136645963
+Moderate Resources,District-Balanced,Atwima Nwabiagya North,1,1.89,1,0,0,1000,3,82,7,13.41,1,6,14.285714285714285,14.093959731543624
+Moderate Resources,District-Balanced,Suhum Municipal,1,1.8,1,0,0,1000,2,83,7,14.94,1,6,14.285714285714285,12.048192771084338
+Moderate Resources,District-Balanced,Ga West Municipal,1,1.62,1,0,0,1000,2,84,1,1.62,1,0,100.0,100.0
+Moderate Resources,District-Balanced,Twifo Hemang Lower Denkyira,1,1.26,1,0,0,1000,3,85,4,4.95,1,3,25.0,25.454545454545453
+Moderate Resources,District-Balanced,Yilo Krobo,1,1.26,1,0,0,1000,2,86,2,2.7,1,1,50.0,46.666666666666664
+Moderate Resources,District-Balanced,Asunafo South,1,1.08,1,0,0,1000,2,87,10,15.93,1,9,10.0,6.779661016949152
+Moderate Resources,District-Balanced,Mampong Municipal,1,1.08,1,0,0,1000,2,88,3,4.86,1,2,33.33333333333333,22.22222222222222
+Moderate Resources,District-Balanced,Ahafo Ano North,0,0.0,0,0,0,0,0,89,11,24.75,0,11,0.0,0.0
+Moderate Resources,District-Balanced,New Juaben North Municipal,0,0.0,0,0,0,0,0,90,2,3.7800000000000002,0,2,0.0,0.0
+Moderate Resources,District-Balanced,Assin South,0,0.0,0,0,0,0,0,91,4,7.29,0,4,0.0,0.0
+Moderate Resources,District-Balanced,Sekyere Kumawu,0,0.0,0,0,0,0,0,92,23,55.53,0,23,0.0,0.0
+Moderate Resources,District-Balanced,Jomoro,0,0.0,0,0,0,0,0,93,31,51.03,0,31,0.0,0.0
+Moderate Resources,District-Balanced,Akwapem South,0,0.0,0,0,0,0,0,94,18,31.95,0,18,0.0,0.0
+Moderate Resources,District-Balanced,Afigya Kwabre South,0,0.0,0,0,0,0,0,95,14,26.82,0,14,0.0,0.0
+Moderate Resources,District-Balanced,Kwabre East,0,0.0,0,0,0,0,0,96,11,23.85,0,11,0.0,0.0
+Moderate Resources,District-Balanced,Atwima Kwanwoma,0,0.0,0,0,0,0,0,97,15,23.04,0,15,0.0,0.0
+Moderate Resources,District-Balanced,Asikuma-odoben-brakwa,0,0.0,0,0,0,0,0,98,6,20.97,0,6,0.0,0.0
+Moderate Resources,District-Balanced,Sekyere East,0,0.0,0,0,0,0,0,99,9,19.98,0,9,0.0,0.0
+Moderate Resources,District-Balanced,Asunafo North Municipal,0,0.0,0,0,0,0,0,100,10,18.99,0,10,0.0,0.0
+Moderate Resources,District-Balanced,Sekondi Takoradi Metropolis,0,0.0,0,0,0,0,0,101,7,13.860000000000001,0,7,0.0,0.0
+Moderate Resources,District-Balanced,Abuakwa North,0,0.0,0,0,0,0,0,102,4,10.44,0,4,0.0,0.0
+Moderate Resources,District-Balanced,Ga North Municipal,0,0.0,0,0,0,0,0,103,5,7.2,0,5,0.0,0.0
+Moderate Resources,District-Balanced,Ga South Municipal,0,0.0,0,0,0,0,0,104,4,7.2,0,4,0.0,0.0
+Moderate Resources,District-Balanced,Abura-asebu-kwamankese,0,0.0,0,0,0,0,0,105,5,6.57,0,5,0.0,0.0
+Moderate Resources,District-Balanced,Afigya Kwabre North,0,0.0,0,0,0,0,0,106,3,6.300000000000001,0,3,0.0,0.0
+Moderate Resources,District-Balanced,Bia West,0,0.0,0,0,0,0,0,107,3,4.5,0,3,0.0,0.0
+Moderate Resources,District-Balanced,Mfantseman Municipal,0,0.0,0,0,0,0,0,108,1,4.5,0,1,0.0,0.0
+Moderate Resources,District-Balanced,Okere,0,0.0,0,0,0,0,0,109,3,4.5,0,3,0.0,0.0
+Moderate Resources,District-Balanced,Bia East,0,0.0,0,0,0,0,0,110,3,4.050000000000001,0,3,0.0,0.0
+Moderate Resources,District-Balanced,Asokwa  Municipal,0,0.0,0,0,0,0,0,111,2,3.87,0,2,0.0,0.0
+Moderate Resources,District-Balanced,Kwadaso Municipal,0,0.0,0,0,0,0,0,112,2,3.33,0,2,0.0,0.0
+Moderate Resources,District-Balanced,Ga East,0,0.0,0,0,0,0,0,113,2,2.52,0,2,0.0,0.0
+Moderate Resources,District-Balanced,Ga Central Municipal,0,0.0,0,0,0,0,0,114,1,2.43,0,1,0.0,0.0
+Moderate Resources,District-Balanced,Oforikrom Municipal,0,0.0,0,0,0,0,0,115,2,2.34,0,2,0.0,0.0
+Moderate Resources,District-Balanced,Effia Kwesimintsim Municipal,0,0.0,0,0,0,0,0,116,2,2.25,0,2,0.0,0.0
+Moderate Resources,District-Balanced,Ejura-sekyedumase,0,0.0,0,0,0,0,0,117,1,1.62,0,1,0.0,0.0
+Moderate Resources,District-Balanced,Agona West Municipal,0,0.0,0,0,0,0,0,118,1,1.26,0,1,0.0,0.0
+Moderate Resources,District-Balanced,Assin Fosu,0,0.0,0,0,0,0,0,119,1,1.26,0,1,0.0,0.0
+Moderate Resources,District-Balanced,Akwapem North,0,0.0,0,0,0,0,0,120,1,1.17,0,1,0.0,0.0
+Moderate Resources,District-Balanced,Kumasi Metropolitan,0,0.0,0,0,0,0,0,121,1,1.17,0,1,0.0,0.0
+Moderate Resources,District-Balanced,Offinso North,0,0.0,0,0,0,0,0,122,1,1.17,0,1,0.0,0.0
+Moderate Resources,District-Balanced,Upper Manya,0,0.0,0,0,0,0,0,123,1,1.17,0,1,0.0,0.0
+Moderate Resources,District-Balanced,Dormaa West,0,0.0,0,0,0,0,0,124,1,1.08,0,1,0.0,0.0
+Expanded Resources,Risk-First,Wassa Amenfi East,224,911.43,142,82,0,224000,555,1,763,2069.01,142,539,29.357798165137616,44.0515028926878
+Expanded Resources,Risk-First,Atiwa West,125,586.44,112,13,0,125000,431,2,374,1158.21,112,249,33.42245989304813,50.633304841091
+Expanded Resources,Risk-First,Ahafo Ano South East,70,528.9300000000001,68,2,0,70000,212,3,177,776.97,68,107,39.548022598870055,68.07598748986447
+Expanded Resources,Risk-First,Aowin,109,511.83,91,18,0,109000,272,4,429,1136.97,91,320,25.407925407925408,45.01701891870498
+Expanded Resources,Risk-First,Atwima Mponua,145,492.03000000000003,135,10,0,145000,459,5,273,773.1,135,128,53.11355311355312,63.643771827706644
+Expanded Resources,Risk-First,Wassa Amenfi Central,182,540.09,135,47,0,182000,519,6,438,1044.18,135,256,41.55251141552511,51.72384071711774
+Expanded Resources,Risk-First,Wassa Amenfi West,92,498.33,56,36,0,92000,166,7,308,929.97,56,216,29.87012987012987,53.58559953546889
+Expanded Resources,Risk-First,Amansie South,127,422.28000000000003,96,31,0,127000,393,8,248,678.42,96,121,51.20967741935484,62.24462722207483
+Expanded Resources,Risk-First,Kwaebibirem,87,373.5,61,26,0,87000,217,9,183,574.74,61,96,47.540983606557376,64.98590667084247
+Expanded Resources,Risk-First,Upper Denkyira West,95,292.14,86,9,0,95000,303,10,270,634.59,86,175,35.18518518518518,46.03602325911218
+Expanded Resources,Risk-First,Prestea/huni Valley,108,360.81,55,53,0,108000,207,11,282,691.29,55,174,38.297872340425535,52.19372477541987
+Expanded Resources,Risk-First,Birim North,46,262.26,36,10,0,46000,100,12,89,372.06,36,43,51.68539325842697,70.48863086598935
+Expanded Resources,Risk-First,Atiwa East,47,274.23,34,13,0,47000,139,13,136,474.75,34,89,34.55882352941176,57.763033175355446
+Expanded Resources,Risk-First,Tarkwa Nsuaem,101,401.04,35,66,0,101000,177,14,196,564.12,35,95,51.53061224489795,71.09125717932355
+Expanded Resources,Risk-First,Abuakwa South,32,237.96,27,5,0,32000,85,15,170,544.41,27,138,18.823529411764707,43.709704083319565
+Expanded Resources,Risk-First,Bibiani-anhwiaso-bekwai Municipal,50,261.99,31,19,0,50000,109,16,143,444.06,31,93,34.96503496503497,58.99878394811512
+Expanded Resources,Risk-First,Denkyembour,36,204.12,29,7,0,36000,106,17,92,315.0,29,56,39.130434782608695,64.8
+Expanded Resources,Risk-First,Kwahu East,24,182.52,21,3,0,24000,48,18,102,363.33,21,78,23.52941176470588,50.23532325984642
+Expanded Resources,Risk-First,Asene Akroso Manso,14,161.73,14,0,0,14000,39,19,30,211.59,14,16,46.666666666666664,76.43555933645257
+Expanded Resources,Risk-First,Atwima Nwabiagya South,22,151.47,21,1,0,22000,72,20,56,216.81,21,34,39.285714285714285,69.86301369863014
+Expanded Resources,Risk-First,Amansie Central,82,246.15,45,37,0,82000,192,21,294,631.8,45,212,27.89115646258503,38.960113960113965
+Expanded Resources,Risk-First,Fanteakwa North,5,141.39,4,1,0,5000,10,22,34,229.77,4,29,14.705882352941178,61.53544849197022
+Expanded Resources,Risk-First,Fanteakwa South,34,200.97,14,20,0,34000,55,23,86,314.01,14,52,39.53488372093023,64.00114646030381
+Expanded Resources,Risk-First,Nzema East,53,131.49,49,4,0,53000,143,24,89,192.6,49,36,59.55056179775281,68.27102803738319
+Expanded Resources,Risk-First,Adansi Akrofuom,46,112.5,45,1,0,46000,133,25,139,306.0,45,93,33.093525179856115,36.76470588235294
+Expanded Resources,Risk-First,Bekwai Municipal,14,89.37,14,0,0,14000,34,26,155,375.93,14,141,9.032258064516128,23.773042853722767
+Expanded Resources,Risk-First,Shama,4,87.47999999999999,4,0,0,4000,9,27,24,131.31,4,20,16.666666666666664,66.62097326936257
+Expanded Resources,Risk-First,Obuasi Municipal,18,98.91,10,8,0,18000,29,28,47,150.48,10,29,38.297872340425535,65.72966507177034
+Expanded Resources,Risk-First,Adansi North,13,80.82,13,0,0,13000,34,29,55,173.52,13,42,23.636363636363637,46.57676348547717
+Expanded Resources,Risk-First,Amansie West,33,133.65,13,20,0,33000,55,30,192,432.0,13,159,17.1875,30.9375
+Expanded Resources,Risk-First,Wassa East,24,86.04,20,4,0,24000,64,31,72,192.42,20,48,33.33333333333333,44.71468662301217
+Expanded Resources,Risk-First,Ayensuano,11,88.56,7,4,0,11000,20,32,40,151.2,7,29,27.500000000000004,58.57142857142858
+Expanded Resources,Risk-First,Juaben Municipal,6,64.89,6,0,0,6000,13,33,15,80.28,6,9,40.0,80.82959641255604
+Expanded Resources,Risk-First,Kwahu West,29,122.4,7,22,0,29000,41,34,49,159.66,7,20,59.183673469387756,76.66290868094701
+Expanded Resources,Risk-First,Bosome Freho,19,62.82,18,1,0,19000,51,35,75,177.39000000000001,18,56,25.333333333333336,35.41349568746829
+Expanded Resources,Risk-First,Asante Akim South,16,66.06,13,3,0,16000,36,36,78,202.59,13,62,20.51282051282051,32.60772989782319
+Expanded Resources,Risk-First,Akyem Mansa,21,63.81,19,2,0,21000,58,37,30,104.58,19,9,70.0,61.01549053356282
+Expanded Resources,Risk-First,Ahafo Ano South West,16,58.5,15,1,0,16000,38,38,42,116.46000000000001,15,26,38.095238095238095,50.23183925811438
+Expanded Resources,Risk-First,Asutifi North,15,70.47,7,8,0,15000,22,39,28,111.51,7,13,53.57142857142857,63.19612590799031
+Expanded Resources,Risk-First,Ahanta West Municipal,8,57.33,7,1,0,8000,17,40,70,184.14000000000001,7,62,11.428571428571429,31.13391984359726
+Expanded Resources,Risk-First,Upper Denkyira East Municipal,24,53.19,24,0,0,24000,78,41,71,147.33,24,47,33.80281690140845,36.102626756261444
+Expanded Resources,Risk-First,Dormaa Municipal,7,72.81,3,4,0,7000,12,42,11,78.39,3,4,63.63636363636363,92.8817451205511
+Expanded Resources,Risk-First,West Akim,6,54.54,4,2,0,6000,11,43,57,189.54,4,51,10.526315789473683,28.774928774928775
+Expanded Resources,Risk-First,Asante Akim Central Municipal,29,93.42,9,20,0,29000,39,44,80,206.46,9,51,36.25,45.248474280732346
+Expanded Resources,Risk-First,Birim Central Municipal,14,47.97,14,0,0,14000,45,45,19,62.730000000000004,14,5,73.68421052631578,76.47058823529412
+Expanded Resources,Risk-First,Komenda-edina-eguafo-abirem Municipal,4,46.89,4,0,0,4000,9,46,56,152.73,4,52,7.142857142857142,30.701237477902183
+Expanded Resources,Risk-First,Sekyere Central,3,45.269999999999996,3,0,0,3000,6,47,19,94.05,3,16,15.789473684210526,48.133971291866025
+Expanded Resources,Risk-First,Twifo Atti-morkwa,17,44.19,17,0,0,17000,48,48,22,56.07,17,5,77.27272727272727,78.81219903691813
+Expanded Resources,Risk-First,Sekyere South,2,39.33,2,0,0,2000,4,49,29,94.14,2,27,6.896551724137931,41.77820267686424
+Expanded Resources,Risk-First,Assin North,21,38.52,21,0,0,21000,61,50,22,39.69,21,1,95.45454545454545,97.05215419501135
+Expanded Resources,Risk-First,Adansi South,17,38.16,17,0,0,17000,51,51,25,60.75,17,8,68.0,62.81481481481481
+Expanded Resources,Risk-First,Ajumako-enyan-essiam,6,40.230000000000004,5,1,0,6000,11,52,27,83.25,5,21,22.22222222222222,48.32432432432433
+Expanded Resources,Risk-First,Gomoa Central,1,33.39,1,0,0,1000,2,53,3,35.730000000000004,1,2,33.33333333333333,93.45088161209067
+Expanded Resources,Risk-First,Bodi,9,42.57,7,2,0,9000,19,54,39,103.41,7,30,23.076923076923077,41.166231505657095
+Expanded Resources,Risk-First,Bosomtwe,3,30.96,3,0,0,3000,6,55,45,125.55,3,42,6.666666666666667,24.659498207885306
+Expanded Resources,Risk-First,Ejisu Municipal,4,33.84,3,1,0,4000,8,56,60,158.22,3,56,6.666666666666667,21.38794084186576
+Expanded Resources,Risk-First,Sefwi-wiawso,7,42.75,5,2,0,7000,16,57,24,78.75,5,17,29.166666666666668,54.285714285714285
+Expanded Resources,Risk-First,Nsawam Adoagyiri,4,29.25,4,0,0,4000,9,58,16,52.83,4,12,25.0,55.36626916524702
+Expanded Resources,Risk-First,Adansi Asokwa,8,27.990000000000002,8,0,0,8000,23,59,41,93.96,8,33,19.51219512195122,29.789272030651343
+Expanded Resources,Risk-First,Obuasi East,7,25.02,7,0,0,7000,17,60,20,44.910000000000004,7,13,35.0,55.711422845691374
+Expanded Resources,Risk-First,Sunyani Municipal,3,24.3,3,0,0,3000,7,61,7,32.13,3,4,42.857142857142854,75.63025210084034
+Expanded Resources,Risk-First,Achiase,1,21.87,1,0,0,1000,2,62,8,40.230000000000004,1,7,12.5,54.36241610738255
+Expanded Resources,Risk-First,Mpohor,15,43.83,3,12,0,15000,18,63,53,112.5,3,38,28.30188679245283,38.96
+Expanded Resources,Risk-First,Ellembelle,16,44.1,4,12,0,16000,20,64,48,108.45,4,32,33.33333333333333,40.66390041493776
+Expanded Resources,Risk-First,Asante Akim North,3,19.71,3,0,0,3000,6,65,32,83.52,3,29,9.375,23.599137931034488
+Expanded Resources,Risk-First,Asutifi South,6,24.57,2,4,0,6000,9,66,20,49.95,2,14,30.0,49.189189189189186
+Expanded Resources,Risk-First,Upper West Akim,4,23.31,3,1,0,4000,10,67,14,54.0,3,10,28.57142857142857,43.166666666666664
+Expanded Resources,Risk-First,Birim South,7,18.18,7,0,0,7000,22,68,8,19.44,7,1,87.5,93.5185185185185
+Expanded Resources,Risk-First,Juaboso,5,16.380000000000003,5,0,0,5000,11,69,49,114.57,5,44,10.204081632653061,14.296936370777694
+Expanded Resources,Risk-First,Tano North Municipal,5,22.14,2,3,0,5000,7,70,14,40.14,2,9,35.714285714285715,55.15695067264574
+Expanded Resources,Risk-First,Sefwi Akontombra,7,20.52,5,2,0,7000,16,71,28,66.51,5,21,25.0,30.85250338294993
+Expanded Resources,Risk-First,Kwahu South,3,13.68,3,0,0,3000,5,72,42,105.66,3,39,7.142857142857142,12.947189097103918
+Expanded Resources,Risk-First,Kwahu Afram Plains South,2,12.780000000000001,2,0,0,2000,4,73,11,30.96,2,9,18.181818181818183,41.27906976744186
+Expanded Resources,Risk-First,Suaman,6,31.68,2,4,0,6000,11,74,21,64.26,2,15,28.57142857142857,49.29971988795518
+Expanded Resources,Risk-First,Agona East,1,12.6,1,0,0,1000,2,75,3,19.71,1,2,33.33333333333333,63.926940639269404
+Expanded Resources,Risk-First,Tano South Municipal,2,9.629999999999999,2,0,0,2000,4,76,15,40.32,2,13,13.333333333333334,23.88392857142857
+Expanded Resources,Risk-First,Offinso Municipal,2,7.2,2,0,0,2000,4,77,18,36.45,2,16,11.11111111111111,19.753086419753085
+Expanded Resources,Risk-First,Sekyere Afram Plains North,2,18.0,1,1,0,2000,4,78,6,23.490000000000002,1,4,33.33333333333333,76.62835249042145
+Expanded Resources,Risk-First,Gomoa West,1,2.97,1,0,0,1000,2,79,15,39.69,1,14,6.666666666666667,7.482993197278913
+Expanded Resources,Risk-First,Cape Coast Metropolitan,1,2.61,1,0,0,1000,1,80,1,2.61,1,0,100.0,100.0
+Expanded Resources,Risk-First,Gomoa East,2,3.6,1,1,0,2000,4,81,18,28.98,1,16,11.11111111111111,12.422360248447205
+Expanded Resources,Risk-First,Atwima Nwabiagya North,1,1.89,1,0,0,1000,3,82,7,13.41,1,6,14.285714285714285,14.093959731543624
+Expanded Resources,Risk-First,Suhum Municipal,1,1.8,1,0,0,1000,2,83,7,14.94,1,6,14.285714285714285,12.048192771084338
+Expanded Resources,Risk-First,Ga West Municipal,1,1.62,1,0,0,1000,2,84,1,1.62,1,0,100.0,100.0
+Expanded Resources,Risk-First,Twifo Hemang Lower Denkyira,1,1.26,1,0,0,1000,3,85,4,4.95,1,3,25.0,25.454545454545453
+Expanded Resources,Risk-First,Yilo Krobo,1,1.26,1,0,0,1000,2,86,2,2.7,1,1,50.0,46.666666666666664
+Expanded Resources,Risk-First,Asunafo South,1,1.08,1,0,0,1000,2,87,10,15.93,1,9,10.0,6.779661016949152
+Expanded Resources,Risk-First,Mampong Municipal,1,1.08,1,0,0,1000,2,88,3,4.86,1,2,33.33333333333333,22.22222222222222
+Expanded Resources,Risk-First,Ahafo Ano North,2,3.1500000000000004,0,2,0,2000,2,89,11,24.75,0,9,18.181818181818183,12.727272727272728
+Expanded Resources,Risk-First,New Juaben North Municipal,1,2.52,0,1,0,1000,2,90,2,3.7800000000000002,0,1,50.0,66.66666666666666
+Expanded Resources,Risk-First,Assin South,0,0.0,0,0,0,0,0,91,4,7.29,0,4,0.0,0.0
+Expanded Resources,Risk-First,Sekyere Kumawu,0,0.0,0,0,0,0,0,92,23,55.53,0,23,0.0,0.0
+Expanded Resources,Risk-First,Jomoro,0,0.0,0,0,0,0,0,93,31,51.03,0,31,0.0,0.0
+Expanded Resources,Risk-First,Akwapem South,0,0.0,0,0,0,0,0,94,18,31.95,0,18,0.0,0.0
+Expanded Resources,Risk-First,Afigya Kwabre South,0,0.0,0,0,0,0,0,95,14,26.82,0,14,0.0,0.0
+Expanded Resources,Risk-First,Kwabre East,0,0.0,0,0,0,0,0,96,11,23.85,0,11,0.0,0.0
+Expanded Resources,Risk-First,Atwima Kwanwoma,0,0.0,0,0,0,0,0,97,15,23.04,0,15,0.0,0.0
+Expanded Resources,Risk-First,Asikuma-odoben-brakwa,0,0.0,0,0,0,0,0,98,6,20.97,0,6,0.0,0.0
+Expanded Resources,Risk-First,Sekyere East,0,0.0,0,0,0,0,0,99,9,19.98,0,9,0.0,0.0
+Expanded Resources,Risk-First,Asunafo North Municipal,0,0.0,0,0,0,0,0,100,10,18.99,0,10,0.0,0.0
+Expanded Resources,Risk-First,Sekondi Takoradi Metropolis,0,0.0,0,0,0,0,0,101,7,13.860000000000001,0,7,0.0,0.0
+Expanded Resources,Risk-First,Abuakwa North,0,0.0,0,0,0,0,0,102,4,10.44,0,4,0.0,0.0
+Expanded Resources,Risk-First,Ga North Municipal,0,0.0,0,0,0,0,0,103,5,7.2,0,5,0.0,0.0
+Expanded Resources,Risk-First,Ga South Municipal,0,0.0,0,0,0,0,0,104,4,7.2,0,4,0.0,0.0
+Expanded Resources,Risk-First,Abura-asebu-kwamankese,0,0.0,0,0,0,0,0,105,5,6.57,0,5,0.0,0.0
+Expanded Resources,Risk-First,Afigya Kwabre North,0,0.0,0,0,0,0,0,106,3,6.300000000000001,0,3,0.0,0.0
+Expanded Resources,Risk-First,Bia West,0,0.0,0,0,0,0,0,107,3,4.5,0,3,0.0,0.0
+Expanded Resources,Risk-First,Mfantseman Municipal,0,0.0,0,0,0,0,0,108,1,4.5,0,1,0.0,0.0
+Expanded Resources,Risk-First,Okere,0,0.0,0,0,0,0,0,109,3,4.5,0,3,0.0,0.0
+Expanded Resources,Risk-First,Bia East,0,0.0,0,0,0,0,0,110,3,4.050000000000001,0,3,0.0,0.0
+Expanded Resources,Risk-First,Asokwa  Municipal,0,0.0,0,0,0,0,0,111,2,3.87,0,2,0.0,0.0
+Expanded Resources,Risk-First,Kwadaso Municipal,0,0.0,0,0,0,0,0,112,2,3.33,0,2,0.0,0.0
+Expanded Resources,Risk-First,Ga East,0,0.0,0,0,0,0,0,113,2,2.52,0,2,0.0,0.0
+Expanded Resources,Risk-First,Ga Central Municipal,0,0.0,0,0,0,0,0,114,1,2.43,0,1,0.0,0.0
+Expanded Resources,Risk-First,Oforikrom Municipal,0,0.0,0,0,0,0,0,115,2,2.34,0,2,0.0,0.0
+Expanded Resources,Risk-First,Effia Kwesimintsim Municipal,0,0.0,0,0,0,0,0,116,2,2.25,0,2,0.0,0.0
+Expanded Resources,Risk-First,Ejura-sekyedumase,0,0.0,0,0,0,0,0,117,1,1.62,0,1,0.0,0.0
+Expanded Resources,Risk-First,Agona West Municipal,0,0.0,0,0,0,0,0,118,1,1.26,0,1,0.0,0.0
+Expanded Resources,Risk-First,Assin Fosu,0,0.0,0,0,0,0,0,119,1,1.26,0,1,0.0,0.0
+Expanded Resources,Risk-First,Akwapem North,0,0.0,0,0,0,0,0,120,1,1.17,0,1,0.0,0.0
+Expanded Resources,Risk-First,Kumasi Metropolitan,0,0.0,0,0,0,0,0,121,1,1.17,0,1,0.0,0.0
+Expanded Resources,Risk-First,Offinso North,0,0.0,0,0,0,0,0,122,1,1.17,0,1,0.0,0.0
+Expanded Resources,Risk-First,Upper Manya,0,0.0,0,0,0,0,0,123,1,1.17,0,1,0.0,0.0
+Expanded Resources,Risk-First,Dormaa West,0,0.0,0,0,0,0,0,124,1,1.08,0,1,0.0,0.0
+Expanded Resources,Area-First,Wassa Amenfi East,212,897.48,142,70,0,212000,540,1,763,2069.01,142,551,27.78505897771953,43.377267388751136
+Expanded Resources,Area-First,Atiwa West,128,591.48,112,16,0,128000,437,2,374,1158.21,112,246,34.22459893048128,51.0684590877302
+Expanded Resources,Area-First,Ahafo Ano South East,72,531.8100000000001,68,4,0,72000,215,3,177,776.97,68,105,40.67796610169492,68.4466581721302
+Expanded Resources,Area-First,Aowin,105,507.24,91,14,0,105000,267,4,429,1136.97,91,324,24.475524475524477,44.61331433547059
+Expanded Resources,Area-First,Atwima Mponua,152,504.09000000000003,135,17,0,152000,467,5,273,773.1,135,121,55.67765567765568,65.20372526193248
+Expanded Resources,Area-First,Wassa Amenfi Central,184,543.87,135,49,0,184000,529,6,438,1044.18,135,254,42.00913242009132,52.08584726771246
+Expanded Resources,Area-First,Wassa Amenfi West,90,498.06,56,34,0,90000,164,7,308,929.97,56,218,29.22077922077922,53.5565663408497
+Expanded Resources,Area-First,Amansie South,123,418.23,96,27,0,123000,387,8,248,678.42,96,125,49.596774193548384,61.647651897054935
+Expanded Resources,Area-First,Kwaebibirem,91,380.25,61,30,0,91000,221,9,183,574.74,61,92,49.72677595628415,66.16035076730348
+Expanded Resources,Area-First,Upper Denkyira West,92,289.17,86,6,0,92000,300,10,270,634.59,86,178,34.074074074074076,45.568004538363354
+Expanded Resources,Area-First,Prestea/huni Valley,104,359.01,55,49,0,104000,202,11,282,691.29,55,178,36.87943262411347,51.93334201275876
+Expanded Resources,Area-First,Birim North,43,259.2,36,7,0,43000,96,12,89,372.06,36,46,48.31460674157304,69.66618287373004
+Expanded Resources,Area-First,Atiwa East,52,282.6,34,18,0,52000,144,13,136,474.75,34,84,38.23529411764706,59.526066350710906
+Expanded Resources,Area-First,Tarkwa Nsuaem,97,398.7,35,62,0,97000,169,14,196,564.12,35,99,49.48979591836735,70.67645181876196
+Expanded Resources,Area-First,Abuakwa South,35,242.73,27,8,0,35000,88,15,170,544.41,27,135,20.588235294117645,44.585881963960986
+Expanded Resources,Area-First,Bibiani-anhwiaso-bekwai Municipal,56,273.78,31,25,0,56000,115,16,143,444.06,31,87,39.16083916083916,61.65383056343736
+Expanded Resources,Area-First,Denkyembour,36,204.12,29,7,0,36000,106,17,92,315.0,29,56,39.130434782608695,64.8
+Expanded Resources,Area-First,Kwahu East,22,180.27,21,1,0,22000,46,18,102,363.33,21,80,21.568627450980394,49.61605152340848
+Expanded Resources,Area-First,Asene Akroso Manso,14,161.73,14,0,0,14000,39,19,30,211.59,14,16,46.666666666666664,76.43555933645257
+Expanded Resources,Area-First,Atwima Nwabiagya South,22,151.47,21,1,0,22000,72,20,56,216.81,21,34,39.285714285714285,69.86301369863014
+Expanded Resources,Area-First,Amansie Central,87,254.61,45,42,0,87000,197,21,294,631.8,45,207,29.591836734693878,40.29914529914531
+Expanded Resources,Area-First,Fanteakwa North,5,141.39,4,1,0,5000,10,22,34,229.77,4,29,14.705882352941178,61.53544849197022
+Expanded Resources,Area-First,Fanteakwa South,39,208.53,14,25,0,39000,60,23,86,314.01,14,47,45.348837209302324,66.40871309830897
+Expanded Resources,Area-First,Nzema East,54,133.47,49,5,0,54000,144,24,89,192.6,49,35,60.67415730337079,69.29906542056075
+Expanded Resources,Area-First,Adansi Akrofuom,47,114.12,45,2,0,47000,134,25,139,306.0,45,92,33.81294964028777,37.294117647058826
+Expanded Resources,Area-First,Bekwai Municipal,14,89.37,14,0,0,14000,34,26,155,375.93,14,141,9.032258064516128,23.773042853722767
+Expanded Resources,Area-First,Shama,4,87.47999999999999,4,0,0,4000,9,27,24,131.31,4,20,16.666666666666664,66.62097326936257
+Expanded Resources,Area-First,Obuasi Municipal,17,97.64999999999999,10,7,0,17000,28,28,47,150.48,10,30,36.17021276595745,64.89234449760765
+Expanded Resources,Area-First,Adansi North,13,80.82,13,0,0,13000,34,29,55,173.52,13,42,23.636363636363637,46.57676348547717
+Expanded Resources,Area-First,Amansie West,36,138.69,13,23,0,36000,58,30,192,432.0,13,156,18.75,32.104166666666664
+Expanded Resources,Area-First,Wassa East,24,86.04,20,4,0,24000,64,31,72,192.42,20,48,33.33333333333333,44.71468662301217
+Expanded Resources,Area-First,Ayensuano,13,92.16,7,6,0,13000,23,32,40,151.2,7,27,32.5,60.952380952380956
+Expanded Resources,Area-First,Juaben Municipal,6,64.89,6,0,0,6000,13,33,15,80.28,6,9,40.0,80.82959641255604
+Expanded Resources,Area-First,Kwahu West,28,121.68,7,21,0,28000,41,34,49,159.66,7,21,57.14285714285714,76.2119503945885
+Expanded Resources,Area-First,Bosome Freho,20,64.71,18,2,0,20000,53,35,75,177.39000000000001,18,55,26.666666666666668,36.478944698122774
+Expanded Resources,Area-First,Asante Akim South,16,66.06,13,3,0,16000,36,36,78,202.59,13,62,20.51282051282051,32.60772989782319
+Expanded Resources,Area-First,Akyem Mansa,21,63.81,19,2,0,21000,58,37,30,104.58,19,9,70.0,61.01549053356282
+Expanded Resources,Area-First,Ahafo Ano South West,16,58.5,15,1,0,16000,38,38,42,116.46000000000001,15,26,38.095238095238095,50.23183925811438
+Expanded Resources,Area-First,Asutifi North,14,69.21,7,7,0,14000,21,39,28,111.51,7,14,50.0,62.06618240516545
+Expanded Resources,Area-First,Ahanta West Municipal,8,57.33,7,1,0,8000,17,40,70,184.14000000000001,7,62,11.428571428571429,31.13391984359726
+Expanded Resources,Area-First,Upper Denkyira East Municipal,25,55.08,24,1,0,25000,79,41,71,147.33,24,46,35.2112676056338,37.38546120952962
+Expanded Resources,Area-First,Dormaa Municipal,7,72.81,3,4,0,7000,12,42,11,78.39,3,4,63.63636363636363,92.8817451205511
+Expanded Resources,Area-First,West Akim,6,54.54,4,2,0,6000,11,43,57,189.54,4,51,10.526315789473683,28.774928774928775
+Expanded Resources,Area-First,Asante Akim Central Municipal,24,87.84,9,15,0,24000,33,44,80,206.46,9,56,30.0,42.545771578029644
+Expanded Resources,Area-First,Birim Central Municipal,14,47.97,14,0,0,14000,45,45,19,62.730000000000004,14,5,73.68421052631578,76.47058823529412
+Expanded Resources,Area-First,Komenda-edina-eguafo-abirem Municipal,4,46.89,4,0,0,4000,9,46,56,152.73,4,52,7.142857142857142,30.701237477902183
+Expanded Resources,Area-First,Sekyere Central,3,45.269999999999996,3,0,0,3000,6,47,19,94.05,3,16,15.789473684210526,48.133971291866025
+Expanded Resources,Area-First,Twifo Atti-morkwa,17,44.19,17,0,0,17000,48,48,22,56.07,17,5,77.27272727272727,78.81219903691813
+Expanded Resources,Area-First,Sekyere South,3,40.769999999999996,2,1,0,3000,5,49,29,94.14,2,26,10.344827586206897,43.30783938814531
+Expanded Resources,Area-First,Assin North,21,38.52,21,0,0,21000,61,50,22,39.69,21,1,95.45454545454545,97.05215419501135
+Expanded Resources,Area-First,Adansi South,17,38.16,17,0,0,17000,51,51,25,60.75,17,8,68.0,62.81481481481481
+Expanded Resources,Area-First,Ajumako-enyan-essiam,6,40.230000000000004,5,1,0,6000,11,52,27,83.25,5,21,22.22222222222222,48.32432432432433
+Expanded Resources,Area-First,Gomoa Central,1,33.39,1,0,0,1000,2,53,3,35.730000000000004,1,2,33.33333333333333,93.45088161209067
+Expanded Resources,Area-First,Bodi,9,42.57,7,2,0,9000,19,54,39,103.41,7,30,23.076923076923077,41.166231505657095
+Expanded Resources,Area-First,Bosomtwe,3,30.96,3,0,0,3000,6,55,45,125.55,3,42,6.666666666666667,24.659498207885306
+Expanded Resources,Area-First,Ejisu Municipal,5,35.28,3,2,0,5000,10,56,60,158.22,3,55,8.333333333333332,22.29806598407281
+Expanded Resources,Area-First,Sefwi-wiawso,7,42.75,5,2,0,7000,16,57,24,78.75,5,17,29.166666666666668,54.285714285714285
+Expanded Resources,Area-First,Nsawam Adoagyiri,4,29.25,4,0,0,4000,9,58,16,52.83,4,12,25.0,55.36626916524702
+Expanded Resources,Area-First,Adansi Asokwa,8,27.99,8,0,0,8000,23,59,41,93.96,8,33,19.51219512195122,29.789272030651343
+Expanded Resources,Area-First,Obuasi East,7,25.02,7,0,0,7000,17,60,20,44.910000000000004,7,13,35.0,55.711422845691374
+Expanded Resources,Area-First,Sunyani Municipal,3,24.3,3,0,0,3000,7,61,7,32.13,3,4,42.857142857142854,75.63025210084034
+Expanded Resources,Area-First,Achiase,1,21.87,1,0,0,1000,2,62,8,40.230000000000004,1,7,12.5,54.36241610738255
+Expanded Resources,Area-First,Mpohor,11,38.97,3,8,0,11000,14,63,53,112.5,3,42,20.754716981132077,34.64
+Expanded Resources,Area-First,Ellembelle,15,42.84,4,11,0,15000,19,64,48,108.45,4,33,31.25,39.50207468879668
+Expanded Resources,Area-First,Asante Akim North,4,21.6,3,1,0,4000,8,65,32,83.52,3,28,12.5,25.862068965517242
+Expanded Resources,Area-First,Asutifi South,3,20.7,2,1,0,3000,6,66,20,49.95,2,17,15.0,41.44144144144144
+Expanded Resources,Area-First,Upper West Akim,4,23.31,3,1,0,4000,10,67,14,54.0,3,10,28.57142857142857,43.166666666666664
+Expanded Resources,Area-First,Birim South,7,18.18,7,0,0,7000,22,68,8,19.44,7,1,87.5,93.5185185185185
+Expanded Resources,Area-First,Juaboso,5,16.380000000000003,5,0,0,5000,11,69,49,114.57,5,44,10.204081632653061,14.296936370777694
+Expanded Resources,Area-First,Tano North Municipal,4,20.88,2,2,0,4000,6,70,14,40.14,2,10,28.57142857142857,52.01793721973094
+Expanded Resources,Area-First,Sefwi Akontombra,8,22.05,5,3,0,8000,19,71,28,66.51,5,20,28.57142857142857,33.15290933694181
+Expanded Resources,Area-First,Kwahu South,3,13.680000000000001,3,0,0,3000,5,72,42,105.66,3,39,7.142857142857142,12.94718909710392
+Expanded Resources,Area-First,Kwahu Afram Plains South,2,12.780000000000001,2,0,0,2000,4,73,11,30.96,2,9,18.181818181818183,41.27906976744186
+Expanded Resources,Area-First,Suaman,6,31.68,2,4,0,6000,11,74,21,64.26,2,15,28.57142857142857,49.29971988795518
+Expanded Resources,Area-First,Agona East,1,12.6,1,0,0,1000,2,75,3,19.71,1,2,33.33333333333333,63.926940639269404
+Expanded Resources,Area-First,Tano South Municipal,2,9.629999999999999,2,0,0,2000,4,76,15,40.32,2,13,13.333333333333334,23.88392857142857
+Expanded Resources,Area-First,Offinso Municipal,2,7.2,2,0,0,2000,4,77,18,36.45,2,16,11.11111111111111,19.753086419753085
+Expanded Resources,Area-First,Sekyere Afram Plains North,2,18.0,1,1,0,2000,4,78,6,23.490000000000002,1,4,33.33333333333333,76.62835249042145
+Expanded Resources,Area-First,Gomoa West,1,2.97,1,0,0,1000,2,79,15,39.69,1,14,6.666666666666667,7.482993197278913
+Expanded Resources,Area-First,Cape Coast Metropolitan,1,2.61,1,0,0,1000,1,80,1,2.61,1,0,100.0,100.0
+Expanded Resources,Area-First,Gomoa East,2,3.6,1,1,0,2000,4,81,18,28.98,1,16,11.11111111111111,12.422360248447205
+Expanded Resources,Area-First,Atwima Nwabiagya North,1,1.89,1,0,0,1000,3,82,7,13.41,1,6,14.285714285714285,14.093959731543624
+Expanded Resources,Area-First,Suhum Municipal,1,1.8,1,0,0,1000,2,83,7,14.94,1,6,14.285714285714285,12.048192771084338
+Expanded Resources,Area-First,Ga West Municipal,1,1.62,1,0,0,1000,2,84,1,1.62,1,0,100.0,100.0
+Expanded Resources,Area-First,Twifo Hemang Lower Denkyira,1,1.26,1,0,0,1000,3,85,4,4.95,1,3,25.0,25.454545454545453
+Expanded Resources,Area-First,Yilo Krobo,1,1.26,1,0,0,1000,2,86,2,2.7,1,1,50.0,46.666666666666664
+Expanded Resources,Area-First,Asunafo South,1,1.08,1,0,0,1000,2,87,10,15.93,1,9,10.0,6.779661016949152
+Expanded Resources,Area-First,Mampong Municipal,1,1.08,1,0,0,1000,2,88,3,4.86,1,2,33.33333333333333,22.22222222222222
+Expanded Resources,Area-First,Ahafo Ano North,2,3.1500000000000004,0,2,0,2000,2,89,11,24.75,0,9,18.181818181818183,12.727272727272728
+Expanded Resources,Area-First,New Juaben North Municipal,1,2.52,0,1,0,1000,2,90,2,3.7800000000000002,0,1,50.0,66.66666666666666
+Expanded Resources,Area-First,Assin South,0,0.0,0,0,0,0,0,91,4,7.29,0,4,0.0,0.0
+Expanded Resources,Area-First,Sekyere Kumawu,0,0.0,0,0,0,0,0,92,23,55.53,0,23,0.0,0.0
+Expanded Resources,Area-First,Jomoro,0,0.0,0,0,0,0,0,93,31,51.03,0,31,0.0,0.0
+Expanded Resources,Area-First,Akwapem South,0,0.0,0,0,0,0,0,94,18,31.95,0,18,0.0,0.0
+Expanded Resources,Area-First,Afigya Kwabre South,0,0.0,0,0,0,0,0,95,14,26.82,0,14,0.0,0.0
+Expanded Resources,Area-First,Kwabre East,0,0.0,0,0,0,0,0,96,11,23.85,0,11,0.0,0.0
+Expanded Resources,Area-First,Atwima Kwanwoma,0,0.0,0,0,0,0,0,97,15,23.04,0,15,0.0,0.0
+Expanded Resources,Area-First,Asikuma-odoben-brakwa,0,0.0,0,0,0,0,0,98,6,20.97,0,6,0.0,0.0
+Expanded Resources,Area-First,Sekyere East,0,0.0,0,0,0,0,0,99,9,19.98,0,9,0.0,0.0
+Expanded Resources,Area-First,Asunafo North Municipal,0,0.0,0,0,0,0,0,100,10,18.99,0,10,0.0,0.0
+Expanded Resources,Area-First,Sekondi Takoradi Metropolis,0,0.0,0,0,0,0,0,101,7,13.860000000000001,0,7,0.0,0.0
+Expanded Resources,Area-First,Abuakwa North,0,0.0,0,0,0,0,0,102,4,10.44,0,4,0.0,0.0
+Expanded Resources,Area-First,Ga North Municipal,0,0.0,0,0,0,0,0,103,5,7.2,0,5,0.0,0.0
+Expanded Resources,Area-First,Ga South Municipal,0,0.0,0,0,0,0,0,104,4,7.2,0,4,0.0,0.0
+Expanded Resources,Area-First,Abura-asebu-kwamankese,0,0.0,0,0,0,0,0,105,5,6.57,0,5,0.0,0.0
+Expanded Resources,Area-First,Afigya Kwabre North,0,0.0,0,0,0,0,0,106,3,6.300000000000001,0,3,0.0,0.0
+Expanded Resources,Area-First,Bia West,0,0.0,0,0,0,0,0,107,3,4.5,0,3,0.0,0.0
+Expanded Resources,Area-First,Mfantseman Municipal,0,0.0,0,0,0,0,0,108,1,4.5,0,1,0.0,0.0
+Expanded Resources,Area-First,Okere,0,0.0,0,0,0,0,0,109,3,4.5,0,3,0.0,0.0
+Expanded Resources,Area-First,Bia East,0,0.0,0,0,0,0,0,110,3,4.050000000000001,0,3,0.0,0.0
+Expanded Resources,Area-First,Asokwa  Municipal,0,0.0,0,0,0,0,0,111,2,3.87,0,2,0.0,0.0
+Expanded Resources,Area-First,Kwadaso Municipal,0,0.0,0,0,0,0,0,112,2,3.33,0,2,0.0,0.0
+Expanded Resources,Area-First,Ga East,0,0.0,0,0,0,0,0,113,2,2.52,0,2,0.0,0.0
+Expanded Resources,Area-First,Ga Central Municipal,0,0.0,0,0,0,0,0,114,1,2.43,0,1,0.0,0.0
+Expanded Resources,Area-First,Oforikrom Municipal,0,0.0,0,0,0,0,0,115,2,2.34,0,2,0.0,0.0
+Expanded Resources,Area-First,Effia Kwesimintsim Municipal,0,0.0,0,0,0,0,0,116,2,2.25,0,2,0.0,0.0
+Expanded Resources,Area-First,Ejura-sekyedumase,0,0.0,0,0,0,0,0,117,1,1.62,0,1,0.0,0.0
+Expanded Resources,Area-First,Agona West Municipal,0,0.0,0,0,0,0,0,118,1,1.26,0,1,0.0,0.0
+Expanded Resources,Area-First,Assin Fosu,0,0.0,0,0,0,0,0,119,1,1.26,0,1,0.0,0.0
+Expanded Resources,Area-First,Akwapem North,0,0.0,0,0,0,0,0,120,1,1.17,0,1,0.0,0.0
+Expanded Resources,Area-First,Kumasi Metropolitan,0,0.0,0,0,0,0,0,121,1,1.17,0,1,0.0,0.0
+Expanded Resources,Area-First,Offinso North,0,0.0,0,0,0,0,0,122,1,1.17,0,1,0.0,0.0
+Expanded Resources,Area-First,Upper Manya,0,0.0,0,0,0,0,0,123,1,1.17,0,1,0.0,0.0
+Expanded Resources,Area-First,Dormaa West,0,0.0,0,0,0,0,0,124,1,1.08,0,1,0.0,0.0
+Expanded Resources,District-Balanced,Wassa Amenfi East,173,821.34,142,31,0,173000,501,1,763,2069.01,142,590,22.673656618610746,39.69724650920005
+Expanded Resources,District-Balanced,Atiwa West,143,609.57,112,31,0,143000,467,2,374,1158.21,112,231,38.23529411764706,52.630352008703085
+Expanded Resources,District-Balanced,Ahafo Ano South East,73,532.89,68,5,0,73000,217,3,177,776.97,68,104,41.24293785310734,68.58565967797983
+Expanded Resources,District-Balanced,Aowin,113,516.51,91,22,0,113000,276,4,429,1136.97,91,316,26.340326340326342,45.428639278081214
+Expanded Resources,District-Balanced,Atwima Mponua,157,509.76,135,22,0,157000,472,5,273,773.1,135,116,57.509157509157504,65.9371362048894
+Expanded Resources,District-Balanced,Wassa Amenfi Central,166,511.2,135,31,0,166000,495,6,438,1044.18,135,272,37.89954337899543,48.95707636614377
+Expanded Resources,District-Balanced,Wassa Amenfi West,87,490.95,56,31,0,87000,161,7,308,929.97,56,221,28.246753246753247,52.79202554921126
+Expanded Resources,District-Balanced,Amansie South,127,422.28000000000003,96,31,0,127000,393,8,248,678.42,96,121,51.20967741935484,62.24462722207483
+Expanded Resources,District-Balanced,Kwaebibirem,92,381.15,61,31,0,92000,222,9,183,574.74,61,91,50.27322404371585,66.31694331349827
+Expanded Resources,District-Balanced,Upper Denkyira West,100,298.35,86,14,0,100000,310,10,270,634.59,86,170,37.03703703703704,47.014607857041554
+Expanded Resources,District-Balanced,Prestea/huni Valley,86,325.98,55,31,0,86000,184,11,282,691.29,55,196,30.49645390070922,47.15531831792736
+Expanded Resources,District-Balanced,Birim North,47,263.7,36,11,0,47000,101,12,89,372.06,36,42,52.80898876404494,70.87566521528785
+Expanded Resources,District-Balanced,Atiwa East,56,287.37,34,22,0,56000,148,13,136,474.75,34,80,41.17647058823529,60.530805687203795
+Expanded Resources,District-Balanced,Tarkwa Nsuaem,66,336.6,35,31,0,66000,135,14,196,564.12,35,130,33.6734693877551,59.66815571155074
+Expanded Resources,District-Balanced,Abuakwa South,38,246.42,27,11,0,38000,91,15,170,544.41,27,132,22.35294117647059,45.263679947098694
+Expanded Resources,District-Balanced,Bibiani-anhwiaso-bekwai Municipal,61,280.17,31,30,0,61000,120,16,143,444.06,31,82,42.65734265734265,63.09282529387921
+Expanded Resources,District-Balanced,Denkyembour,40,209.34,29,11,0,40000,110,17,92,315.0,29,52,43.47826086956522,66.45714285714286
+Expanded Resources,District-Balanced,Kwahu East,26,185.04,21,5,0,26000,51,18,102,363.33,21,76,25.49019607843137,50.92890760465693
+Expanded Resources,District-Balanced,Asene Akroso Manso,14,161.73,14,0,0,14000,39,19,30,211.59,14,16,46.666666666666664,76.43555933645257
+Expanded Resources,District-Balanced,Atwima Nwabiagya South,22,151.47,21,1,0,22000,72,20,56,216.81,21,34,39.285714285714285,69.86301369863014
+Expanded Resources,District-Balanced,Amansie Central,75,233.55,45,30,0,75000,185,21,294,631.8,45,219,25.510204081632654,36.965811965811966
+Expanded Resources,District-Balanced,Fanteakwa North,5,141.39,4,1,0,5000,10,22,34,229.77,4,29,14.705882352941178,61.53544849197022
+Expanded Resources,District-Balanced,Fanteakwa South,44,214.92,14,30,0,44000,65,23,86,314.01,14,42,51.162790697674424,68.44368013757524
+Expanded Resources,District-Balanced,Nzema East,59,139.32,49,10,0,59000,150,24,89,192.6,49,30,66.29213483146067,72.33644859813084
+Expanded Resources,District-Balanced,Adansi Akrofuom,49,116.37,45,4,0,49000,136,25,139,306.0,45,90,35.25179856115108,38.029411764705884
+Expanded Resources,District-Balanced,Bekwai Municipal,14,89.37,14,0,0,14000,34,26,155,375.93,14,141,9.032258064516128,23.773042853722767
+Expanded Resources,District-Balanced,Shama,4,87.47999999999999,4,0,0,4000,9,27,24,131.31,4,20,16.666666666666664,66.62097326936257
+Expanded Resources,District-Balanced,Obuasi Municipal,21,102.50999999999999,10,11,0,21000,32,28,47,150.48,10,26,44.680851063829785,68.12200956937798
+Expanded Resources,District-Balanced,Adansi North,13,80.82,13,0,0,13000,34,29,55,173.52,13,42,23.636363636363637,46.57676348547717
+Expanded Resources,District-Balanced,Amansie West,43,147.06,13,30,0,43000,65,30,192,432.0,13,149,22.395833333333336,34.041666666666664
+Expanded Resources,District-Balanced,Wassa East,25,87.21,20,5,0,25000,66,31,72,192.42,20,47,34.72222222222222,45.322731524789525
+Expanded Resources,District-Balanced,Ayensuano,13,92.16,7,6,0,13000,23,32,40,151.2,7,27,32.5,60.952380952380956
+Expanded Resources,District-Balanced,Juaben Municipal,6,64.89,6,0,0,6000,13,33,15,80.28,6,9,40.0,80.82959641255604
+Expanded Resources,District-Balanced,Kwahu West,31,125.46,7,24,0,31000,44,34,49,159.66,7,18,63.26530612244898,78.57948139797068
+Expanded Resources,District-Balanced,Bosome Freho,20,64.71,18,2,0,20000,53,35,75,177.39000000000001,18,55,26.666666666666668,36.478944698122774
+Expanded Resources,District-Balanced,Asante Akim South,18,68.31,13,5,0,18000,40,36,78,202.59,13,60,23.076923076923077,33.71834740115504
+Expanded Resources,District-Balanced,Akyem Mansa,21,63.81,19,2,0,21000,58,37,30,104.58,19,9,70.0,61.01549053356282
+Expanded Resources,District-Balanced,Ahafo Ano South West,16,58.5,15,1,0,16000,38,38,42,116.46000000000001,15,26,38.095238095238095,50.23183925811438
+Expanded Resources,District-Balanced,Asutifi North,15,70.47,7,8,0,15000,22,39,28,111.51,7,13,53.57142857142857,63.19612590799031
+Expanded Resources,District-Balanced,Ahanta West Municipal,9,58.410000000000004,7,2,0,9000,18,40,70,184.14000000000001,7,61,12.857142857142856,31.72043010752688
+Expanded Resources,District-Balanced,Upper Denkyira East Municipal,27,57.33,24,3,0,27000,82,41,71,147.33,24,44,38.028169014084504,38.912645082467925
+Expanded Resources,District-Balanced,Dormaa Municipal,8,73.89,3,5,0,8000,13,42,11,78.39,3,3,72.72727272727273,94.25947187141217
+Expanded Resources,District-Balanced,West Akim,6,54.54,4,2,0,6000,11,43,57,189.54,4,51,10.526315789473683,28.774928774928775
+Expanded Resources,District-Balanced,Asante Akim Central Municipal,29,93.42,9,20,0,29000,39,44,80,206.46,9,51,36.25,45.248474280732346
+Expanded Resources,District-Balanced,Birim Central Municipal,14,47.97,14,0,0,14000,45,45,19,62.730000000000004,14,5,73.68421052631578,76.47058823529412
+Expanded Resources,District-Balanced,Komenda-edina-eguafo-abirem Municipal,4,46.89,4,0,0,4000,9,46,56,152.73,4,52,7.142857142857142,30.701237477902183
+Expanded Resources,District-Balanced,Sekyere Central,3,45.269999999999996,3,0,0,3000,6,47,19,94.05,3,16,15.789473684210526,48.133971291866025
+Expanded Resources,District-Balanced,Twifo Atti-morkwa,17,44.19,17,0,0,17000,48,48,22,56.07,17,5,77.27272727272727,78.81219903691813
+Expanded Resources,District-Balanced,Sekyere South,3,40.769999999999996,2,1,0,3000,5,49,29,94.14,2,26,10.344827586206897,43.30783938814531
+Expanded Resources,District-Balanced,Assin North,21,38.52,21,0,0,21000,61,50,22,39.69,21,1,95.45454545454545,97.05215419501135
+Expanded Resources,District-Balanced,Adansi South,17,38.16,17,0,0,17000,51,51,25,60.75,17,8,68.0,62.81481481481481
+Expanded Resources,District-Balanced,Ajumako-enyan-essiam,6,40.230000000000004,5,1,0,6000,11,52,27,83.25,5,21,22.22222222222222,48.32432432432433
+Expanded Resources,District-Balanced,Gomoa Central,1,33.39,1,0,0,1000,2,53,3,35.730000000000004,1,2,33.33333333333333,93.45088161209067
+Expanded Resources,District-Balanced,Bodi,9,42.57,7,2,0,9000,19,54,39,103.41,7,30,23.076923076923077,41.166231505657095
+Expanded Resources,District-Balanced,Bosomtwe,3,30.96,3,0,0,3000,6,55,45,125.55,3,42,6.666666666666667,24.659498207885306
+Expanded Resources,District-Balanced,Ejisu Municipal,5,35.28,3,2,0,5000,10,56,60,158.22,3,55,8.333333333333332,22.29806598407281
+Expanded Resources,District-Balanced,Sefwi-wiawso,7,42.75,5,2,0,7000,16,57,24,78.75,5,17,29.166666666666668,54.285714285714285
+Expanded Resources,District-Balanced,Nsawam Adoagyiri,4,29.25,4,0,0,4000,9,58,16,52.83,4,12,25.0,55.36626916524702
+Expanded Resources,District-Balanced,Adansi Asokwa,8,27.990000000000002,8,0,0,8000,23,59,41,93.96,8,33,19.51219512195122,29.789272030651343
+Expanded Resources,District-Balanced,Obuasi East,7,25.02,7,0,0,7000,17,60,20,44.910000000000004,7,13,35.0,55.711422845691374
+Expanded Resources,District-Balanced,Sunyani Municipal,3,24.3,3,0,0,3000,7,61,7,32.13,3,4,42.857142857142854,75.63025210084034
+Expanded Resources,District-Balanced,Achiase,1,21.87,1,0,0,1000,2,62,8,40.230000000000004,1,7,12.5,54.36241610738255
+Expanded Resources,District-Balanced,Mpohor,16,44.91,3,13,0,16000,19,63,53,112.5,3,37,30.18867924528302,39.919999999999995
+Expanded Resources,District-Balanced,Ellembelle,17,45.18,4,13,0,17000,21,64,48,108.45,4,31,35.41666666666667,41.65975103734439
+Expanded Resources,District-Balanced,Asante Akim North,5,22.95,3,2,0,5000,10,65,32,83.52,3,27,15.625,27.47844827586207
+Expanded Resources,District-Balanced,Asutifi South,6,24.57,2,4,0,6000,9,66,20,49.95,2,14,30.0,49.189189189189186
+Expanded Resources,District-Balanced,Upper West Akim,5,24.57,3,2,0,5000,12,67,14,54.0,3,9,35.714285714285715,45.5
+Expanded Resources,District-Balanced,Birim South,7,18.18,7,0,0,7000,22,68,8,19.44,7,1,87.5,93.5185185185185
+Expanded Resources,District-Balanced,Juaboso,6,17.55,5,1,0,6000,13,69,49,114.57,5,43,12.244897959183673,15.318146111547525
+Expanded Resources,District-Balanced,Tano North Municipal,5,22.14,2,3,0,5000,7,70,14,40.14,2,9,35.714285714285715,55.15695067264574
+Expanded Resources,District-Balanced,Sefwi Akontombra,8,22.05,5,3,0,8000,19,71,28,66.51,5,20,28.57142857142857,33.15290933694181
+Expanded Resources,District-Balanced,Kwahu South,3,13.68,3,0,0,3000,5,72,42,105.66,3,39,7.142857142857142,12.947189097103918
+Expanded Resources,District-Balanced,Kwahu Afram Plains South,2,12.780000000000001,2,0,0,2000,4,73,11,30.96,2,9,18.181818181818183,41.27906976744186
+Expanded Resources,District-Balanced,Suaman,6,31.68,2,4,0,6000,11,74,21,64.26,2,15,28.57142857142857,49.29971988795518
+Expanded Resources,District-Balanced,Agona East,1,12.6,1,0,0,1000,2,75,3,19.71,1,2,33.33333333333333,63.926940639269404
+Expanded Resources,District-Balanced,Tano South Municipal,2,9.629999999999999,2,0,0,2000,4,76,15,40.32,2,13,13.333333333333334,23.88392857142857
+Expanded Resources,District-Balanced,Offinso Municipal,2,7.2,2,0,0,2000,4,77,18,36.45,2,16,11.11111111111111,19.753086419753085
+Expanded Resources,District-Balanced,Sekyere Afram Plains North,2,18.0,1,1,0,2000,4,78,6,23.490000000000002,1,4,33.33333333333333,76.62835249042145
+Expanded Resources,District-Balanced,Gomoa West,1,2.97,1,0,0,1000,2,79,15,39.69,1,14,6.666666666666667,7.482993197278913
+Expanded Resources,District-Balanced,Cape Coast Metropolitan,1,2.61,1,0,0,1000,1,80,1,2.61,1,0,100.0,100.0
+Expanded Resources,District-Balanced,Gomoa East,2,3.6,1,1,0,2000,4,81,18,28.98,1,16,11.11111111111111,12.422360248447205
+Expanded Resources,District-Balanced,Atwima Nwabiagya North,1,1.89,1,0,0,1000,3,82,7,13.41,1,6,14.285714285714285,14.093959731543624
+Expanded Resources,District-Balanced,Suhum Municipal,1,1.8,1,0,0,1000,2,83,7,14.94,1,6,14.285714285714285,12.048192771084338
+Expanded Resources,District-Balanced,Ga West Municipal,1,1.62,1,0,0,1000,2,84,1,1.62,1,0,100.0,100.0
+Expanded Resources,District-Balanced,Twifo Hemang Lower Denkyira,1,1.26,1,0,0,1000,3,85,4,4.95,1,3,25.0,25.454545454545453
+Expanded Resources,District-Balanced,Yilo Krobo,1,1.26,1,0,0,1000,2,86,2,2.7,1,1,50.0,46.666666666666664
+Expanded Resources,District-Balanced,Asunafo South,1,1.08,1,0,0,1000,2,87,10,15.93,1,9,10.0,6.779661016949152
+Expanded Resources,District-Balanced,Mampong Municipal,1,1.08,1,0,0,1000,2,88,3,4.86,1,2,33.33333333333333,22.22222222222222
+Expanded Resources,District-Balanced,Ahafo Ano North,3,4.41,0,3,0,3000,3,89,11,24.75,0,8,27.27272727272727,17.81818181818182
+Expanded Resources,District-Balanced,New Juaben North Municipal,1,2.52,0,1,0,1000,2,90,2,3.7800000000000002,0,1,50.0,66.66666666666666
+Expanded Resources,District-Balanced,Assin South,1,1.08,0,1,0,1000,1,91,4,7.29,0,3,25.0,14.814814814814817
+Expanded Resources,District-Balanced,Sekyere Kumawu,0,0.0,0,0,0,0,0,92,23,55.53,0,23,0.0,0.0
+Expanded Resources,District-Balanced,Jomoro,0,0.0,0,0,0,0,0,93,31,51.03,0,31,0.0,0.0
+Expanded Resources,District-Balanced,Akwapem South,0,0.0,0,0,0,0,0,94,18,31.95,0,18,0.0,0.0
+Expanded Resources,District-Balanced,Afigya Kwabre South,0,0.0,0,0,0,0,0,95,14,26.82,0,14,0.0,0.0
+Expanded Resources,District-Balanced,Kwabre East,0,0.0,0,0,0,0,0,96,11,23.85,0,11,0.0,0.0
+Expanded Resources,District-Balanced,Atwima Kwanwoma,0,0.0,0,0,0,0,0,97,15,23.04,0,15,0.0,0.0
+Expanded Resources,District-Balanced,Asikuma-odoben-brakwa,0,0.0,0,0,0,0,0,98,6,20.97,0,6,0.0,0.0
+Expanded Resources,District-Balanced,Sekyere East,0,0.0,0,0,0,0,0,99,9,19.98,0,9,0.0,0.0
+Expanded Resources,District-Balanced,Asunafo North Municipal,0,0.0,0,0,0,0,0,100,10,18.99,0,10,0.0,0.0
+Expanded Resources,District-Balanced,Sekondi Takoradi Metropolis,0,0.0,0,0,0,0,0,101,7,13.860000000000001,0,7,0.0,0.0
+Expanded Resources,District-Balanced,Abuakwa North,0,0.0,0,0,0,0,0,102,4,10.44,0,4,0.0,0.0
+Expanded Resources,District-Balanced,Ga North Municipal,0,0.0,0,0,0,0,0,103,5,7.2,0,5,0.0,0.0
+Expanded Resources,District-Balanced,Ga South Municipal,0,0.0,0,0,0,0,0,104,4,7.2,0,4,0.0,0.0
+Expanded Resources,District-Balanced,Abura-asebu-kwamankese,0,0.0,0,0,0,0,0,105,5,6.57,0,5,0.0,0.0
+Expanded Resources,District-Balanced,Afigya Kwabre North,0,0.0,0,0,0,0,0,106,3,6.300000000000001,0,3,0.0,0.0
+Expanded Resources,District-Balanced,Bia West,0,0.0,0,0,0,0,0,107,3,4.5,0,3,0.0,0.0
+Expanded Resources,District-Balanced,Mfantseman Municipal,0,0.0,0,0,0,0,0,108,1,4.5,0,1,0.0,0.0
+Expanded Resources,District-Balanced,Okere,0,0.0,0,0,0,0,0,109,3,4.5,0,3,0.0,0.0
+Expanded Resources,District-Balanced,Bia East,0,0.0,0,0,0,0,0,110,3,4.050000000000001,0,3,0.0,0.0
+Expanded Resources,District-Balanced,Asokwa  Municipal,0,0.0,0,0,0,0,0,111,2,3.87,0,2,0.0,0.0
+Expanded Resources,District-Balanced,Kwadaso Municipal,0,0.0,0,0,0,0,0,112,2,3.33,0,2,0.0,0.0
+Expanded Resources,District-Balanced,Ga East,0,0.0,0,0,0,0,0,113,2,2.52,0,2,0.0,0.0
+Expanded Resources,District-Balanced,Ga Central Municipal,0,0.0,0,0,0,0,0,114,1,2.43,0,1,0.0,0.0
+Expanded Resources,District-Balanced,Oforikrom Municipal,0,0.0,0,0,0,0,0,115,2,2.34,0,2,0.0,0.0
+Expanded Resources,District-Balanced,Effia Kwesimintsim Municipal,0,0.0,0,0,0,0,0,116,2,2.25,0,2,0.0,0.0
+Expanded Resources,District-Balanced,Ejura-sekyedumase,0,0.0,0,0,0,0,0,117,1,1.62,0,1,0.0,0.0
+Expanded Resources,District-Balanced,Agona West Municipal,0,0.0,0,0,0,0,0,118,1,1.26,0,1,0.0,0.0
+Expanded Resources,District-Balanced,Assin Fosu,0,0.0,0,0,0,0,0,119,1,1.26,0,1,0.0,0.0
+Expanded Resources,District-Balanced,Akwapem North,0,0.0,0,0,0,0,0,120,1,1.17,0,1,0.0,0.0
+Expanded Resources,District-Balanced,Kumasi Metropolitan,0,0.0,0,0,0,0,0,121,1,1.17,0,1,0.0,0.0
+Expanded Resources,District-Balanced,Offinso North,0,0.0,0,0,0,0,0,122,1,1.17,0,1,0.0,0.0
+Expanded Resources,District-Balanced,Upper Manya,0,0.0,0,0,0,0,0,123,1,1.17,0,1,0.0,0.0
+Expanded Resources,District-Balanced,Dormaa West,0,0.0,0,0,0,0,0,124,1,1.08,0,1,0.0,0.0

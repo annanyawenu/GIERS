@@ -1,0 +1,5 @@
+Risk_Dimension,Weight
+Disturbance_Magnitude,0.25
+River_Exposure,0.25
+Community_Exposure,0.25
+Open_Water_Presence,0.25

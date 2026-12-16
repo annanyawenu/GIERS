@@ -1,0 +1,8 @@
+month,Forecast_Step,Forecast_ha,Forecast_Type,Provisional_Source_ha,Horizon,Lower_Bound_ha,Upper_Bound_ha,Error_Margin_ha,Validation_Observations,Uncertainty_Method,Model,Forecast_Issuance_Date,Deployment_Status
+2026-08-01,1,21448.853298834063,Unsettled Historical Estimate,19432.0,,,,,,,Ridge Regression,2026-12-04,Research Only
+2026-09-01,2,21593.241962692493,Unsettled Historical Estimate,21224.0,,,,,,,Ridge Regression,2026-12-04,Research Only
+2026-10-01,3,21683.717654508102,Unsettled Historical Estimate,17232.0,,,,,,,Ridge Regression,2026-12-04,Research Only
+2026-11-01,4,21741.82801401471,Unsettled Historical Estimate,19454.0,,,,,,,Ridge Regression,2026-12-04,Research Only
+2026-12-01,5,21779.356727793624,Experimental Future Forecast,,1.0,17642.95427672338,25915.759178863867,4136.402451070244,10.0,Empirical 90th Percentile Absolute Error,Ridge Regression,2026-12-04,Research Only
+2027-01-01,6,21803.564068418822,Experimental Future Forecast,,2.0,17733.227405686095,25873.90073115155,4070.3366627327273,10.0,Empirical 90th Percentile Absolute Error,Ridge Regression,2026-12-04,Research Only
+2027-02-01,7,21819.180276953513,Experimental Future Forecast,,3.0,17871.024367409467,25767.33618649756,3948.155909544047,10.0,Empirical 90th Percentile Absolute Error,Ridge Regression,2026-12-04,Research Only
