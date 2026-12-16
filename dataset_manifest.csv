@@ -1,0 +1,39 @@
+Dataset,Relative_Path,Size_MB,Integrity_Verified
+Patch Features,data/processed/places_features.csv,2.05,True
+Monthly Disturbance Trends,data/processed/monthly_trend_features.csv,0.002,True
+River Summary,data/processed/river_summary.csv,0.0,True
+River Exposure,data/processed/river_exposure.csv,0.022,True
+Spatial Grid,outputs/tables/geospatial_analytics/spatial_grid.geojson,0.837,True
+Spatial Membership,outputs/tables/geospatial_analytics/spatial_membership.csv,0.395,True
+Spatial Cluster Summary,outputs/tables/geospatial_analytics/spatial_cluster_summary.csv,0.009,True
+Spatial Priority Areas,outputs/tables/geospatial_analytics/spatial_priority_areas.csv,0.003,True
+Environmental Risk Scores,outputs/tables/environmental_risk_index/places_risk.csv,3.53,True
+Environmental Risk Weights,outputs/tables/environmental_risk_index/risk_weights.csv,0.0,True
+Environmental Risk Thresholds,outputs/tables/environmental_risk_index/risk_thresholds.csv,0.0,True
+District Risk Profiles,outputs/tables/environmental_risk_index/risk_district_profile.csv,0.016,True
+Risk Sensitivity Results,outputs/tables/environmental_risk_index/risk_sensitivity_results.csv,0.001,True
+Forecast Model Performance,outputs/tables/predictive_analytics/forecast_model_performance.csv,0.001,True
+Forecast Horizon Performance,outputs/tables/predictive_analytics/forecast_horizon_performance.csv,0.002,True
+Experimental Forecasts,outputs/tables/predictive_analytics/experimental_disturbance_forecasts.csv,0.001,True
+Patch Intervention Recommendations,outputs/tables/prescriptive_analytics/patch_interventions.csv,5.064,True
+District Monitoring Strategies,outputs/tables/prescriptive_analytics/district_monitoring_strategies.csv,0.046,True
+District Action Coverage,outputs/tables/prescriptive_analytics/district_action_coverage.csv,0.125,True
+Administrative Verification Queue,outputs/tables/prescriptive_analytics/administrative_verification_queue.csv,0.024,True
+Allocation Strategy Rankings,outputs/tables/prescriptive_analytics/allocation_strategy_rankings.csv,0.824,True
+Resource Allocation Summary,outputs/tables/prescriptive_analytics/resource_allocation_summary.csv,0.002,True
+District Resource Allocation,outputs/tables/prescriptive_analytics/district_resource_allocation.csv,0.118,True
+Allocation Sensitivity Results,outputs/tables/prescriptive_analytics/allocation_sensitivity_summary.csv,0.099,True
+Allocation Funding Thresholds,outputs/tables/prescriptive_analytics/allocation_funding_thresholds.csv,0.001,True
+Consolidated Recommendations,outputs/tables/prescriptive_analytics/prescriptive_recommendations.csv,0.002,True
+National Boundary,data/processed/boundaries/ghana_ADM0.geojson,0.072,True
+Regional Boundaries,data/processed/boundaries/ghana_ADM1.geojson,1.998,True
+District Boundaries,data/processed/boundaries/ghana_ADM2.geojson,26.217,True
+Patch Administrative Membership,data/processed/boundaries/patch_boundary_membership.csv,1.665,True
+Administrative Spatial Coverage,outputs/tables/dashboard_development/administrative_spatial_coverage.csv,0.001,True
+District Boundary Crosswalk,outputs/tables/dashboard_development/district_boundary_crosswalk.csv,0.015,True
+District Name Disagreements,outputs/tables/dashboard_development/district_name_disagreements.csv,0.002,True
+Administrative Hierarchy Consistency,outputs/tables/dashboard_development/administrative_hierarchy_consistency.csv,0.0,True
+Boundary Source Metadata,outputs/tables/dashboard_development/ghana_boundary_inventory.csv,0.001,True
+Validated District Crosswalk,outputs/tables/dashboard_development/administrative_reconciliation/validated_district_crosswalk.csv,0.021,True
+Validated Patch Administration,outputs/tables/dashboard_development/administrative_reconciliation/validated_patch_administration.csv,1.585,True
+Validated Administrative Hierarchy,outputs/tables/dashboard_development/administrative_reconciliation/validated_administrative_hierarchy.csv,0.004,True
